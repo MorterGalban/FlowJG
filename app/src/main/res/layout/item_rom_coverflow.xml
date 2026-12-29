@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="210dp"
+    android:layout_gravity="center_vertical"
+    android:layout_marginHorizontal="10dp"
+    android:background="@drawable/bg_neon_card_selector"
+    android:clickable="true"
+    android:focusable="true"
+    android:minWidth="145dp"
+    android:padding="7dp">
+
+    <ImageView
+        android:id="@+id/ivRomCover"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:adjustViewBounds="true"
+        android:background="@color/bg_abyss"
+        android:contentDescription="Portada"
+        android:maxWidth="290dp"
+        android:scaleType="fitCenter" />
+
+    <ImageView
+        android:id="@+id/ivFallbackIcon"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:contentDescription="Cartucho"
+        android:src="@drawable/ic_gamepad_neon"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvConsoleBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="5dp"
+        android:background="@drawable/bg_info_card"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="3dp"
+        android:text="SNES"
+        android:textColor="@color/neon_gold"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+</FrameLayout>

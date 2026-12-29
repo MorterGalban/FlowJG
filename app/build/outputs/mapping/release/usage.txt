@@ -6572,6 +6572,7 @@ androidx.recyclerview.widget.GridLayoutManager:
     private static final boolean DEBUG
     public static final int DEFAULT_SPAN_COUNT
     private static final java.lang.String TAG
+    public void <init>(android.content.Context,int)
     public void <init>(android.content.Context,int,int,boolean)
     public int getSpanCount()
     public androidx.recyclerview.widget.GridLayoutManager$SpanSizeLookup getSpanSizeLookup()
@@ -6616,7 +6617,6 @@ androidx.recyclerview.widget.LinearLayoutManager:
     private static final float MAX_SCROLL_FACTOR
     private static final java.lang.String TAG
     public static final int VERTICAL
-    public android.graphics.PointF computeScrollVectorForPosition(int)
     public int findFirstCompletelyVisibleItemPosition()
     public int findLastCompletelyVisibleItemPosition()
     public int getInitialPrefetchItemCount()
@@ -6625,14 +6625,19 @@ androidx.recyclerview.widget.LinearLayoutManager:
     public boolean getStackFromEnd()
     private void logChildren()
     public void prepareForDrop(android.view.View,android.view.View,int,int)
-    public void scrollToPosition(int)
     public void scrollToPositionWithOffset(int,int)
     public void setInitialPrefetchItemCount(int)
     public void setRecycleChildrenOnDetach(boolean)
     public void setSmoothScrollbarEnabled(boolean)
-    public void smoothScrollToPosition(androidx.recyclerview.widget.RecyclerView,androidx.recyclerview.widget.RecyclerView$State,int)
     void validateChildOrder()
-androidx.recyclerview.widget.LinearSmoothScroller
+androidx.recyclerview.widget.LinearSmoothScroller:
+    private static final boolean DEBUG
+    private static final float MILLISECONDS_PER_INCH
+    public static final int SNAP_TO_ANY
+    public static final int SNAP_TO_END
+    public static final int SNAP_TO_START
+    private static final float TARGET_SEEK_EXTRA_SCROLL_RATIO
+    private static final int TARGET_SEEK_SCROLL_DISTANCE_PX
 androidx.recyclerview.widget.LinearSnapHelper
 androidx.recyclerview.widget.ListAdapter$1
 androidx.recyclerview.widget.ListAdapter
@@ -6657,8 +6662,8 @@ androidx.recyclerview.widget.OrientationHelper:
     public static final int VERTICAL
     public androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
     public abstract void offsetChild(android.view.View,int)
-androidx.recyclerview.widget.PagerSnapHelper$1
-androidx.recyclerview.widget.PagerSnapHelper
+androidx.recyclerview.widget.PagerSnapHelper:
+    private static final int MAX_SCROLL_ON_FLING_DURATION
 androidx.recyclerview.widget.RecyclerView$AdapterDataObserver:
     public void onItemRangeChanged(int,int)
 androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory$EdgeDirection
@@ -6693,7 +6698,6 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public void detachView(android.view.View)
     public void endAnimation(android.view.View)
     public static int getChildMeasureSpec(int,int,int,boolean)
-    public int getItemCount()
     public int getItemViewType(android.view.View)
     public int getPaddingEnd()
     public int getPaddingStart()
@@ -6703,16 +6707,12 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public boolean isMeasurementCacheEnabled()
     public void layoutDecorated(android.view.View,int,int,int,int)
     public void measureChild(android.view.View,int,int)
-    void onSmoothScrollerStopped(androidx.recyclerview.widget.RecyclerView$SmoothScroller)
     public void postOnAnimation(java.lang.Runnable)
     public void removeAllViews()
     public void removeDetachedView(android.view.View)
-    public void scrollToPosition(int)
     public void setAutoMeasureEnabled(boolean)
     public final void setItemPrefetchEnabled(boolean)
     public void setMeasurementCacheEnabled(boolean)
-    public void smoothScrollToPosition(androidx.recyclerview.widget.RecyclerView,androidx.recyclerview.widget.RecyclerView$State,int)
-    public void startSmoothScroll(androidx.recyclerview.widget.RecyclerView$SmoothScroller)
     public void stopIgnoringView(android.view.View)
 androidx.recyclerview.widget.RecyclerView$LayoutParams:
     public int getAbsoluteAdapterPosition()
@@ -6720,8 +6720,6 @@ androidx.recyclerview.widget.RecyclerView$LayoutParams:
     public int getViewAdapterPosition()
     public int getViewPosition()
     public boolean viewNeedsUpdate()
-androidx.recyclerview.widget.RecyclerView$OnFlingListener:
-    public void <init>()
 androidx.recyclerview.widget.RecyclerView$Orientation
 androidx.recyclerview.widget.RecyclerView$RecycledViewPool:
     private static final int DEFAULT_MAX_SCRAP
@@ -6732,30 +6730,19 @@ androidx.recyclerview.widget.RecyclerView$Recycler:
     static final int DEFAULT_CACHE_SIZE
     public void bindViewToPosition(android.view.View,int)
 androidx.recyclerview.widget.RecyclerView$SimpleOnItemTouchListener
-androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action
-androidx.recyclerview.widget.RecyclerView$SmoothScroller$ScrollVectorProvider
+androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action:
+    public static final int UNDEFINED_DURATION
+    public void <init>(int,int,int)
+    public int getDuration()
+    public int getDx()
+    public int getDy()
+    public android.view.animation.Interpolator getInterpolator()
+    public void setDuration(int)
+    public void setDx(int)
+    public void setDy(int)
+    public void setInterpolator(android.view.animation.Interpolator)
 androidx.recyclerview.widget.RecyclerView$SmoothScroller:
-    private androidx.recyclerview.widget.RecyclerView$LayoutManager mLayoutManager
-    private boolean mPendingInitialRun
-    private androidx.recyclerview.widget.RecyclerView mRecyclerView
-    private final androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action mRecyclingAction
-    private boolean mRunning
-    private boolean mStarted
-    private int mTargetPosition
-    private android.view.View mTargetView
-    public void <init>()
-    public android.graphics.PointF computeScrollVectorForPosition(int)
-    public android.view.View findViewByPosition(int)
-    public int getChildCount()
-    public int getChildPosition(android.view.View)
-    public androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
     public void instantScrollToPosition(int)
-    protected void normalize(android.graphics.PointF)
-    protected abstract void onSeekTargetStep(int,int,androidx.recyclerview.widget.RecyclerView$State,androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action)
-    protected abstract void onStart()
-    protected abstract void onStop()
-    protected abstract void onTargetFound(android.view.View,androidx.recyclerview.widget.RecyclerView$State,androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action)
-    void start(androidx.recyclerview.widget.RecyclerView,androidx.recyclerview.widget.RecyclerView$LayoutManager)
 androidx.recyclerview.widget.RecyclerView$State:
     static final int STEP_ANIMATIONS
     static final int STEP_LAYOUT
@@ -6812,7 +6799,6 @@ androidx.recyclerview.widget.RecyclerView:
     public androidx.recyclerview.widget.RecyclerView$ViewHolder findViewHolderForPosition(int)
     public int getChildAdapterPosition(android.view.View)
     public long getChildItemId(android.view.View)
-    public int getChildLayoutPosition(android.view.View)
     public int getChildPosition(android.view.View)
     public void getDecoratedBoundsWithMargins(android.view.View,android.graphics.Rect)
     public androidx.recyclerview.widget.RecyclerView$ItemDecoration getItemDecorationAt(int)
@@ -6821,13 +6807,10 @@ androidx.recyclerview.widget.RecyclerView:
     public void invalidateItemDecorations()
     public boolean isAnimating()
     public boolean isLayoutFrozen()
-    void jumpToPositionForSmoothScroller(int)
     public void nestedScrollBy(int,int)
     public void removeItemDecorationAt(int)
     public void removeOnChildAttachStateChangeListener(androidx.recyclerview.widget.RecyclerView$OnChildAttachStateChangeListener)
     public void removeRecyclerListener(androidx.recyclerview.widget.RecyclerView$RecyclerListener)
-    public void scrollToPosition(int)
-    public void smoothScrollToPosition(int)
     public void swapAdapter(androidx.recyclerview.widget.RecyclerView$Adapter,boolean)
 androidx.recyclerview.widget.ScrollbarHelper:
     private void <init>()
@@ -6836,9 +6819,11 @@ androidx.recyclerview.widget.SimpleItemAnimator:
     private static final java.lang.String TAG
     public boolean getSupportsChangeAnimations()
     public void setSupportsChangeAnimations(boolean)
-androidx.recyclerview.widget.SnapHelper$1
 androidx.recyclerview.widget.SnapHelper$2
-androidx.recyclerview.widget.SnapHelper
+androidx.recyclerview.widget.SnapHelper:
+    static final float MILLISECONDS_PER_INCH
+    public int[] calculateScrollDistance(int,int)
+    protected androidx.recyclerview.widget.LinearSmoothScroller createSnapScroller(androidx.recyclerview.widget.RecyclerView$LayoutManager)
 androidx.recyclerview.widget.SortedList$BatchedCallback
 androidx.recyclerview.widget.SortedList$Callback
 androidx.recyclerview.widget.SortedList
@@ -6876,7 +6861,6 @@ androidx.recyclerview.widget.StaggeredGridLayoutManager:
     private static final java.lang.String TAG
     public static final int VERTICAL
     public void <init>(int,int)
-    public android.graphics.PointF computeScrollVectorForPosition(int)
     public int[] findFirstCompletelyVisibleItemPositions(int[])
     public int[] findFirstVisibleItemPositions(int[])
     public int[] findLastCompletelyVisibleItemPositions(int[])
@@ -6885,10 +6869,8 @@ androidx.recyclerview.widget.StaggeredGridLayoutManager:
     public int getOrientation()
     public boolean getReverseLayout()
     public int getSpanCount()
-    public void scrollToPosition(int)
     public void scrollToPositionWithOffset(int,int)
     public void setGapStrategy(int)
-    public void smoothScrollToPosition(androidx.recyclerview.widget.RecyclerView,androidx.recyclerview.widget.RecyclerView$State,int)
 androidx.recyclerview.widget.ThreadUtil$BackgroundCallback
 androidx.recyclerview.widget.ThreadUtil$MainThreadCallback
 androidx.recyclerview.widget.ThreadUtil
@@ -15646,7 +15628,7 @@ androidx.core.widget.NestedScrollView:
     public final void runAnimatedScroll(boolean)
     public final void scrollToChild(android.view.View)
     public static boolean scrollToChildRect()
-    public final void smoothScrollBy(int)
+    public final void smoothScrollBy(int,int)
     public static void smoothScrollTo()
     public final void smoothScrollTo(int)
 androidx.core.widget.PopupWindowCompat
@@ -15937,8 +15919,8 @@ androidx.fragment.app.BackStackRecordState:
 androidx.fragment.app.BackStackState$1:
     public static androidx.fragment.app.BackStackState createFromParcel()
     public static androidx.fragment.app.BackStackState[] newArray()
-androidx.fragment.app.DefaultSpecialEffectsController$$InternalSyntheticThrowCCEIfNotNull$119$add49128f53f01358ca62896ddedc38a5b4eeb0320142d0a267f52d4303a9fc8$0
-androidx.fragment.app.DefaultSpecialEffectsController$$InternalSyntheticThrowCCEIfNotNull$119$add49128f53f01358ca62896ddedc38a5b4eeb0320142d0a267f52d4303a9fc8$1
+androidx.fragment.app.DefaultSpecialEffectsController$$InternalSyntheticThrowCCEIfNotNull$120$add49128f53f01358ca62896ddedc38a5b4eeb0320142d0a267f52d4303a9fc8$0
+androidx.fragment.app.DefaultSpecialEffectsController$$InternalSyntheticThrowCCEIfNotNull$120$add49128f53f01358ca62896ddedc38a5b4eeb0320142d0a267f52d4303a9fc8$1
 androidx.fragment.app.DefaultSpecialEffectsController$10
 androidx.fragment.app.DefaultSpecialEffectsController$1
 androidx.fragment.app.DefaultSpecialEffectsController$2
@@ -16301,7 +16283,7 @@ androidx.fragment.app.FragmentState:
 androidx.fragment.app.FragmentStateManager$1
 androidx.fragment.app.FragmentStateManager$2
 androidx.fragment.app.FragmentStateManager
-androidx.fragment.app.FragmentStore$$InternalSyntheticThrowCCEIfNotNull$119$b9733a607829c4a180fdd2ad0ddfccf6059ba077bae6d9f92143a33c762bcf92$0
+androidx.fragment.app.FragmentStore$$InternalSyntheticThrowCCEIfNotNull$120$b9733a607829c4a180fdd2ad0ddfccf6059ba077bae6d9f92143a33c762bcf92$0
 androidx.fragment.app.FragmentStore$$InternalSyntheticThrowCCEIfNotNull$21$d496759365a697ed1ebe2498b8973aa46dc491caf41d81458ac9657516b66ec9$0
 androidx.fragment.app.FragmentStore$$InternalSyntheticThrowCCEIfNotNull$21$d496759365a697ed1ebe2498b8973aa46dc491caf41d81458ac9657516b66ec9$1
 androidx.fragment.app.FragmentStore:
@@ -16778,6 +16760,7 @@ androidx.recyclerview.widget.GridLayoutManager:
     public static void ensureAnchorIsInCorrectSpan()
     public static void guessMeasurement()
     public final void measureChildWithDecorationsAndMargin(android.view.View,int,int,boolean)
+    public final void setSpanCount()
 androidx.recyclerview.widget.LayoutState:
     public final boolean hasMore(androidx.recyclerview.widget.RecyclerView$State)
     public static android.view.View next()
@@ -16799,6 +16782,7 @@ androidx.recyclerview.widget.LinearLayoutManager$SavedState:
     public static void invalidateAnchor()
 androidx.recyclerview.widget.LinearLayoutManager:
     public boolean mRecycleChildrenOnDetach
+    public void <init>()
     public final void calculateExtraLayoutSpace(androidx.recyclerview.widget.RecyclerView$State,int[])
     public static androidx.recyclerview.widget.LinearLayoutManager$LayoutState createLayoutState()
     public final android.view.View findFirstPartiallyOrCompletelyInvisibleChild()
@@ -16820,6 +16804,29 @@ androidx.recyclerview.widget.LinearLayoutManager:
     public static void updateAnchorInfoForLayout()
     public final void updateLayoutStateToFillEnd(androidx.recyclerview.widget.LinearLayoutManager$AnchorInfo)
     public final void updateLayoutStateToFillStart(androidx.recyclerview.widget.LinearLayoutManager$AnchorInfo)
+androidx.recyclerview.widget.LinearSmoothScroller:
+    public static int calculateDxToMakeVisible()
+    public static int calculateDyToMakeVisible()
+    public final int calculateTimeForDeceleration(int)
+    public static int clampApplyScroll(int,int)
+    public static android.view.View findViewByPosition()
+    public static int getChildCount()
+    public final int getChildPosition(android.view.View)
+    public static int getHorizontalSnapPreference()
+    public static androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
+    public static float getSpeedPerPixel()
+    public static int getTargetPosition()
+    public static int getVerticalSnapPreference()
+    public static boolean isPendingInitialRun()
+    public static boolean isRunning()
+    public static void normalize()
+    public static void onChildAttachedToWindow()
+    public static void onSeekTargetStep()
+    public static void onStart()
+    public static void onStop()
+    public static void setTargetPosition()
+    public static void start()
+    public static void updateActionForInterimTarget()
 androidx.recyclerview.widget.OpReorderer$Callback
 androidx.recyclerview.widget.OpReorderer:
     public static int getLastMoveOutOfOrder()
@@ -16829,7 +16836,22 @@ androidx.recyclerview.widget.OpReorderer:
     public static void swapMoveRemove()
     public static void swapMoveUpdate()
 androidx.recyclerview.widget.OrientationHelper:
+    public static androidx.recyclerview.widget.OrientationHelper$1 createHorizontalHelper(androidx.recyclerview.widget.RecyclerView$LayoutManager)
+    public static androidx.recyclerview.widget.OrientationHelper$2 createVerticalHelper(androidx.recyclerview.widget.RecyclerView$LayoutManager)
     public abstract void onLayoutComplete()
+androidx.recyclerview.widget.PagerSnapHelper:
+    public android.widget.Scroller mGravityScroller
+    public static void attachToRecyclerView()
+    public static androidx.recyclerview.widget.LinearSmoothScroller createScroller()
+    public static void destroyCallbacks()
+    public static android.view.View findSnapView()
+    public static int findTargetSnapPosition()
+    public static androidx.recyclerview.widget.OrientationHelper getOrientationHelper()
+    public static boolean isForwardFling()
+    public static boolean isReverseLayout()
+    public final boolean onFling()
+    public static void setupCallbacks()
+    public static boolean snapFromFling()
 androidx.recyclerview.widget.RecyclerView$$InternalSyntheticThrowCCEIfNotNull$13$25afd68fa2348859b7543da3a4a459d8c399b73922bc144b750ebd2ecb97ea96$0
 androidx.recyclerview.widget.RecyclerView$$InternalSyntheticThrowCCEIfNotNull$13$d0c8fb5152f7346534634e64c58a01049944a6d1492d1200890f23d1433c266c$0
 androidx.recyclerview.widget.RecyclerView$4:
@@ -16903,7 +16925,6 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager$LayoutPrefetchRegistry
 androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public boolean mAutoMeasure
     public final androidx.recyclerview.widget.RecyclerView$LayoutManager$1 mHorizontalBoundCheckCallback
-    public androidx.recyclerview.widget.RecyclerView$SmoothScroller mSmoothScroller
     public final androidx.recyclerview.widget.RecyclerView$LayoutManager$2 mVerticalBoundCheckCallback
     public abstract void addDisappearingView()
     public final void addDisappearingView(android.view.View)
@@ -16930,6 +16951,7 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public final android.view.View getFocusedChild()
     public abstract int getHeight()
     public abstract int getHeightMode()
+    public final int getItemCount()
     public final int getLayoutDirection()
     public abstract int getLeftDecorationWidth()
     public final int getMinimumHeight()
@@ -16944,7 +16966,7 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public abstract boolean isFocusedChildVisibleAfterScrolling()
     public abstract boolean isItemPrefetchEnabled()
     public abstract boolean isLayoutHierarchical()
-    public abstract boolean isSmoothScrolling()
+    public final boolean isSmoothScrolling()
     public abstract boolean isViewPartiallyVisible()
     public abstract void measureChildWithMargins()
     public abstract void moveView()
@@ -16958,6 +16980,7 @@ androidx.recyclerview.widget.RecyclerView$LayoutManager:
     public final void onMeasure(int,int)
     public abstract boolean onRequestChildFocus()
     public abstract boolean onRequestChildFocus$1()
+    public abstract void onSmoothScrollerStopped()
     public abstract boolean performAccessibilityAction()
     public abstract boolean performAccessibilityAction$1()
     public abstract boolean performAccessibilityActionForItem()
@@ -16982,8 +17005,6 @@ androidx.recyclerview.widget.RecyclerView$OnItemTouchListener:
     public abstract boolean onInterceptTouchEvent()
     public abstract void onRequestDisallowInterceptTouchEvent()
     public abstract void onTouchEvent()
-androidx.recyclerview.widget.RecyclerView$OnScrollListener:
-    public abstract void onScrollStateChanged()
 androidx.recyclerview.widget.RecyclerView$RecycledViewPool:
     public final void attach()
     public static void attachForPoolingContainer()
@@ -17046,12 +17067,16 @@ androidx.recyclerview.widget.RecyclerView$SavedState$1:
     public static androidx.recyclerview.widget.RecyclerView$SavedState[] newArray()
 androidx.recyclerview.widget.RecyclerView$SavedState:
     public static void copyFrom()
+androidx.recyclerview.widget.RecyclerView$SmoothScroller$Action:
+    public static boolean hasJumpTarget()
+    public static void jumpTo()
+    public final void update(int,int,int,android.view.animation.Interpolator)
+    public static void validate()
 androidx.recyclerview.widget.RecyclerView$SmoothScroller
 androidx.recyclerview.widget.RecyclerView$State:
     public android.util.SparseArray mData
     public int mRemainingScrollHorizontal
     public int mRemainingScrollVertical
-    public int mTargetPosition
     public static int getTargetScrollPosition()
     public static boolean hasTargetScrollPosition()
     public static boolean isPreLayout()
@@ -17064,8 +17089,6 @@ androidx.recyclerview.widget.RecyclerView$ViewCacheExtension:
 androidx.recyclerview.widget.RecyclerView$ViewFlinger:
     public static int computeScrollDuration()
     public final void internalPostOnAnimation()
-    public final void postOnAnimation()
-    public static void smoothScrollBy()
     public final void stop()
 androidx.recyclerview.widget.RecyclerView$ViewHolder:
     public abstract void createPayloadsIfNeeded()
@@ -17076,13 +17099,12 @@ androidx.recyclerview.widget.RecyclerView:
     public androidx.recyclerview.widget.RecyclerView$ChildDrawingOrderCallback mChildDrawingOrderCallback
     public boolean mEnableFastScroller
     public java.util.List mOnChildAttachStateListeners
-    public androidx.recyclerview.widget.RecyclerView$OnFlingListener mOnFlingListener
     public androidx.recyclerview.widget.RecyclerView$RecyclerListener mRecyclerListener
     public static void absorbGlows()
     public static void addItemDecoration()
     public static void addItemDecoration$1()
     public static void addOnItemTouchListener()
-    public static void addOnScrollListener()
+    public final void addOnScrollListener(androidx.recyclerview.widget.RecyclerView$OnScrollListener)
     public static void animateAppearance()
     public static void animateChange()
     public static void animateDisappearance()
@@ -17104,6 +17126,7 @@ androidx.recyclerview.widget.RecyclerView:
     public static androidx.recyclerview.widget.RecyclerView$ViewHolder findViewHolderForItemId()
     public static androidx.recyclerview.widget.RecyclerView$ViewHolder findViewHolderForPosition()
     public static boolean fling()
+    public static int getChildLayoutPosition()
     public static int getDeepestFocusedViewWithId()
     public static java.lang.String getFullClassName()
     public static float getSplineFlingDistance$1()
@@ -17135,7 +17158,7 @@ androidx.recyclerview.widget.RecyclerView:
     public static boolean removeAnimatingView()
     public static void removeItemDecoration()
     public static void removeOnItemTouchListener()
-    public static void removeOnScrollListener()
+    public final void removeOnScrollListener(androidx.recyclerview.widget.RecyclerView$OnScrollListener)
     public static void repositionShadowingViews()
     public final void resetFocusInfo()
     public static void saveFocusInfo()
@@ -17144,8 +17167,9 @@ androidx.recyclerview.widget.RecyclerView:
     public final void setChildImportantForAccessibilityInternal(androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
     public static boolean shouldDeferAccessibilityEvent()
     public static void smoothScrollBy()
-    public final void smoothScrollBy(int)
+    public final void smoothScrollBy(int,int)
     public static void smoothScrollBy$1()
+    public static void smoothScrollToPosition()
     public final void startNestedScroll(int,int)
     public static boolean stopGlowAnimations$1()
     public final void stopScroll()
@@ -17158,6 +17182,7 @@ androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate:
     public static androidx.core.view.AccessibilityDelegateCompat getItemDelegate()
     public static boolean shouldIgnore()
 androidx.recyclerview.widget.SimpleItemAnimator
+androidx.recyclerview.widget.SnapHelper
 androidx.recyclerview.widget.StaggeredGridLayoutManager$AnchorInfo:
     public final void assignCoordinateFromPadding()
     public static void assignCoordinateFromPadding$1()
@@ -17185,7 +17210,7 @@ androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState$1:
     public static androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState createFromParcel()
     public static androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState[] newArray()
 androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState:
-    public static void invalidateAnchorPositionInfo()
+    public final void invalidateAnchorPositionInfo()
     public final void invalidateSpanInfo()
 androidx.recyclerview.widget.StaggeredGridLayoutManager$Span:
     public final void appendToSpan(android.view.View)
@@ -17210,7 +17235,6 @@ androidx.recyclerview.widget.StaggeredGridLayoutManager:
     public static boolean areAllEndsEqual()
     public static boolean areAllStartsEqual()
     public static void attachViewToSpans()
-    public static int calculateScrollDirectionForPosition()
     public static boolean checkSpanForGap()
     public static int convertFocusDirectionToLayoutDirection$1()
     public static androidx.recyclerview.widget.StaggeredGridLayoutManager$LazySpanLookup$FullSpanItem createFullSpanItemFromEnd()
@@ -17228,7 +17252,7 @@ androidx.recyclerview.widget.StaggeredGridLayoutManager:
     public static void repositionToWrapContentIfNecessary()
     public final void setOrientation(int)
     public final void setReverseLayout(boolean)
-    public final void setSpanCount(int)
+    public final void setSpanCount()
     public final void updateAllRemainingSpans(int,int)
     public static boolean updateAnchorFromChildren$1()
     public static boolean updateAnchorFromPendingData$1()

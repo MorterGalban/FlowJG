@@ -3,7 +3,7 @@ Marking layout:abc_list_menu_item_layout:2131427344 reachable: referenced from C
 Marking attr:actionOverflowMenuStyle:2130903072 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:actionBarWidgetTheme:2130903050 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking bool:abc_action_bar_embed_tabs:2130968576 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:decor_content_parent:2131230811 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:decor_content_parent:2131230812 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:action_bar:2131230759 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:action_context_bar:2131230767 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:action_bar_container:2131230761 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -73,39 +73,39 @@ Marking drawable:abc_vector_test:2131165262 reachable: referenced from C:\Users\
 Marking drawable:abc_seekbar_track_material:2131165244 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:abc_list_divider_mtrl_alpha:2131165221 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking drawable:abc_dialog_material_background:2131165203 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_screen_reader_focusable:2131230903 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_accessibility_heading:2131230898 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_accessibility_pane_title:2131230899 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_state_description:2131230904 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_accessibility_clickable_spans:2131230897 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_screen_reader_focusable:2131230907 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_accessibility_heading:2131230902 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_accessibility_pane_title:2131230903 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_state_description:2131230908 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_accessibility_clickable_spans:2131230901 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:accessibility_action_clickable_span:2131230726 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_accessibility_actions:2131230896 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:split_action_bar:2131230889 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_accessibility_actions:2131230900 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:split_action_bar:2131230890 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:radioButtonStyle:2130903249 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:abc_cascading_menus_min_smallest_width:2131099670 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:pooling_container_listener_holder_tag:2131230858 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_unhandled_key_event_manager:2131230906 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_unhandled_key_listeners:2131230907 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:pooling_container_listener_holder_tag:2131230859 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_unhandled_key_event_manager:2131230910 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_unhandled_key_listeners:2131230911 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:actionBarSize:2130903043 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:action_bar_activity_content:2131230760 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:spinnerStyle:2130903270 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking layout:support_simple_spinner_dropdown_item:2131427378 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking layout:support_simple_spinner_dropdown_item:2131427379 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:buttonStyle:2130903107 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:recyclerViewStyle:2130903253 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:fastscroll_default_thickness:2131099738 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:fastscroll_minimum_range:2131099740 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking dimen:fastscroll_margin:2131099739 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:is_pooling_container_tag:2131230832 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:is_pooling_container_tag:2131230833 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:nestedScrollViewStyle:2130903230 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:checkedTextViewStyle:2130903115 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:dropDownListViewStyle:2130903160 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_tooltip:2131427355 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:message:2131230843 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:message:2131230844 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking style:Animation_AppCompat_Tooltip:2131558404 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:topPanel:2131230918 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:buttonPanel:2131230798 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:contentPanel:2131230808 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:customPanel:2131230810 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:topPanel:2131230922 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:buttonPanel:2131230799 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:contentPanel:2131230809 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:customPanel:2131230811 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:toolbarStyle:2130903319 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:toolbarNavigationButtonStyle:2130903318 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:actionBarPopupTheme:2130903042 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -120,7 +120,7 @@ Marking layout:abc_dialog_title_material:2131427340 reachable: referenced from C
 Marking layout:abc_screen_toolbar:2131427351 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_screen_simple_overlay_action_mode:2131427350 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_screen_simple:2131427349 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:title:2131230914 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:title:2131230918 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:editTextStyle:2130903164 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:ratingBarStyle:2130903250 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:actionOverflowButtonStyle:2130903071 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -128,12 +128,12 @@ Marking color:abc_decor_view_status_guard_light:2131034118 reachable: referenced
 Marking color:abc_decor_view_status_guard:2131034117 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:alpha:2130903081 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:lStar:2130903201 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:fragment_container_view_tag:2131230822 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:view_tree_lifecycle_owner:2131230944 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:view_tree_view_model_store_owner:2131230947 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:view_tree_saved_state_registry_owner:2131230946 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:view_tree_on_back_pressed_dispatcher_owner:2131230945 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:report_drawn:2131230862 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:fragment_container_view_tag:2131230823 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:view_tree_lifecycle_owner:2131230949 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:view_tree_view_model_store_owner:2131230952 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:view_tree_saved_state_registry_owner:2131230951 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:view_tree_on_back_pressed_dispatcher_owner:2131230950 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:report_drawn:2131230863 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:listMenuViewStyle:2130903212 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:abc_prepend_shortcut_label:2131492881 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:abc_menu_meta_shortcut_label:2131492877 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -145,36 +145,36 @@ Marking string:abc_menu_function_shortcut_label:2131492876 reachable: referenced
 Marking string:abc_menu_space_shortcut_label:2131492879 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:abc_menu_enter_shortcut_label:2131492875 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking string:abc_menu_delete_shortcut_label:2131492874 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:shortcut:2131230883 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:submenuarrow:2131230893 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:group_divider:2131230823 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:content:2131230807 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:shortcut:2131230884 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:submenuarrow:2131230894 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:group_divider:2131230824 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:content:2131230808 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_list_menu_item_radio:2131427345 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_list_menu_item_checkbox:2131427342 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_list_menu_item_icon:2131427343 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:autoCompleteTextViewStyle:2130903085 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_cascading_menu_item_layout:2131427339 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_window_insets_animation_callback:2131230908 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_on_apply_window_listener:2131230900 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_window_insets_animation_callback:2131230912 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_on_apply_window_listener:2131230904 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking style:Theme_AppCompat_Light:2131558658 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:spacer:2131230887 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:spacer:2131230888 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking style:Theme_AppCompat_Empty:2131558657 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:dialogTheme:2130903144 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:alertDialogTheme:2130903079 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:parentPanel:2131230854 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:scrollView:2131230871 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:parentPanel:2131230855 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:scrollView:2131230872 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:alertDialogCenterButtons:2130903077 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:title_template:2131230916 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:title_template:2131230920 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking id:alertTitle:2131230779 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:textSpacerNoButtons:2131230911 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:titleDividerNoCustom:2131230915 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:textSpacerNoTitle:2131230912 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:scrollIndicatorUp:2131230870 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:scrollIndicatorDown:2131230869 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:textSpacerNoButtons:2131230915 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:titleDividerNoCustom:2131230919 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:textSpacerNoTitle:2131230916 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:scrollIndicatorUp:2131230871 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:scrollIndicatorDown:2131230870 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:checkboxStyle:2130903114 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:alertDialogStyle:2130903078 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_on_receive_content_mime_types:2131230902 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
-Marking id:tag_on_receive_content_listener:2131230901 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_on_receive_content_mime_types:2131230906 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
+Marking id:tag_on_receive_content_listener:2131230905 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_action_menu_layout:2131427331 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking layout:abc_action_menu_item_layout:2131427330 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
 Marking attr:actionModeStyle:2130903068 reachable: referenced from C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\dex\release\minifyReleaseWithR8\classes.dex
@@ -399,6 +399,7 @@ centerColor
 emojiCompat
 ext:
 state
+tabSnes
 CompanionObject
 element
 R1
@@ -437,7 +438,6 @@ dimen
 klass.interfaces
 java.util.ListIterator
 performStopActivity
-tvTitle
 result_
 kotlin.Double
 AppCompatDelegate
@@ -494,6 +494,7 @@ pair
 target
 endY
 endX
+$holder
 android.intent.action.VIEW
 short
 startY
@@ -590,6 +591,7 @@ getModule
 parent
 gradientRadius
 fig
+tvCounter
 kotlin.Cloneable
 libsnes9x2010.so
 path
@@ -631,6 +633,7 @@ androidx.view.accessibility.Accessibi...
 ToggleButton
 set
 ACTION_IME_ENTER
+tvSelectedTitle
 transition
 computeFitSystemWindows
 DETACH
@@ -759,9 +762,9 @@ separator
 entry
 ROM
 entries
-1.0
 null
 font_italic
+1.2
 androidx.lifecycle.internal.SavedStat...
 objectAnimator
 ComplexColorCompat
@@ -872,9 +875,11 @@ TypefaceCompatApi21Impl
 collection
 map_
 archivo_img
+tabNes
 profileInstalled
 fragment_
 viewModel
+tabAll
 androidx.lifecycle.internal.SavedStat...
 /sys/devices/system/cpu/cpu0/cpufreq/...
 romFileName
@@ -996,7 +1001,7 @@ boolean
 trimPathOffset
 category
 jonaflow_jni
-Marking id:ivQrCode:2131230836 used because it matches string pool constant ivQr
+Marking id:ivQrCode:2131230837 used because it matches string pool constant ivQr
 Marking id:add:2131230778 used because it matches string pool constant add
 Marking attr:listChoiceBackgroundIndicator:2130903206 used because it matches string pool constant list
 Marking attr:listChoiceIndicatorMultipleAnimated:2130903207 used because it matches string pool constant list
@@ -1013,10 +1018,10 @@ Marking attr:listPreferredItemPaddingEnd:2130903217 used because it matches stri
 Marking attr:listPreferredItemPaddingLeft:2130903218 used because it matches string pool constant list
 Marking attr:listPreferredItemPaddingRight:2130903219 used because it matches string pool constant list
 Marking attr:listPreferredItemPaddingStart:2130903220 used because it matches string pool constant list
-Marking id:listMode:2131230841 used because it matches string pool constant list
-Marking id:list_item:2131230842 used because it matches string pool constant list
-Marking id:tvStorageSummary:2131230938 used because it matches string pool constant tvStorageSummary
-Marking id:tvSystemSpecs:2131230939 used because it matches string pool constant tvSystemSpecs
+Marking id:listMode:2131230842 used because it matches string pool constant list
+Marking id:list_item:2131230843 used because it matches string pool constant list
+Marking id:tvStorageSummary:2131230943 used because it matches string pool constant tvStorageSummary
+Marking id:tvSystemSpecs:2131230944 used because it matches string pool constant tvSystemSpecs
 Marking attr:nestedScrollViewStyle:2130903230 used because it matches string pool constant nes
 Marking id:accessibility_action_clickable_span:2131230726 used because it matches string pool constant accessibility
 Marking id:accessibility_custom_action_0:2131230727 used because it matches string pool constant accessibility
@@ -1053,13 +1058,14 @@ Marking id:accessibility_custom_action_8:2131230757 used because it matches stri
 Marking id:accessibility_custom_action_9:2131230758 used because it matches string pool constant accessibility
 Marking attr:emojiCompatEnabled:2130903166 used because it matches string pool constant emojiCompat
 Marking attr:state_above_anchor:2130903274 used because it matches string pool constant state
-Marking id:tvEmptyReceived:2131230923 used because it matches string pool constant tvEmpty
+Marking id:tabSnes:2131230899 used because it matches string pool constant tabSnes
+Marking id:tvEmptyReceived:2131230926 used because it matches string pool constant tvEmpty
 Marking attr:viewInflaterClass:2130903327 used because it matches string pool constant view
-Marking id:view_tree_lifecycle_owner:2131230944 used because it matches string pool constant view
-Marking id:view_tree_on_back_pressed_dispatcher_owner:2131230945 used because it matches string pool constant view
-Marking id:view_tree_saved_state_registry_owner:2131230946 used because it matches string pool constant view
-Marking id:view_tree_view_model_store_owner:2131230947 used because it matches string pool constant view
-Marking id:pbRam:2131230856 used because it matches string pool constant pbRam
+Marking id:view_tree_lifecycle_owner:2131230949 used because it matches string pool constant view
+Marking id:view_tree_on_back_pressed_dispatcher_owner:2131230950 used because it matches string pool constant view
+Marking id:view_tree_saved_state_registry_owner:2131230951 used because it matches string pool constant view
+Marking id:view_tree_view_model_store_owner:2131230952 used because it matches string pool constant view
+Marking id:pbRam:2131230857 used because it matches string pool constant pbRam
 Marking color:androidx_core_ripple_material_light:2131034139 used because it matches string pool constant android
 Marking color:androidx_core_secondary_text_default_material_light:2131034140 used because it matches string pool constant android
 Marking string:androidx_startup:2131492891 used because it matches string pool constant android
@@ -1080,9 +1086,9 @@ Marking attr:buttonTint:2130903109 used because it matches string pool constant 
 Marking attr:buttonTintMode:2130903110 used because it matches string pool constant button
 Marking color:button_material_dark:2131034155 used because it matches string pool constant button
 Marking color:button_material_light:2131034156 used because it matches string pool constant button
-Marking id:buttonPanel:2131230798 used because it matches string pool constant button
+Marking id:buttonPanel:2131230799 used because it matches string pool constant button
 Marking attr:shortcutMatchRequired:2130903261 used because it matches string pool constant short
-Marking id:shortcut:2131230883 used because it matches string pool constant short
+Marking id:shortcut:2131230884 used because it matches string pool constant short
 Marking attr:windowActionBar:2130903329 used because it matches string pool constant window
 Marking attr:windowActionBarOverlay:2130903330 used because it matches string pool constant window
 Marking attr:windowActionModeOverlay:2130903331 used because it matches string pool constant window
@@ -1097,12 +1103,13 @@ Marking attr:itemPadding:2130903200 used because it matches string pool constant
 Marking dimen:item_touch_helper_max_drag_scroll_per_frame:2131099748 used because it matches string pool constant item
 Marking dimen:item_touch_helper_swipe_escape_max_velocity:2131099749 used because it matches string pool constant item
 Marking dimen:item_touch_helper_swipe_escape_velocity:2131099750 used because it matches string pool constant item
-Marking id:item_touch_helper_previous_elevation:2131230834 used because it matches string pool constant item
+Marking id:item_touch_helper_previous_elevation:2131230835 used because it matches string pool constant item
 Marking layout:item_button_map:2131427366 used because it matches string pool constant item
 Marking layout:item_received_file:2131427367 used because it matches string pool constant item
 Marking layout:item_rom_card:2131427368 used because it matches string pool constant item
-Marking id:tvCleanStatus:2131230921 used because it matches string pool constant tvCleanStatus
-Marking id:tvRamSummary:2131230933 used because it matches string pool constant tvRamSummary
+Marking layout:item_rom_coverflow:2131427369 used because it matches string pool constant item
+Marking id:tvCleanStatus:2131230924 used because it matches string pool constant tvCleanStatus
+Marking id:tvRamSummary:2131230937 used because it matches string pool constant tvRamSummary
 Marking color:notification_action_color_filter:2131034184 used because it matches string pool constant notification
 Marking color:notification_icon_bg_color:2131034185 used because it matches string pool constant notification
 Marking dimen:notification_action_icon_size:2131099751 used because it matches string pool constant notification
@@ -1132,18 +1139,18 @@ Marking drawable:notification_oversize_large_icon_bg:2131165292 used because it 
 Marking drawable:notification_template_icon_bg:2131165293 used because it matches string pool constant notification
 Marking drawable:notification_template_icon_low_bg:2131165294 used because it matches string pool constant notification
 Marking drawable:notification_tile_bg:2131165295 used because it matches string pool constant notification
-Marking id:notification_background:2131230849 used because it matches string pool constant notification
-Marking id:notification_main_column:2131230850 used because it matches string pool constant notification
-Marking id:notification_main_column_container:2131230851 used because it matches string pool constant notification
-Marking layout:notification_action:2131427369 used because it matches string pool constant notification
-Marking layout:notification_action_tombstone:2131427370 used because it matches string pool constant notification
-Marking layout:notification_template_custom_big:2131427371 used because it matches string pool constant notification
-Marking layout:notification_template_icon_group:2131427372 used because it matches string pool constant notification
-Marking layout:notification_template_part_chronometer:2131427373 used because it matches string pool constant notification
-Marking layout:notification_template_part_time:2131427374 used because it matches string pool constant notification
-Marking id:group_divider:2131230823 used because it matches string pool constant group
-Marking id:pauseOverlay:2131230855 used because it matches string pool constant pauseOverlay
-Marking id:parentPanel:2131230854 used because it matches string pool constant parent
+Marking id:notification_background:2131230850 used because it matches string pool constant notification
+Marking id:notification_main_column:2131230851 used because it matches string pool constant notification
+Marking id:notification_main_column_container:2131230852 used because it matches string pool constant notification
+Marking layout:notification_action:2131427370 used because it matches string pool constant notification
+Marking layout:notification_action_tombstone:2131427371 used because it matches string pool constant notification
+Marking layout:notification_template_custom_big:2131427372 used because it matches string pool constant notification
+Marking layout:notification_template_icon_group:2131427373 used because it matches string pool constant notification
+Marking layout:notification_template_part_chronometer:2131427374 used because it matches string pool constant notification
+Marking layout:notification_template_part_time:2131427375 used because it matches string pool constant notification
+Marking id:group_divider:2131230824 used because it matches string pool constant group
+Marking id:pauseOverlay:2131230856 used because it matches string pool constant pauseOverlay
+Marking id:parentPanel:2131230855 used because it matches string pool constant parent
 Marking attr:arrowHeadLength:2130903083 used because it matches string pool constant ar
 Marking attr:arrowShaftLength:2130903084 used because it matches string pool constant ar
 Marking attr:font:2130903174 used because it matches string pool constant font
@@ -1158,7 +1165,7 @@ Marking attr:fontProviderSystemFontFamily:2130903182 used because it matches str
 Marking attr:fontStyle:2130903183 used because it matches string pool constant font
 Marking attr:fontVariationSettings:2130903184 used because it matches string pool constant font
 Marking attr:fontWeight:2130903185 used because it matches string pool constant font
-Marking id:end:2131230818 used because it matches string pool constant en
+Marking id:end:2131230819 used because it matches string pool constant en
 Marking attr:title:2130903308 used because it matches string pool constant title
 Marking attr:titleMargin:2130903309 used because it matches string pool constant title
 Marking attr:titleMarginBottom:2130903310 used because it matches string pool constant title
@@ -1169,9 +1176,9 @@ Marking attr:titleMargins:2130903314 used because it matches string pool constan
 Marking attr:titleTextAppearance:2130903315 used because it matches string pool constant title
 Marking attr:titleTextColor:2130903316 used because it matches string pool constant title
 Marking attr:titleTextStyle:2130903317 used because it matches string pool constant title
-Marking id:title:2131230914 used because it matches string pool constant title
-Marking id:titleDividerNoCustom:2131230915 used because it matches string pool constant title
-Marking id:title_template:2131230916 used because it matches string pool constant title
+Marking id:title:2131230918 used because it matches string pool constant title
+Marking id:titleDividerNoCustom:2131230919 used because it matches string pool constant title
+Marking id:title_template:2131230920 used because it matches string pool constant title
 Marking attr:contentDescription:2130903132 used because it matches string pool constant content
 Marking attr:contentInsetEnd:2130903133 used because it matches string pool constant content
 Marking attr:contentInsetEndWithActions:2130903134 used because it matches string pool constant content
@@ -1179,27 +1186,28 @@ Marking attr:contentInsetLeft:2130903135 used because it matches string pool con
 Marking attr:contentInsetRight:2130903136 used because it matches string pool constant content
 Marking attr:contentInsetStart:2130903137 used because it matches string pool constant content
 Marking attr:contentInsetStartWithNavigation:2130903138 used because it matches string pool constant content
-Marking id:content:2131230807 used because it matches string pool constant content
-Marking id:contentPanel:2131230808 used because it matches string pool constant content
+Marking id:content:2131230808 used because it matches string pool constant content
+Marking id:contentPanel:2131230809 used because it matches string pool constant content
 Marking attr:alpha:2130903081 used because it matches string pool constant alpha
 Marking attr:alphabeticModifiers:2130903082 used because it matches string pool constant alpha
-Marking id:tvHeapDetail:2131230924 used because it matches string pool constant tvHeapDetail
-Marking id:pbStorage:2131230857 used because it matches string pool constant pbStorage
+Marking id:tvHeapDetail:2131230928 used because it matches string pool constant tvHeapDetail
+Marking id:pbStorage:2131230858 used because it matches string pool constant pbStorage
 Marking attr:itemPadding:2130903200 used because it matches string pool constant it
 Marking dimen:item_touch_helper_max_drag_scroll_per_frame:2131099748 used because it matches string pool constant it
 Marking dimen:item_touch_helper_swipe_escape_max_velocity:2131099749 used because it matches string pool constant it
 Marking dimen:item_touch_helper_swipe_escape_velocity:2131099750 used because it matches string pool constant it
-Marking id:italic:2131230833 used because it matches string pool constant it
-Marking id:item_touch_helper_previous_elevation:2131230834 used because it matches string pool constant it
+Marking id:italic:2131230834 used because it matches string pool constant it
+Marking id:item_touch_helper_previous_elevation:2131230835 used because it matches string pool constant it
 Marking layout:item_button_map:2131427366 used because it matches string pool constant it
 Marking layout:item_received_file:2131427367 used because it matches string pool constant it
 Marking layout:item_rom_card:2131427368 used because it matches string pool constant it
+Marking layout:item_rom_coverflow:2131427369 used because it matches string pool constant it
 Marking xml:file_paths:2131689472 used because it matches string pool constant file
 Marking attr:menu:2130903225 used because it matches string pool constant menu
 Marking string:menu_header_subtitle:2131492909 used because it matches string pool constant menu
-Marking id:btnResumeGame:2131230796 used because it matches string pool constant btnResume
+Marking id:btnResumeGame:2131230797 used because it matches string pool constant btnResume
 Marking attr:tintMode:2130903307 used because it matches string pool constant tintMode
-Marking id:tvStorageDetail:2131230937 used because it matches string pool constant tvStorageDetail
+Marking id:tvStorageDetail:2131230942 used because it matches string pool constant tvStorageDetail
 Marking attr:drawableBottomCompat:2130903150 used because it matches string pool constant drawable
 Marking attr:drawableEndCompat:2130903151 used because it matches string pool constant drawable
 Marking attr:drawableLeftCompat:2130903152 used because it matches string pool constant drawable
@@ -1225,10 +1233,11 @@ Marking attr:subtitleTextAppearance:2130903278 used because it matches string po
 Marking attr:subtitleTextColor:2130903279 used because it matches string pool constant su
 Marking attr:subtitleTextStyle:2130903280 used because it matches string pool constant su
 Marking attr:suggestionRowLayout:2130903281 used because it matches string pool constant su
-Marking id:submenuarrow:2131230893 used because it matches string pool constant su
-Marking id:submit_area:2131230894 used because it matches string pool constant su
-Marking layout:support_simple_spinner_dropdown_item:2131427378 used because it matches string pool constant su
-Marking id:up:2131230942 used because it matches string pool constant up
+Marking id:submenuarrow:2131230894 used because it matches string pool constant su
+Marking id:submit_area:2131230895 used because it matches string pool constant su
+Marking layout:support_simple_spinner_dropdown_item:2131427379 used because it matches string pool constant su
+Marking id:up:2131230947 used because it matches string pool constant up
+Marking id:tabNes:2131230898 used because it matches string pool constant tabNes
 Marking anim:fragment_fast_out_extra_slow_in:2130771992 used because it matches string pool constant fragment_
 Marking animator:fragment_close_enter:2130837504 used because it matches string pool constant fragment_
 Marking animator:fragment_close_exit:2130837505 used because it matches string pool constant fragment_
@@ -1236,8 +1245,9 @@ Marking animator:fragment_fade_enter:2130837506 used because it matches string p
 Marking animator:fragment_fade_exit:2130837507 used because it matches string pool constant fragment_
 Marking animator:fragment_open_enter:2130837508 used because it matches string pool constant fragment_
 Marking animator:fragment_open_exit:2130837509 used because it matches string pool constant fragment_
-Marking id:fragment_container_view_tag:2131230822 used because it matches string pool constant fragment_
-Marking id:tvPauseTitle:2131230932 used because it matches string pool constant tvPauseTitle
+Marking id:fragment_container_view_tag:2131230823 used because it matches string pool constant fragment_
+Marking id:tabAll:2131230896 used because it matches string pool constant tabAll
+Marking id:tvPauseTitle:2131230936 used because it matches string pool constant tvPauseTitle
 Marking anim:fragment_fast_out_extra_slow_in:2130771992 used because it matches string pool constant fragment
 Marking animator:fragment_close_enter:2130837504 used because it matches string pool constant fragment
 Marking animator:fragment_close_exit:2130837505 used because it matches string pool constant fragment
@@ -1245,7 +1255,7 @@ Marking animator:fragment_fade_enter:2130837506 used because it matches string p
 Marking animator:fragment_fade_exit:2130837507 used because it matches string pool constant fragment
 Marking animator:fragment_open_enter:2130837508 used because it matches string pool constant fragment
 Marking animator:fragment_open_exit:2130837509 used because it matches string pool constant fragment
-Marking id:fragment_container_view_tag:2131230822 used because it matches string pool constant fragment
+Marking id:fragment_container_view_tag:2131230823 used because it matches string pool constant fragment
 @anim/abc_fade_in : reachable=false
 @anim/abc_fade_out : reachable=false
 @anim/abc_grow_fade_in_from_bottom : reachable=false
@@ -1753,7 +1763,7 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @color/switch_thumb_normal_material_dark : reachable=false
 @color/switch_thumb_normal_material_light : reachable=false
 @color/text_primary : reachable=false
-@color/text_secondary : reachable=false
+@color/text_secondary : reachable=true
 @color/tooltip_background_dark : reachable=false
 @color/tooltip_background_light : reachable=false
 @dimen/abc_action_bar_content_inset_material : reachable=false
@@ -2193,6 +2203,7 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @id/btnCleanRam : reachable=true
 @id/btnControllerSettings : reachable=true
 @id/btnExitGame : reachable=true
+@id/btnHintPlay : reachable=false
 @id/btnLoadState : reachable=true
 @id/btnRefreshInfo : reachable=true
 @id/btnResetDs4 : reachable=true
@@ -2296,7 +2307,10 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @id/src_over : reachable=false
 @id/submenuarrow : reachable=true
 @id/submit_area : reachable=true
+@id/tabAll : reachable=true
 @id/tabMode : reachable=false
+@id/tabNes : reachable=true
+@id/tabSnes : reachable=true
 @id/tag_accessibility_actions : reachable=true
 @id/tag_accessibility_clickable_spans : reachable=true
 @id/tag_accessibility_heading : reachable=true
@@ -2321,10 +2335,10 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @id/top : reachable=false
 @id/topPanel : reachable=true
 @id/tvCaptureHint : reachable=true
-@id/tvCatalogTitle : reachable=true
 @id/tvCleanStatus : reachable=true
 @id/tvConsoleBadge : reachable=true
 @id/tvEmptyReceived : reachable=true
+@id/tvGameCounter : reachable=true
 @id/tvHeapDetail : reachable=true
 @id/tvItemCategory : reachable=true
 @id/tvItemDest : reachable=true
@@ -2335,7 +2349,8 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @id/tvMenuBadge : reachable=false
 @id/tvPauseTitle : reachable=true
 @id/tvRamSummary : reachable=true
-@id/tvRomTitle : reachable=true
+@id/tvRomTitle : reachable=false
+@id/tvSelectedGameTitle : reachable=true
 @id/tvServerStatus : reachable=true
 @id/tvServerUrl : reachable=true
 @id/tvStorageDetail : reachable=true
@@ -2487,12 +2502,13 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
     @dimen/tooltip_vertical_padding
 @layout/activity_catalog : reachable=true
     @color/bg_abyss
-    @string/card_emulator_title
-    @drawable/ic_gamepad_neon
+    @drawable/bg_info_card
+    @color/text_secondary
     @color/neon_cyan
-    @drawable/bg_neon_button_selector
+    @drawable/bg_neon_card_selector
     @color/text_primary
-    @string/btn_back
+    @color/neon_gold
+    @color/neon_crimson
 @layout/activity_controller_settings : reachable=true
     @color/bg_abyss
     @color/neon_gold
@@ -2583,6 +2599,12 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
     @drawable/bg_info_card
     @color/neon_gold
     @color/text_primary
+@layout/item_rom_coverflow : reachable=true
+    @drawable/bg_neon_card_selector
+    @color/bg_abyss
+    @drawable/ic_gamepad_neon
+    @drawable/bg_info_card
+    @color/neon_gold
 @layout/notification_action : reachable=true
     @style/Widget_Compat_NotificationActionContainer
     @dimen/notification_action_icon_size
@@ -4254,6 +4276,7 @@ The root reachable resources are:
  color:neon_gold:2131034183
  color:notification_action_color_filter:2131034184
  color:notification_icon_bg_color:2131034185
+ color:text_secondary:2131034207
  dimen:abc_cascading_menus_min_smallest_width:2131099670
  dimen:abc_config_prefDialogWidth:2131099671
  dimen:abc_star_big:2131099707
@@ -4394,96 +4417,99 @@ The root reachable resources are:
  id:btnCleanRam:2131230789
  id:btnControllerSettings:2131230790
  id:btnExitGame:2131230791
- id:btnLoadState:2131230792
- id:btnRefreshInfo:2131230793
- id:btnResetDs4:2131230794
- id:btnResetGame:2131230795
- id:btnResumeGame:2131230796
- id:btnSaveState:2131230797
- id:buttonPanel:2131230798
- id:cardEmulator:2131230799
- id:cardSendFiles:2131230800
- id:cardTvInfo:2131230801
- id:content:2131230807
- id:contentPanel:2131230808
- id:customPanel:2131230810
- id:decor_content_parent:2131230811
- id:emuSurfaceView:2131230817
- id:end:2131230818
- id:fragment_container_view_tag:2131230822
- id:group_divider:2131230823
- id:is_pooling_container_tag:2131230832
- id:italic:2131230833
- id:item_touch_helper_previous_elevation:2131230834
- id:ivFallbackIcon:2131230835
- id:ivQrCode:2131230836
- id:ivRomCover:2131230837
- id:listMode:2131230841
- id:list_item:2131230842
- id:message:2131230843
- id:notification_background:2131230849
- id:notification_main_column:2131230850
- id:notification_main_column_container:2131230851
- id:parentPanel:2131230854
- id:pauseOverlay:2131230855
- id:pbRam:2131230856
- id:pbStorage:2131230857
- id:pooling_container_listener_holder_tag:2131230858
- id:report_drawn:2131230862
- id:rvButtonMap:2131230865
- id:rvReceivedFiles:2131230866
- id:rvRomCatalog:2131230867
- id:scrollIndicatorDown:2131230869
- id:scrollIndicatorUp:2131230870
- id:scrollView:2131230871
- id:shortcut:2131230883
- id:spacer:2131230887
- id:split_action_bar:2131230889
- id:submenuarrow:2131230893
- id:submit_area:2131230894
- id:tag_accessibility_actions:2131230896
- id:tag_accessibility_clickable_spans:2131230897
- id:tag_accessibility_heading:2131230898
- id:tag_accessibility_pane_title:2131230899
- id:tag_on_apply_window_listener:2131230900
- id:tag_on_receive_content_listener:2131230901
- id:tag_on_receive_content_mime_types:2131230902
- id:tag_screen_reader_focusable:2131230903
- id:tag_state_description:2131230904
- id:tag_unhandled_key_event_manager:2131230906
- id:tag_unhandled_key_listeners:2131230907
- id:tag_window_insets_animation_callback:2131230908
- id:textSpacerNoButtons:2131230911
- id:textSpacerNoTitle:2131230912
- id:title:2131230914
- id:titleDividerNoCustom:2131230915
- id:title_template:2131230916
- id:topPanel:2131230918
- id:tvCaptureHint:2131230919
- id:tvCatalogTitle:2131230920
- id:tvCleanStatus:2131230921
- id:tvConsoleBadge:2131230922
- id:tvEmptyReceived:2131230923
- id:tvHeapDetail:2131230924
- id:tvItemCategory:2131230925
- id:tvItemDest:2131230926
- id:tvItemName:2131230927
- id:tvItemSize:2131230928
- id:tvMapAssignedKey:2131230929
- id:tvMapButtonLabel:2131230930
- id:tvPauseTitle:2131230932
- id:tvRamSummary:2131230933
- id:tvRomTitle:2131230934
- id:tvServerStatus:2131230935
- id:tvServerUrl:2131230936
- id:tvStorageDetail:2131230937
- id:tvStorageSummary:2131230938
- id:tvSystemSpecs:2131230939
- id:up:2131230942
- id:view_tree_lifecycle_owner:2131230944
- id:view_tree_on_back_pressed_dispatcher_owner:2131230945
- id:view_tree_saved_state_registry_owner:2131230946
- id:view_tree_view_model_store_owner:2131230947
+ id:btnLoadState:2131230793
+ id:btnRefreshInfo:2131230794
+ id:btnResetDs4:2131230795
+ id:btnResetGame:2131230796
+ id:btnResumeGame:2131230797
+ id:btnSaveState:2131230798
+ id:buttonPanel:2131230799
+ id:cardEmulator:2131230800
+ id:cardSendFiles:2131230801
+ id:cardTvInfo:2131230802
+ id:content:2131230808
+ id:contentPanel:2131230809
+ id:customPanel:2131230811
+ id:decor_content_parent:2131230812
+ id:emuSurfaceView:2131230818
+ id:end:2131230819
+ id:fragment_container_view_tag:2131230823
+ id:group_divider:2131230824
+ id:is_pooling_container_tag:2131230833
+ id:italic:2131230834
+ id:item_touch_helper_previous_elevation:2131230835
+ id:ivFallbackIcon:2131230836
+ id:ivQrCode:2131230837
+ id:ivRomCover:2131230838
+ id:listMode:2131230842
+ id:list_item:2131230843
+ id:message:2131230844
+ id:notification_background:2131230850
+ id:notification_main_column:2131230851
+ id:notification_main_column_container:2131230852
+ id:parentPanel:2131230855
+ id:pauseOverlay:2131230856
+ id:pbRam:2131230857
+ id:pbStorage:2131230858
+ id:pooling_container_listener_holder_tag:2131230859
+ id:report_drawn:2131230863
+ id:rvButtonMap:2131230866
+ id:rvReceivedFiles:2131230867
+ id:rvRomCatalog:2131230868
+ id:scrollIndicatorDown:2131230870
+ id:scrollIndicatorUp:2131230871
+ id:scrollView:2131230872
+ id:shortcut:2131230884
+ id:spacer:2131230888
+ id:split_action_bar:2131230890
+ id:submenuarrow:2131230894
+ id:submit_area:2131230895
+ id:tabAll:2131230896
+ id:tabNes:2131230898
+ id:tabSnes:2131230899
+ id:tag_accessibility_actions:2131230900
+ id:tag_accessibility_clickable_spans:2131230901
+ id:tag_accessibility_heading:2131230902
+ id:tag_accessibility_pane_title:2131230903
+ id:tag_on_apply_window_listener:2131230904
+ id:tag_on_receive_content_listener:2131230905
+ id:tag_on_receive_content_mime_types:2131230906
+ id:tag_screen_reader_focusable:2131230907
+ id:tag_state_description:2131230908
+ id:tag_unhandled_key_event_manager:2131230910
+ id:tag_unhandled_key_listeners:2131230911
+ id:tag_window_insets_animation_callback:2131230912
+ id:textSpacerNoButtons:2131230915
+ id:textSpacerNoTitle:2131230916
+ id:title:2131230918
+ id:titleDividerNoCustom:2131230919
+ id:title_template:2131230920
+ id:topPanel:2131230922
+ id:tvCaptureHint:2131230923
+ id:tvCleanStatus:2131230924
+ id:tvConsoleBadge:2131230925
+ id:tvEmptyReceived:2131230926
+ id:tvGameCounter:2131230927
+ id:tvHeapDetail:2131230928
+ id:tvItemCategory:2131230929
+ id:tvItemDest:2131230930
+ id:tvItemName:2131230931
+ id:tvItemSize:2131230932
+ id:tvMapAssignedKey:2131230933
+ id:tvMapButtonLabel:2131230934
+ id:tvPauseTitle:2131230936
+ id:tvRamSummary:2131230937
+ id:tvSelectedGameTitle:2131230939
+ id:tvServerStatus:2131230940
+ id:tvServerUrl:2131230941
+ id:tvStorageDetail:2131230942
+ id:tvStorageSummary:2131230943
+ id:tvSystemSpecs:2131230944
+ id:up:2131230947
+ id:view_tree_lifecycle_owner:2131230949
+ id:view_tree_on_back_pressed_dispatcher_owner:2131230950
+ id:view_tree_saved_state_registry_owner:2131230951
+ id:view_tree_view_model_store_owner:2131230952
  layout:abc_action_bar_title_item:2131427328
  layout:abc_action_menu_item_layout:2131427330
  layout:abc_action_menu_layout:2131427331
@@ -4511,13 +4537,14 @@ The root reachable resources are:
  layout:item_button_map:2131427366
  layout:item_received_file:2131427367
  layout:item_rom_card:2131427368
- layout:notification_action:2131427369
- layout:notification_action_tombstone:2131427370
- layout:notification_template_custom_big:2131427371
- layout:notification_template_icon_group:2131427372
- layout:notification_template_part_chronometer:2131427373
- layout:notification_template_part_time:2131427374
- layout:support_simple_spinner_dropdown_item:2131427378
+ layout:item_rom_coverflow:2131427369
+ layout:notification_action:2131427370
+ layout:notification_action_tombstone:2131427371
+ layout:notification_template_custom_big:2131427372
+ layout:notification_template_icon_group:2131427373
+ layout:notification_template_part_chronometer:2131427374
+ layout:notification_template_part_time:2131427375
+ layout:support_simple_spinner_dropdown_item:2131427379
  string:abc_action_bar_up_description:2131492865
  string:abc_menu_alt_shortcut_label:2131492872
  string:abc_menu_ctrl_shortcut_label:2131492873
@@ -4651,75 +4678,77 @@ Unused resources are:
  id:beginning:2131230782
  id:blocking:2131230783
  id:bottom:2131230784
- id:center_vertical:2131230802
- id:checkbox:2131230803
- id:checked:2131230804
- id:chronometer:2131230805
- id:collapseActionView:2131230806
- id:custom:2131230809
- id:default_activity_button:2131230812
- id:dialog_button:2131230813
- id:disableHome:2131230814
- id:edit_query:2131230815
- id:edit_text_id:2131230816
- id:expand_activities_button:2131230819
- id:expanded_menu:2131230820
- id:forever:2131230821
- id:hide_ime_id:2131230824
- id:home:2131230825
- id:homeAsUp:2131230826
- id:icon:2131230827
- id:icon_group:2131230828
- id:ifRoom:2131230829
- id:image:2131230830
- id:info:2131230831
- id:ivSplashHelm:2131230838
- id:line1:2131230839
- id:line3:2131230840
- id:middle:2131230844
- id:multiply:2131230845
- id:never:2131230846
- id:none:2131230847
- id:normal:2131230848
- id:off:2131230852
- id:on:2131230853
- id:progress_circular:2131230859
- id:progress_horizontal:2131230860
- id:radio:2131230861
- id:right_icon:2131230863
- id:right_side:2131230864
- id:screen:2131230868
- id:search_badge:2131230872
- id:search_bar:2131230873
- id:search_button:2131230874
- id:search_close_btn:2131230875
- id:search_edit_frame:2131230876
- id:search_go_btn:2131230877
- id:search_mag_icon:2131230878
- id:search_plate:2131230879
- id:search_src_text:2131230880
- id:search_voice_btn:2131230881
- id:select_dialog_listview:2131230882
- id:showCustom:2131230884
- id:showHome:2131230885
- id:showTitle:2131230886
- id:special_effects_controller_view_tag:2131230888
- id:src_atop:2131230890
- id:src_in:2131230891
- id:src_over:2131230892
- id:tabMode:2131230895
- id:tag_transition_group:2131230905
- id:text:2131230909
- id:text2:2131230910
- id:time:2131230913
- id:top:2131230917
- id:tvMenuBadge:2131230931
- id:unchecked:2131230940
- id:uniform:2131230941
- id:useLogo:2131230943
- id:visible_removing_fragment_view_tag:2131230948
- id:withText:2131230949
- id:wrap_content:2131230950
+ id:btnHintPlay:2131230792
+ id:center_vertical:2131230803
+ id:checkbox:2131230804
+ id:checked:2131230805
+ id:chronometer:2131230806
+ id:collapseActionView:2131230807
+ id:custom:2131230810
+ id:default_activity_button:2131230813
+ id:dialog_button:2131230814
+ id:disableHome:2131230815
+ id:edit_query:2131230816
+ id:edit_text_id:2131230817
+ id:expand_activities_button:2131230820
+ id:expanded_menu:2131230821
+ id:forever:2131230822
+ id:hide_ime_id:2131230825
+ id:home:2131230826
+ id:homeAsUp:2131230827
+ id:icon:2131230828
+ id:icon_group:2131230829
+ id:ifRoom:2131230830
+ id:image:2131230831
+ id:info:2131230832
+ id:ivSplashHelm:2131230839
+ id:line1:2131230840
+ id:line3:2131230841
+ id:middle:2131230845
+ id:multiply:2131230846
+ id:never:2131230847
+ id:none:2131230848
+ id:normal:2131230849
+ id:off:2131230853
+ id:on:2131230854
+ id:progress_circular:2131230860
+ id:progress_horizontal:2131230861
+ id:radio:2131230862
+ id:right_icon:2131230864
+ id:right_side:2131230865
+ id:screen:2131230869
+ id:search_badge:2131230873
+ id:search_bar:2131230874
+ id:search_button:2131230875
+ id:search_close_btn:2131230876
+ id:search_edit_frame:2131230877
+ id:search_go_btn:2131230878
+ id:search_mag_icon:2131230879
+ id:search_plate:2131230880
+ id:search_src_text:2131230881
+ id:search_voice_btn:2131230882
+ id:select_dialog_listview:2131230883
+ id:showCustom:2131230885
+ id:showHome:2131230886
+ id:showTitle:2131230887
+ id:special_effects_controller_view_tag:2131230889
+ id:src_atop:2131230891
+ id:src_in:2131230892
+ id:src_over:2131230893
+ id:tabMode:2131230897
+ id:tag_transition_group:2131230909
+ id:text:2131230913
+ id:text2:2131230914
+ id:time:2131230917
+ id:top:2131230921
+ id:tvMenuBadge:2131230935
+ id:tvRomTitle:2131230938
+ id:unchecked:2131230945
+ id:uniform:2131230946
+ id:useLogo:2131230948
+ id:visible_removing_fragment_view_tag:2131230953
+ id:withText:2131230954
+ id:wrap_content:2131230955
  integer:cancel_button_image_alpha:2131296258
  integer:status_bar_notification_info_maxnum:2131296260
  layout:abc_action_bar_up_container:2131427329

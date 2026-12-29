@@ -746,6 +746,7 @@ id btnBackSend
 id btnCleanRam
 id btnControllerSettings
 id btnExitGame
+id btnHintPlay
 id btnLoadState
 id btnRefreshInfo
 id btnResetDs4
@@ -849,7 +850,10 @@ id src_in
 id src_over
 id submenuarrow
 id submit_area
+id tabAll
 id tabMode
+id tabNes
+id tabSnes
 id tag_accessibility_actions
 id tag_accessibility_clickable_spans
 id tag_accessibility_heading
@@ -874,10 +878,10 @@ id title_template
 id top
 id topPanel
 id tvCaptureHint
-id tvCatalogTitle
 id tvCleanStatus
 id tvConsoleBadge
 id tvEmptyReceived
+id tvGameCounter
 id tvHeapDetail
 id tvItemCategory
 id tvItemDest
@@ -889,6 +893,7 @@ id tvMenuBadge
 id tvPauseTitle
 id tvRamSummary
 id tvRomTitle
+id tvSelectedGameTitle
 id tvServerStatus
 id tvServerUrl
 id tvStorageDetail
@@ -958,6 +963,7 @@ layout ime_secondary_split_test_activity
 layout item_button_map
 layout item_received_file
 layout item_rom_card
+layout item_rom_coverflow
 layout notification_action
 layout notification_action_tombstone
 layout notification_template_custom_big

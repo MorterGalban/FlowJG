@@ -3,70 +3,176 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/bg_abyss"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:gravity="center_horizontal"
     android:orientation="vertical"
-    android:paddingHorizontal="36dp"
-    android:paddingVertical="20dp">
+    android:paddingHorizontal="28dp"
+    android:paddingVertical="18dp">
 
-    <!-- Header -->
+    <!-- Top Console Filter Bar (L1 / Consoles / R1) -->
     <LinearLayout
-        android:layout_width="match_parent"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
-        <ImageView
-            android:layout_width="34dp"
-            android:layout_height="34dp"
-            android:contentDescription="@string/card_emulator_title"
-            android:src="@drawable/ic_gamepad_neon" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="14dp"
+            android:background="@drawable/bg_info_card"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:text="L1"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/tvCatalogTitle"
-            android:layout_width="0dp"
+            android:id="@+id/tabAll"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="12dp"
-            android:layout_weight="1"
-            android:text="Catálogo SNES &amp; NES"
-            android:textColor="@color/neon_cyan"
-            android:textSize="22sp"
-            android:textStyle="bold" />
-
-        <Button
-            android:id="@+id/btnControllerSettings"
-            android:layout_width="wrap_content"
-            android:layout_height="40dp"
             android:layout_marginEnd="10dp"
-            android:background="@drawable/bg_neon_button_selector"
+            android:background="@drawable/bg_neon_card_selector"
+            android:clickable="true"
             android:focusable="true"
             android:paddingHorizontal="18dp"
-            android:text="Ajustes / Controles"
-            android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            android:textSize="13sp"
+            android:paddingVertical="6dp"
+            android:text="TODOS"
+            android:textColor="@color/neon_cyan"
+            android:textSize="14sp"
             android:textStyle="bold" />
 
-        <Button
-            android:id="@+id/btnBackCatalog"
+        <TextView
+            android:id="@+id/tabSnes"
             android:layout_width="wrap_content"
-            android:layout_height="40dp"
-            android:background="@drawable/bg_neon_button_selector"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_neon_card_selector"
+            android:clickable="true"
             android:focusable="true"
             android:paddingHorizontal="18dp"
-            android:text="@string/btn_back"
-            android:textAllCaps="false"
-            android:textColor="@color/text_primary"
-            android:textSize="13sp"
+            android:paddingVertical="6dp"
+            android:text="SNES"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tabNes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_neon_card_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="6dp"
+            android:text="NES"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:background="@drawable/bg_info_card"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="4dp"
+            android:text="R1"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
             android:textStyle="bold" />
     </LinearLayout>
 
+    <!-- Selected Game Title -->
+    <TextView
+        android:id="@+id/tvSelectedGameTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:text="• Cargando..."
+        android:textColor="@color/text_primary"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Horizontal Coverflow Carousel -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvRomCatalog"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="8dp"
         android:layout_weight="1"
         android:clipChildren="false"
         android:clipToPadding="false"
-        android:padding="6dp" />
+        android:paddingHorizontal="200dp" />
+
+    <!-- Counter -->
+    <TextView
+        android:id="@+id/tvGameCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:text="1 de 11"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <!-- Bottom DualShock 4 Legend Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_info_card"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="18dp"
+        android:paddingVertical="9dp">
+
+        <TextView
+            android:id="@+id/btnHintPlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:text="✕ / OK  Jugar"
+            android:textColor="@color/neon_cyan"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnControllerSettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:text="△  Ajustes / Controles"
+            android:textColor="@color/neon_gold"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:text="L1 / R1  Consola"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnBackCatalog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:text="◯ / Back  Volver"
+            android:textColor="@color/neon_crimson"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
 
 </LinearLayout>

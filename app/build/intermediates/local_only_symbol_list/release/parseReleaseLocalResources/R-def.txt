@@ -26,6 +26,7 @@ id btnBackSend
 id btnCleanRam
 id btnControllerSettings
 id btnExitGame
+id btnHintPlay
 id btnLoadState
 id btnRefreshInfo
 id btnResetDs4
@@ -46,11 +47,14 @@ id pbStorage
 id rvButtonMap
 id rvReceivedFiles
 id rvRomCatalog
+id tabAll
+id tabNes
+id tabSnes
 id tvCaptureHint
-id tvCatalogTitle
 id tvCleanStatus
 id tvConsoleBadge
 id tvEmptyReceived
+id tvGameCounter
 id tvHeapDetail
 id tvItemCategory
 id tvItemDest
@@ -62,6 +66,7 @@ id tvMenuBadge
 id tvPauseTitle
 id tvRamSummary
 id tvRomTitle
+id tvSelectedGameTitle
 id tvServerStatus
 id tvServerUrl
 id tvStorageDetail
@@ -77,6 +82,7 @@ layout activity_tv_info
 layout item_button_map
 layout item_received_file
 layout item_rom_card
+layout item_rom_coverflow
 string app_name
 string btn_back
 string btn_clean_ram
