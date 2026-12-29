@@ -776,7 +776,7 @@ ROM
 entries
 null
 font_italic
-1.3
+1.4
 androidx.lifecycle.internal.SavedStat...
 objectAnimator
 ComplexColorCompat

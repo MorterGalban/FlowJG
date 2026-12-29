@@ -200,8 +200,8 @@ class JonaLinkActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
                 val sock = Socket().apply {
                     tcpNoDelay = true
-                    receiveBufferSize = 65536
-                    soTimeout = 10_000
+                    receiveBufferSize = 131072
+                    soTimeout = 0
                     connect(InetSocketAddress(hostAddress, videoPort), 5000)
                 }
                 videoSocket = sock
@@ -249,12 +249,18 @@ class JonaLinkActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
     private fun feedVideoFrame(data: ByteArray, length: Int, outInfo: MediaCodec.BufferInfo) {
         val codec = mediaCodec ?: return
-        val inIdx = codec.dequeueInputBuffer(10_000L)
+        val inIdx = codec.dequeueInputBuffer(50_000L)
         if (inIdx >= 0) {
             val buf: ByteBuffer? = codec.getInputBuffer(inIdx)
             buf?.clear()
             buf?.put(data, 0, length)
-            codec.queueInputBuffer(inIdx, 0, length, System.nanoTime() / 1000L, 0)
+            val nalType = if (length > 4) (data[4].toInt() and 0x1F) else 1
+            val flags = when (nalType) {
+                7, 8 -> MediaCodec.BUFFER_FLAG_CODEC_CONFIG
+                5 -> MediaCodec.BUFFER_FLAG_KEY_FRAME
+                else -> 0
+            }
+            codec.queueInputBuffer(inIdx, 0, length, System.nanoTime() / 1000L, flags)
         }
         var outIdx = codec.dequeueOutputBuffer(outInfo, 0L)
         while (outIdx >= 0) {

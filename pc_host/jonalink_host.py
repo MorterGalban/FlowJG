@@ -1,18 +1,24 @@
 import os
-import queue
+import re
 import shutil
 import socket
 import struct
 import subprocess
-import sys
 import threading
 import tkinter as tk
 from tkinter import ttk
+
+import numpy as np
 
 try:
     import vgamepad as vg
 except ImportError:
     vg = None
+
+try:
+    import soundcard as sc
+except ImportError:
+    sc = None
 
 try:
     import imageio_ffmpeg
@@ -23,6 +29,8 @@ DISCOVERY_PORT = 47999
 VIDEO_PORT = 48000
 INPUT_PORT = 48001
 AUDIO_PORT = 48002
+
+NAL_START_RE = re.compile(b"\x00\x00(?:\x00)?\x01")
 
 
 def find_ffmpeg() -> str | None:
@@ -55,10 +63,8 @@ class JonaLinkServer:
         self.running = False
         self.client_ip: str | None = None
         self.bitrate_mbps = 8
-        self.controller_mode = "DS4"  # "DS4" or "X360"
-        self.encoder_mode = "auto"    # "auto", "nvenc", "x264"
+        self.controller_mode = "DS4"
 
-        self._threads: list[threading.Thread] = []
         self._video_sock: socket.socket | None = None
         self._client_conn: socket.socket | None = None
         self._ffmpeg_proc: subprocess.Popen | None = None
@@ -73,15 +79,13 @@ class JonaLinkServer:
 
         self._init_virtual_gamepad()
 
-        t_disc = threading.Thread(target=self._discovery_loop, daemon=True)
-        t_inp = threading.Thread(target=self._input_loop, daemon=True)
-        t_vid = threading.Thread(target=self._video_accept_loop, daemon=True)
-        self._threads = [t_disc, t_inp, t_vid]
-        for t in self._threads:
-            t.start()
+        threading.Thread(target=self._discovery_loop, daemon=True).start()
+        threading.Thread(target=self._input_loop, daemon=True).start()
+        threading.Thread(target=self._video_accept_loop, daemon=True).start()
+        threading.Thread(target=self._audio_loop, daemon=True).start()
 
         self.set_status(f"Activo en {get_local_ip()} · Esperando TV...")
-        self.log(f"Host iniciado. IP local: {get_local_ip()} | Bitrate: {bitrate_mbps} Mbps | Mando: {controller_mode}")
+        self.log(f"Host iniciado. IP: {get_local_ip()} | Bitrate: {bitrate_mbps} Mbps | Mando: {controller_mode}")
 
     def stop(self):
         self.running = False
@@ -106,7 +110,7 @@ class JonaLinkServer:
 
     def _init_virtual_gamepad(self):
         if vg is None:
-            self.log("AVISO: 'vgamepad' no instalado. Ejecuta start_host.bat para instalarlo.")
+            self.log("AVISO: 'vgamepad' no instalado. Ejecuta start_host.bat.")
             return
         try:
             if self.controller_mode == "DS4":
@@ -116,7 +120,7 @@ class JonaLinkServer:
                 self._gamepad = vg.VX360Gamepad()
                 self.log("Mando virtual Xbox 360 (ViGEmBus) listo.")
         except Exception as e:
-            self.log(f"Error creando mando virtual (¿ViGEmBus instalado?): {e}")
+            self.log(f"Error mando virtual: {e}")
             self._gamepad = None
 
     def _discovery_loop(self):
@@ -138,6 +142,33 @@ class JonaLinkServer:
                 if not self.running:
                     break
         sock.close()
+
+    def _audio_loop(self):
+        if sc is None:
+            self.log("AVISO: 'soundcard' no instalado. Audio PC->TV desactivado.")
+            return
+
+        sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            speaker = sc.default_speaker()
+            mic = sc.get_microphone(id=str(speaker.name), include_loopback=True)
+            self.log(f"Audio loopback listo: {speaker.name}")
+            # 480 frames @ 48kHz = 10ms stereo PCM16 (1920 bytes + 4-byte header)
+            with mic.recorder(samplerate=48000, channels=2, blocksize=480) as rec:
+                while self.running:
+                    data = rec.record(numframes=480)
+                    target_ip = self.client_ip
+                    if not target_ip:
+                        continue
+                    pcm = (np.clip(data, -1.0, 1.0) * 32767.0).astype("<i2").tobytes()
+                    try:
+                        sock.sendto(b"JLAU" + pcm, (target_ip, AUDIO_PORT))
+                    except Exception:
+                        pass
+        except Exception as e:
+            self.log(f"Audio loopback no disponible: {e}")
+        finally:
+            sock.close()
 
     def _input_loop(self):
         sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -264,11 +295,15 @@ class JonaLinkServer:
             conn.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
             self._client_conn = conn
             self.client_ip = addr[0]
-            self.set_status(f"Transmitiendo 720p60 a {addr[0]}")
+            self.set_status(f"Transmitiendo 720p60 + Audio a {addr[0]}")
             self.log(f"TV conectado desde {addr[0]}")
             self._stream_video_to_client(conn)
             self.log("TV desconectado.")
             self.client_ip = None
+            try:
+                conn.close()
+            except Exception:
+                pass
             if self.running:
                 self.set_status(f"Activo en {get_local_ip()} · Esperando TV...")
 
@@ -279,68 +314,88 @@ class JonaLinkServer:
             return
 
         br = f"{self.bitrate_mbps}M"
-        # Prefer NVIDIA NVENC ultra-low-latency; fallback to libx264 zerolatency
-        nvenc_cmd = [
-            ffmpeg_exe, "-loglevel", "error",
-            "-f", "gdigrab", "-framerate", "60", "-draw_mouse", "0", "-i", "desktop",
-            "-vf", "scale=1280:720:flags=fast_bilinear,format=yuv420p",
-            "-c:v", "h264_nvenc", "-preset", "p1", "-tune", "ull", "-zerolatency", "1",
-            "-profile:v", "baseline", "-rc", "cbr", "-b:v", br, "-maxrate", br, "-bufsize", "500k",
-            "-g", "60", "-bf", "0", "-f", "h264", "pipe:1"
-        ]
-        x264_cmd = [
-            ffmpeg_exe, "-loglevel", "error",
-            "-f", "gdigrab", "-framerate", "60", "-draw_mouse", "0", "-i", "desktop",
-            "-vf", "scale=1280:720:flags=fast_bilinear,format=yuv420p",
-            "-c:v", "libx264", "-preset", "ultrafast", "-tune", "zerolatency",
-            "-profile:v", "baseline", "-b:v", br, "-maxrate", br, "-bufsize", "500k",
-            "-g", "60", "-bf", "0", "-f", "h264", "pipe:1"
+        candidates = [
+            (
+                "Intel QuickSync (QSV)",
+                [
+                    ffmpeg_exe, "-loglevel", "error",
+                    "-f", "gdigrab", "-framerate", "60", "-draw_mouse", "1", "-i", "desktop",
+                    "-vf", "scale=1280:720:flags=fast_bilinear,format=yuv420p",
+                    "-c:v", "h264_qsv", "-preset", "veryfast", "-profile:v", "baseline",
+                    "-b:v", br, "-maxrate", br, "-bufsize", "500k",
+                    "-g", "60", "-bf", "0", "-flush_packets", "1", "-f", "h264", "pipe:1"
+                ],
+            ),
+            (
+                "x264 Zerolatency",
+                [
+                    ffmpeg_exe, "-loglevel", "error",
+                    "-f", "gdigrab", "-framerate", "60", "-draw_mouse", "1", "-i", "desktop",
+                    "-vf", "scale=1280:720:flags=fast_bilinear,format=yuv420p",
+                    "-c:v", "libx264", "-preset", "ultrafast", "-tune", "zerolatency",
+                    "-profile:v", "baseline", "-b:v", br, "-maxrate", br, "-bufsize", "500k",
+                    "-g", "60", "-bf", "0", "-flush_packets", "1", "-f", "h264", "pipe:1"
+                ],
+            ),
         ]
 
-        for label, cmd in [("NVENC (GTX GPU)", nvenc_cmd), ("x264 CPU", x264_cmd)]:
+        for label, cmd in candidates:
             if not self.running:
                 return
-            self.log(f"Iniciando captura 720p60 con {label}...")
-            proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, bufsize=0)
+            self.log(f"Capturando 720p60 con {label}...")
+            proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             self._ffmpeg_proc = proc
-            sent_any = self._pump_annexb_nals(proc, conn)
+            sent_any = self._pump_access_units(proc, conn)
             proc.kill()
             self._ffmpeg_proc = None
             if sent_any or not self.running:
                 break
-            err = proc.stderr.read().decode("utf-8", errors="ignore").strip()
-            self.log(f"{label} no disponible ({err[:120]}), probando fallback...")
+            err = proc.stderr.read().decode("utf-8", errors="ignore").strip() if proc.stderr else ""
+            self.log(f"{label} falló ({err[:100]}), probando siguiente...")
 
-    def _pump_annexb_nals(self, proc: subprocess.Popen, conn: socket.socket) -> bool:
+    def _pump_access_units(self, proc: subprocess.Popen, conn: socket.socket) -> bool:
         buf = bytearray()
+        pending_au = bytearray()
         sent_any = False
-        stdout = proc.stdout
-        if stdout is None:
+        fd = proc.stdout.fileno() if proc.stdout else -1
+        if fd < 0:
             return False
 
-        start_code = b"\x00\x00\x00\x01"
         while self.running:
-            chunk = stdout.read(32768)
+            chunk = os.read(fd, 8192)
             if not chunk:
                 break
             buf.extend(chunk)
 
-            # Split complete Annex-B NAL units so MediaCodec receives clean frames immediately
-            while True:
-                idx1 = buf.find(start_code)
-                if idx1 < 0:
-                    break
-                idx2 = buf.find(start_code, idx1 + 4)
-                if idx2 < 0:
-                    break
-                nal = bytes(buf[idx1:idx2])
-                del buf[:idx2]
-                if nal:
+            matches = list(NAL_START_RE.finditer(buf))
+            if len(matches) < 2:
+                continue
+
+            for i in range(len(matches) - 1):
+                s = matches[i].start()
+                e = matches[i + 1].start()
+                sc_len = matches[i].end() - s
+                nal_body = buf[s + sc_len : e]
+                if not nal_body:
+                    continue
+
+                nal_type = nal_body[0] & 0x1F
+                # Normalize every NAL to 4-byte Annex-B start code
+                pending_au.extend(b"\x00\x00\x00\x01")
+                pending_au.extend(nal_body)
+
+                # Flush complete Access Unit as soon as a VCL slice (1..5) is complete
+                if nal_type in (1, 2, 3, 4, 5):
+                    payload = bytes(pending_au)
+                    pending_au.clear()
                     try:
-                        conn.sendall(struct.pack(">I", len(nal)) + nal)
+                        conn.sendall(struct.pack(">I", len(payload)) + payload)
                         sent_any = True
                     except Exception:
                         return sent_any
+
+            del buf[: matches[-1].start()]
+
         return sent_any
 
 
@@ -348,23 +403,21 @@ class HostApp(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("JonaLink PC Host · Ultra-Low Latency")
-        self.geometry("560x420")
+        self.geometry("580x440")
         self.configure(bg="#050811")
         self.resizable(False, False)
 
         self.server = JonaLinkServer(self.append_log, self.update_status)
 
-        header = tk.Label(
+        tk.Label(
             self, text="JONALINK PC HOST", bg="#050811", fg="#00E5FF",
             font=("Segoe UI", 18, "bold")
-        )
-        header.pack(pady=(16, 2))
+        ).pack(pady=(16, 2))
 
-        sub = tk.Label(
-            self, text="Streaming PC → TV · DualShock 4 / Xbox Virtual (ViGEmBus)",
+        tk.Label(
+            self, text="Video 720p60 + Audio PC + DualShock 4 Virtual (ViGEmBus)",
             bg="#050811", fg="#FFB300", font=("Segoe UI", 10, "bold")
-        )
-        sub.pack(pady=(0, 12))
+        ).pack(pady=(0, 12))
 
         cfg = tk.Frame(self, bg="#0D1526", highlightbackground="#1C2C47", highlightthickness=1)
         cfg.pack(fill="x", padx=20, pady=4)
@@ -395,7 +448,7 @@ class HostApp(tk.Tk):
         )
         self.btn_stop.pack(side="left", padx=8)
 
-        self.log_box = tk.Text(self, height=10, bg="#0D1526", fg="#8FA3BF", font=("Consolas", 9), relief="flat", padx=8, pady=8)
+        self.log_box = tk.Text(self, height=11, bg="#0D1526", fg="#8FA3BF", font=("Consolas", 9), relief="flat", padx=8, pady=8)
         self.log_box.pack(fill="both", expand=True, padx=20, pady=(10, 16))
         self.append_log(f"IP de este PC: {get_local_ip()}")
 
