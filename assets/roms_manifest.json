@@ -1,0 +1,68 @@
+[
+  {
+    "archivo_rom": "Adventure Island Classic (E) [!].nes",
+    "archivo_img": "Adventure Island Classic (E) [!].nes.webp",
+    "consola": "NES",
+    "titulo_limpio": "Adventure Island Classic"
+  },
+  {
+    "archivo_rom": "Doom (USA).sfc",
+    "archivo_img": "Doom (USA).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Doom"
+  },
+  {
+    "archivo_rom": "Mike Tyson's Punch-Out!! (USA).nes",
+    "archivo_img": "Mike Tyson's Punch-Out!! (USA).nes.webp",
+    "consola": "NES",
+    "titulo_limpio": "Mike Tyson's Punch-Out!!"
+  },
+  {
+    "archivo_rom": "Street Fighter II Turbo - Hyper Fighting (USA).sfc",
+    "archivo_img": "Street Fighter II Turbo - Hyper Fighting (USA).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Street Fighter II Turbo - Hyper Fighting"
+  },
+  {
+    "archivo_rom": "Super Bomberman (USA).sfc",
+    "archivo_img": "Super Bomberman (USA).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Super Bomberman"
+  },
+  {
+    "archivo_rom": "Super Mario Bros. 3 (USA).nes",
+    "archivo_img": "Super Mario Bros. 3 (USA).nes.webp",
+    "consola": "NES",
+    "titulo_limpio": "Super Mario Bros. 3"
+  },
+  {
+    "archivo_rom": "Super Mario World (Europe).sfc",
+    "archivo_img": "Super Mario World (Europe).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Super Mario World"
+  },
+  {
+    "archivo_rom": "Super Punch-Out!! (Europe).sfc",
+    "archivo_img": "Super Punch-Out!! (Europe).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Super Punch-Out!!"
+  },
+  {
+    "archivo_rom": "Tetris (USA).nes",
+    "archivo_img": "Tetris (USA).nes.webp",
+    "consola": "NES",
+    "titulo_limpio": "Tetris"
+  },
+  {
+    "archivo_rom": "Track & Field (USA).nes",
+    "archivo_img": "Track & Field (USA).nes.webp",
+    "consola": "NES",
+    "titulo_limpio": "Track & Field"
+  },
+  {
+    "archivo_rom": "Ultimate Mortal Kombat 3 (USA).sfc",
+    "archivo_img": "Ultimate Mortal Kombat 3 (USA).sfc.webp",
+    "consola": "SNES",
+    "titulo_limpio": "Ultimate Mortal Kombat 3"
+  }
+]

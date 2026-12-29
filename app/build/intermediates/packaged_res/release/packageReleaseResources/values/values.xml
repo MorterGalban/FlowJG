@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_abyss">#070B14</color>
+    <color name="bg_card">#0E1626</color>
+    <color name="bg_card_elevated">#131E33</color>
+    <color name="border_subtle">#1E2E4A</color>
+    <color name="neon_crimson">#FF2A55</color>
+    <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_gold">#FFB300</color>
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_secondary">#8FA3BF</color>
+    <string name="app_name">JonaFlow</string>
+    <string name="btn_back">Volver</string>
+    <string name="btn_clean_ram">Liberar RAM / Limpiar caché</string>
+    <string name="btn_refresh">Actualizar</string>
+    <string name="card_emulator_desc">Catálogo offline, portadas optimizadas y mapeo DualShock 4</string>
+    <string name="card_emulator_title">Emulador SNES &amp; NES</string>
+    <string name="card_info_desc">Diagnóstico en tiempo real: RAM, Heap, CPU, almacenamiento y pantalla</string>
+    <string name="card_info_title">Info del TV</string>
+    <string name="card_send_desc">Servidor Wi-Fi bajo demanda en puerto 8080 con código QR</string>
+    <string name="card_send_title">Send Files to TV</string>
+    <string name="menu_header_subtitle">Selecciona un módulo con D-Pad o DualShock 4</string>
+    <string name="splash_subtitle">GRAND LINE TV EDITION</string>
+    <style name="Theme.JonaFlow" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg_abyss</item>
+        <item name="android:colorBackground">@color/bg_abyss</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+</resources>

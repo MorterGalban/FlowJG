@@ -1,0 +1,1811 @@
+androidx.appcompat.widget.ActionBarContextView
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$1
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1
+com.jonaflow.tv.emu.NativeLibretro
+com.jonaflow.tv.ui.TvInfoActivity
+com.jonaflow.tv.emu.RomRepository$coverCache$1
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH
+androidx.appcompat.widget.ActionMenuView
+androidx.appcompat.widget.ActionBarOverlayLayout
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$2
+androidx.recyclerview.widget.LinearLayoutManager
+android.support.v4.graphics.drawable.IconCompatParcelizer
+com.jonaflow.tv.emu.EmuButton
+com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1
+androidx.lifecycle.SingleGeneratedAdapterObserver
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter
+androidx.fragment.app.FragmentManager$6
+androidx.activity.ImmLeaksCleaner
+androidx.activity.ComponentActivity$4
+androidx.lifecycle.LifecycleCoroutineScopeImpl
+androidx.appcompat.view.menu.ListMenuItemView
+com.jonaflow.tv.R$color
+com.jonaflow.tv.ui.CatalogActivity
+androidx.lifecycle.LiveData$LifecycleBoundObserver
+androidx.activity.ComponentActivity$5
+androidx.versionedparcelable.CustomVersionedParcelable
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH
+androidx.activity.OnBackPressedDispatcher$LifecycleOnBackPressedCancellable
+androidx.core.widget.NestedScrollView
+androidx.lifecycle.ProcessLifecycleInitializer
+androidx.activity.ComponentActivity$3
+androidx.emoji2.text.EmojiCompatInitializer
+androidx.savedstate.Recreator
+com.jonaflow.tv.ui.ControllerSettingsActivity
+androidx.appcompat.widget.ActivityChooserView$InnerLayout
+com.jonaflow.tv.ui.FocusAnimHelper
+com.jonaflow.tv.net.QrHelper
+android.support.v4.app.RemoteActionCompatParcelizer
+com.jonaflow.tv.R$style
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH
+com.jonaflow.tv.net.LocalFileServer$Companion
+androidx.lifecycle.SavedStateHandleAttacher
+androidx.lifecycle.CompositeGeneratedAdaptersObserver
+androidx.lifecycle.ReflectiveGenericLifecycleObserver
+androidx.core.app.CoreComponentFactory
+com.jonaflow.tv.R$layout
+androidx.appcompat.widget.ButtonBarLayout
+androidx.activity.result.ActivityResultRegistry$1
+androidx.annotation.Keep
+com.jonaflow.tv.emu.ControllerConfig
+androidx.appcompat.widget.ContentFrameLayout
+androidx.lifecycle.DefaultLifecycleObserverAdapter
+androidx.lifecycle.SavedStateHandleController
+com.jonaflow.tv.emu.RomRepository
+com.jonaflow.tv.emu.RomEntry
+com.jonaflow.tv.ui.MainMenuActivity
+androidx.core.graphics.drawable.IconCompat
+com.jonaflow.tv.R$string
+androidx.emoji2.text.EmojiCompatInitializer$1
+androidx.core.graphics.drawable.IconCompatParcelizer
+androidx.fragment.app.Fragment$6
+androidx.core.app.RemoteActionCompat
+androidx.lifecycle.LegacySavedStateHandleController$tryToAddRecreator$1
+androidx.recyclerview.widget.GridLayoutManager
+androidx.versionedparcelable.ParcelImpl
+androidx.recyclerview.widget.RecyclerView
+androidx.appcompat.widget.SearchView$SearchAutoComplete
+androidx.appcompat.widget.ActionBarContainer
+com.jonaflow.tv.net.LocalFileServer
+com.jonaflow.tv.ui.GamePlayerActivity$Companion
+com.jonaflow.tv.R$id
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter
+androidx.appcompat.view.menu.ExpandedMenuView
+androidx.profileinstaller.ProfileInstallReceiver
+androidx.appcompat.widget.Toolbar
+androidx.recyclerview.widget.StaggeredGridLayoutManager
+com.jonaflow.tv.R
+androidx.profileinstaller.ProfileInstallerInitializer
+com.jonaflow.tv.R$drawable
+androidx.appcompat.widget.DialogTitle
+androidx.appcompat.widget.ViewStubCompat
+com.jonaflow.tv.ui.SendFilesActivity
+androidx.appcompat.widget.AlertDialogLayout
+com.jonaflow.tv.ui.SplashActivity
+com.jonaflow.tv.net.ReceivedFileEntry
+androidx.appcompat.app.AlertController$RecycleListView
+androidx.core.app.RemoteActionCompatParcelizer
+androidx.startup.InitializationProvider
+androidx.appcompat.widget.FitWindowsFrameLayout
+com.jonaflow.tv.ui.CatalogActivity$onResume$1
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter
+com.jonaflow.tv.ui.GamePlayerActivity
+androidx.appcompat.widget.FitWindowsLinearLayout
+androidx.appcompat.view.menu.ActionMenuItemView
+com.jonaflow.tv.ui.GamePlayerActivity: java.io.File stateFile
+com.jonaflow.tv.R$id: int btnExitGame
+androidx.fragment.app.FragmentActivity: boolean mStopped
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: android.widget.TextView tvLabel
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Listener listeners
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_IS_ASSET
+com.jonaflow.tv.R$id: int tvStorageDetail
+com.jonaflow.tv.ui.GamePlayerActivity: android.view.SurfaceView surfaceView
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: java.util.List items
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_NOT_RECYCLABLE
+com.jonaflow.tv.R$id: int ivSplashHelm
+com.jonaflow.tv.emu.EmuButton: kotlin.enums.EnumEntries $ENTRIES
+com.jonaflow.tv.R$id: int emuSurfaceView
+com.jonaflow.tv.R$color: int bg_card_elevated
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_BOUNCED_FROM_HIDDEN_LIST
+com.jonaflow.tv.R$drawable: int ic_chip_info
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mPosition
+com.jonaflow.tv.ui.SendFilesActivity: java.util.ArrayList receivedItems
+com.jonaflow.tv.emu.EmuButton: java.lang.String label
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_CREATE
+androidx.activity.ComponentActivity: androidx.activity.contextaware.ContextAwareHelper mContextAwareHelper
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mPreLayoutPosition
+androidx.activity.ComponentActivity: androidx.core.view.MenuHostHelper mMenuHostHelper
+com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1: com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1 INSTANCE
+com.jonaflow.tv.R$string: int splash_subtitle
+androidx.activity.ComponentActivity: java.util.concurrent.CopyOnWriteArrayList mOnMultiWindowModeChangedListeners
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.util.List mPayloads
+androidx.fragment.app.BackStackRecordState: android.os.Parcelable$Creator CREATOR
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_RETURNED_FROM_SCRAP
+com.jonaflow.tv.R$color: int bg_abyss
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mItemViewType
+com.jonaflow.tv.R$id: int tvItemCategory
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton PAUSE_MENU
+com.jonaflow.tv.R$id: int btnLoadState
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: androidx.lifecycle.ReportFragment$LifecycleCallbacks$Companion Companion
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int PENDING_ACCESSIBILITY_STATE_NOT_SET
+com.jonaflow.tv.net.LocalFileServer: int port
+com.jonaflow.tv.emu.RomEntry: java.lang.String externalImgPath
+com.jonaflow.tv.R$id: int ivQrCode
+com.jonaflow.tv.emu.RomEntry: java.lang.String romFileName
+com.jonaflow.tv.R$id: int pauseOverlay
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String fileName
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.ImageView ivFallback
+com.jonaflow.tv.ui.CatalogActivity$onResume$1: com.jonaflow.tv.ui.CatalogActivity this$0
+com.jonaflow.tv.R$string: int card_send_desc
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String category
+com.jonaflow.tv.emu.RomEntry: java.lang.String title
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView mOwnerRecyclerView
+androidx.activity.ComponentActivity: androidx.lifecycle.ViewModelProvider$Factory mDefaultFactory
+com.jonaflow.tv.ui.SendFilesActivity: com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter adapter
+androidx.activity.ComponentActivity: java.util.concurrent.CopyOnWriteArrayList mOnConfigurationChangedListeners
+com.jonaflow.tv.R$layout: int activity_catalog
+com.jonaflow.tv.ui.SplashActivity: java.lang.Runnable navigateRunnable
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvHeapDetail
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.lang.ref.WeakReference mNestedRecyclerView
+com.jonaflow.tv.R$style: int Theme_JonaFlow
+androidx.fragment.app.FragmentState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_ROM_ID
+com.jonaflow.tv.emu.NativeLibretro: com.jonaflow.tv.emu.NativeLibretro INSTANCE
+com.jonaflow.tv.R$drawable: int progress_neon_cyan
+com.jonaflow.tv.net.LocalFileServer: java.net.ServerSocket serverSocket
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton[] $VALUES
+com.jonaflow.tv.R$drawable: int bg_info_card
+com.jonaflow.tv.R$string: int card_send_title
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_RESUME
+androidx.versionedparcelable.ParcelImpl: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$id: int tvConsoleBadge
+com.jonaflow.tv.R$id: int rvRomCatalog
+com.jonaflow.tv.R$id: int tvItemSize
+com.jonaflow.tv.R$id: int tvRomTitle
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton START
+com.jonaflow.tv.net.LocalFileServer: java.util.concurrent.ExecutorService workers
+androidx.fragment.app.FragmentManager$LaunchedFragmentInfo: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$id: int btnBackCatalog
+androidx.activity.ComponentActivity: androidx.activity.result.ActivityResultRegistry mActivityResultRegistry
+androidx.customview.view.AbsSavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$id: int rvReceivedFiles
+com.jonaflow.tv.R$drawable: int tv_banner
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: com.jonaflow.tv.ui.CatalogActivity$RomAdapter this$0
+com.jonaflow.tv.R$color: int text_primary
+androidx.recyclerview.widget.StaggeredGridLayoutManager$LazySpanLookup$FullSpanItem: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$layout: int activity_main_menu
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: java.util.List items
+com.jonaflow.tv.ui.GamePlayerActivity: com.jonaflow.tv.ui.GamePlayerActivity$Companion Companion
+com.jonaflow.tv.R$layout: int activity_game_player
+androidx.concurrent.futures.AbstractResolvableFuture: java.lang.Object value
+androidx.appcompat.app.AppCompatActivity: java.lang.String DELEGATE_TAG
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_TMP_DETACHED
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton LEFT
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton UP
+com.jonaflow.tv.emu.ControllerConfig: java.util.Map ds4Defaults
+androidx.activity.ComponentActivity: androidx.savedstate.SavedStateRegistryController mSavedStateRegistryController
+com.jonaflow.tv.emu.ControllerConfig: java.lang.String PREFS_NAME
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_ADAPTER_FULLUPDATE
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_TITLE
+com.jonaflow.tv.R$id: int btnCleanRam
+com.jonaflow.tv.R$string: int btn_refresh
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.ProgressBar pbRam
+androidx.recyclerview.widget.RecyclerView$ViewHolder: android.view.View itemView
+com.jonaflow.tv.ui.FocusAnimHelper: long DURATION_MS
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mIsRecyclableCount
+com.jonaflow.tv.ui.GamePlayerActivity: android.view.View pauseOverlay
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_PAUSE
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mFlags
+com.jonaflow.tv.R$drawable: int ic_helm_emblem
+com.jonaflow.tv.R$string: int card_info_desc
+com.jonaflow.tv.R$id: int btnBackSend
+com.jonaflow.tv.R$id: int tvMenuBadge
+com.jonaflow.tv.R$color: int neon_gold
+com.jonaflow.tv.ui.ControllerSettingsActivity: com.jonaflow.tv.emu.EmuButton capturingButton
+com.jonaflow.tv.R$drawable: int progress_neon_gold
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_INVALID
+com.jonaflow.tv.net.QrHelper: com.jonaflow.tv.net.QrHelper INSTANCE
+androidx.fragment.app.FragmentActivity: androidx.fragment.app.FragmentController mFragments
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter this$0
+com.jonaflow.tv.net.LocalFileServer: android.content.Context context
+com.jonaflow.tv.R$string: int menu_header_subtitle
+androidx.recyclerview.widget.RecyclerView$SavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.net.ReceivedFileEntry: long sizeBytes
+androidx.core.widget.NestedScrollView$SavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.emu.RomRepository: com.jonaflow.tv.emu.RomRepository$coverCache$1 coverCache
+com.jonaflow.tv.ui.CatalogActivity: androidx.recyclerview.widget.RecyclerView rvCatalog
+androidx.recyclerview.widget.RecyclerView$Adapter: boolean mHasStableIds
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_ADAPTER_POSITION_UNKNOWN
+androidx.activity.ComponentActivity: java.util.concurrent.CopyOnWriteArrayList mOnTrimMemoryListeners
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: com.jonaflow.tv.ui.CatalogActivity this$0
+androidx.activity.result.ActivityResult: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$id: int tvSystemSpecs
+com.jonaflow.tv.R$id: int btnResumeGame
+com.jonaflow.tv.net.LocalFileServer: java.util.concurrent.atomic.AtomicBoolean running
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView$ViewHolder mShadowingHolder
+com.jonaflow.tv.emu.RomEntry: java.lang.String id
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.Thread emuThread
+com.jonaflow.tv.R$id: int tvCatalogTitle
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.ProgressBar pbStorage
+androidx.activity.ComponentActivity: boolean mDispatchingOnPictureInPictureModeChanged
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton RIGHT
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_ANY
+androidx.recyclerview.widget.LinearLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.TextView tvTitle
+com.jonaflow.tv.emu.RomEntry: java.lang.String console
+com.jonaflow.tv.R$layout: int activity_tv_info
+com.jonaflow.tv.R$id: int tvMapButtonLabel
+com.jonaflow.tv.ui.CatalogActivity: android.widget.TextView tvTitle
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvSystemSpecs
+androidx.activity.ComponentActivity: java.util.concurrent.CopyOnWriteArrayList mOnPictureInPictureModeChangedListeners
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton SELECT
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_APPEARED_IN_PRE_LAYOUT
+com.jonaflow.tv.ui.ControllerSettingsActivity: androidx.recyclerview.widget.RecyclerView rvMap
+com.jonaflow.tv.net.LocalFileServer: kotlin.jvm.functions.Function1 onFileReceived
+androidx.activity.ComponentActivity: androidx.activity.ComponentActivity$ReportFullyDrawnExecutor mReportFullyDrawnExecutor
+com.jonaflow.tv.R$id: int pbStorage
+com.jonaflow.tv.R$string: int card_emulator_desc
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.ImageView ivCover
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvStorageSummary
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event$Companion Companion
+com.jonaflow.tv.emu.EmuButton: java.lang.Integer retroBit
+androidx.activity.ComponentActivity: androidx.lifecycle.ViewModelStore mViewModelStore
+com.jonaflow.tv.ui.GamePlayerActivity: android.widget.Button btnResume
+com.jonaflow.tv.R$layout: int item_button_map
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_ROM_NAME
+com.jonaflow.tv.R$drawable: int bg_neon_button_selector
+com.jonaflow.tv.R$id: int btnRefreshInfo
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: com.jonaflow.tv.ui.ControllerSettingsActivity this$0
+com.jonaflow.tv.ui.GamePlayerActivity: android.widget.TextView tvPauseTitle
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvCleanStatus
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String destinationFolder
+com.jonaflow.tv.ui.SendFilesActivity: android.widget.ImageView ivQr
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1: com.jonaflow.tv.ui.SendFilesActivity this$0
+com.jonaflow.tv.R$string: int btn_back
+androidx.activity.ComponentActivity: java.lang.String ACTIVITY_RESULT_TAG
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: androidx.concurrent.futures.AbstractResolvableFuture$Waiter next
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.app.AppCompatDelegate mDelegate
+androidx.fragment.app.FragmentActivity: boolean mResumed
+androidx.activity.ComponentActivity: boolean mDispatchingOnMultiWindowModeChanged
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_CONSOLE
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.TextView tvBadge
+com.jonaflow.tv.emu.ControllerConfig: com.jonaflow.tv.emu.ControllerConfig INSTANCE
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvStorageDetail
+androidx.appcompat.widget.AppCompatSpinner$SavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.ui.GamePlayerActivity: java.util.concurrent.atomic.AtomicBoolean paused
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_START
+com.jonaflow.tv.ui.GamePlayerActivity: int stickMask
+com.jonaflow.tv.R$drawable: int bg_neon_card_selector
+com.jonaflow.tv.ui.SplashActivity: android.os.Handler handler
+androidx.recyclerview.widget.RecyclerView$Adapter: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy mStateRestorationPolicy
+androidx.appcompat.app.AppCompatActivity: android.content.res.Resources mResources
+com.jonaflow.tv.R$id: int tvStorageSummary
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean mInChangeScrap
+androidx.core.app.ComponentActivity: androidx.lifecycle.LifecycleRegistry lifecycleRegistry
+androidx.fragment.app.FragmentActivity: androidx.lifecycle.LifecycleRegistry mFragmentLifecycleRegistry
+com.jonaflow.tv.R$id: int ivFallbackIcon
+com.jonaflow.tv.emu.RomEntry: boolean isAsset
+com.jonaflow.tv.ui.GamePlayerActivity: java.util.Map keyMap
+com.jonaflow.tv.R$id: int tvItemName
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: android.widget.TextView tvKey
+com.jonaflow.tv.emu.RomRepository: java.util.Set snesExts
+com.jonaflow.tv.ui.SendFilesActivity: android.widget.TextView tvUrl
+com.jonaflow.tv.R$id: int tvMapAssignedKey
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+androidx.recyclerview.widget.StaggeredGridLayoutManager$SavedState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.emu.RomRepository: java.util.Set nesExts
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton DOWN
+com.jonaflow.tv.R$layout: int activity_controller_settings
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton X
+com.jonaflow.tv.R$string: int btn_clean_ram
+com.jonaflow.tv.R$color: int neon_crimson
+com.jonaflow.tv.R$id: int tvRamSummary
+com.jonaflow.tv.R$id: int btnBackInfo
+com.jonaflow.tv.R$color: int text_secondary
+androidx.activity.ComponentActivity: int mContentLayoutId
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_REMOVED
+com.jonaflow.tv.R$id: int btnResetGame
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView tvName
+com.jonaflow.tv.R$string: int app_name
+com.jonaflow.tv.R$layout: int item_rom_card
+com.jonaflow.tv.ui.ControllerSettingsActivity: android.widget.TextView tvHint
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView$ViewHolder mShadowedHolder
+com.jonaflow.tv.R$id: int ivRomCover
+androidx.recyclerview.widget.RecyclerView$ViewHolder: long mItemId
+com.jonaflow.tv.ui.TvInfoActivity: android.widget.TextView tvRamSummary
+com.jonaflow.tv.R$id: int tvEmptyReceived
+androidx.activity.ComponentActivity: java.util.concurrent.CopyOnWriteArrayList mOnNewIntentListeners
+com.jonaflow.tv.R$color: int neon_cyan
+androidx.activity.ComponentActivity: androidx.lifecycle.LifecycleRegistry mLifecycleRegistry
+com.jonaflow.tv.ui.FocusAnimHelper: com.jonaflow.tv.ui.FocusAnimHelper INSTANCE
+androidx.fragment.app.FragmentActivity: java.lang.String LIFECYCLE_TAG
+com.jonaflow.tv.ui.GamePlayerActivity: android.media.AudioTrack audioTrack
+com.jonaflow.tv.R$id: int btnResetDs4
+com.jonaflow.tv.ui.SendFilesActivity: com.jonaflow.tv.net.LocalFileServer server
+com.jonaflow.tv.R$id: int tvServerStatus
+com.jonaflow.tv.R$id: int tvCleanStatus
+com.jonaflow.tv.R$id: int cardSendFiles
+androidx.concurrent.futures.AbstractResolvableFuture$Waiter: java.lang.Thread thread
+androidx.fragment.app.FragmentManagerState: android.os.Parcelable$Creator CREATOR
+androidx.core.app.ComponentActivity: androidx.collection.SimpleArrayMap extraDataMap
+kotlin.jvm.internal.Lambda: int arity
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView tvSize
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton B
+com.jonaflow.tv.R$layout: int item_received_file
+com.jonaflow.tv.R$color: int border_subtle
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView tvDest
+com.jonaflow.tv.R$id: int tvItemDest
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mOldPosition
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView$Adapter mBindingAdapter
+com.jonaflow.tv.R$id: int btnSaveState
+com.jonaflow.tv.R$id: int tvHeapDetail
+com.jonaflow.tv.R$id: int tvCaptureHint
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView tvCategory
+com.jonaflow.tv.R$string: int card_info_title
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton R
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_IGNORE
+com.jonaflow.tv.emu.RomEntry: java.lang.String assetImgName
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_UPDATE
+com.jonaflow.tv.R$id: int tvPauseTitle
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_BOUND
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_STOP
+androidx.appcompat.widget.Toolbar$SavedState: android.os.Parcelable$Creator CREATOR
+androidx.activity.ComponentActivity: androidx.activity.OnBackPressedDispatcher mOnBackPressedDispatcher
+com.jonaflow.tv.R$string: int card_emulator_title
+com.jonaflow.tv.R$layout: int activity_splash
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: androidx.lifecycle.ProcessLifecycleOwner this$0
+androidx.recyclerview.widget.RecyclerView$Adapter: androidx.recyclerview.widget.RecyclerView$AdapterDataObservable mObservable
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.util.List FULLUPDATE_PAYLOADS
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.util.List mUnmodifiedPayloads
+com.jonaflow.tv.R$id: int btnControllerSettings
+com.jonaflow.tv.ui.SendFilesActivity: android.widget.TextView tvStatus
+com.jonaflow.tv.R$color: int bg_card
+androidx.concurrent.futures.AbstractResolvableFuture: androidx.concurrent.futures.AbstractResolvableFuture$Waiter waiters
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mPendingAccessibilityState
+com.jonaflow.tv.ui.ControllerSettingsActivity: kotlin.enums.EnumEntries buttons
+com.jonaflow.tv.emu.RomEntry: java.lang.String externalRomPath
+com.jonaflow.tv.ui.GamePlayerActivity: java.util.concurrent.atomic.AtomicBoolean running
+com.jonaflow.tv.R$id: int pbRam
+androidx.fragment.app.BackStackState: android.os.Parcelable$Creator CREATOR
+com.jonaflow.tv.R$drawable: int ic_gamepad_neon
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event ON_DESTROY
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton L
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView$Recycler mScrapContainer
+com.jonaflow.tv.R$layout: int activity_send_files
+com.jonaflow.tv.net.LocalFileServer: java.lang.Thread acceptThread
+com.jonaflow.tv.R$id: int cardEmulator
+com.jonaflow.tv.emu.RomRepository: com.jonaflow.tv.emu.RomRepository INSTANCE
+com.jonaflow.tv.ui.SendFilesActivity: android.widget.TextView tvEmpty
+com.jonaflow.tv.ui.GamePlayerActivity: int keyMask
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: kotlin.jvm.functions.Function1 onClick
+androidx.activity.ComponentActivity: java.util.concurrent.atomic.AtomicInteger mNextLocalRequestCode
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton Y
+androidx.activity.ComponentActivity: androidx.activity.FullyDrawnReporter mFullyDrawnReporter
+com.jonaflow.tv.ui.ControllerSettingsActivity: com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter adapter
+com.jonaflow.tv.ui.SendFilesActivity: android.graphics.Bitmap qrBitmap
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int mWasImportantForAccessibilityBeforeHidden
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int FLAG_MOVED
+com.jonaflow.tv.R$drawable: int ic_chest_files
+com.jonaflow.tv.R$id: int cardTvInfo
+com.jonaflow.tv.R$id: int btnBackControls
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] $VALUES
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton A
+com.jonaflow.tv.net.LocalFileServer: com.jonaflow.tv.net.LocalFileServer$Companion Companion
+com.jonaflow.tv.R$id: int rvButtonMap
+androidx.fragment.app.FragmentActivity: boolean mCreated
+com.jonaflow.tv.ui.FocusAnimHelper: float FOCUS_SCALE
+com.jonaflow.tv.ui.GamePlayerActivity: java.lang.String EXTRA_EXT_PATH
+com.jonaflow.tv.emu.RomRepository: java.util.List imgExts
+com.jonaflow.tv.ui.CatalogActivity: java.util.List entries
+com.jonaflow.tv.R$id: int tvServerUrl
+androidx.activity.ComponentActivity: void onBackPressed()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.appcompat.app.AppCompatActivity: android.view.View findViewById(int)
+androidx.appcompat.widget.AppCompatToggleButton: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.appcompat.widget.ButtonBarLayout: void setAllowStacking(boolean)
+com.jonaflow.tv.ui.ControllerSettingsActivity: ControllerSettingsActivity()
+com.jonaflow.tv.ui.ControllerSettingsActivity: boolean dispatchKeyEvent(android.view.KeyEvent)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean shouldIgnore()
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedPreScroll(android.view.View,int,int,int[],int[])
+androidx.appcompat.widget.Toolbar$Api33Impl: android.window.OnBackInvokedDispatcher findOnBackInvokedDispatcher(android.view.View)
+androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact: androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact valueOf(java.lang.String)
+androidx.fragment.app.FragmentActivity: void setExitSharedElementCallback(androidx.core.app.SharedElementCallback)
+androidx.core.view.WindowInsetsCompat$Impl20: void setOverriddenInsets(androidx.core.graphics.Insets[])
+com.jonaflow.tv.ui.TvInfoActivity: void updateRamInfo()
+com.jonaflow.tv.ui.SendFilesActivity: void onDestroy()
+com.jonaflow.tv.ui.ControllerSettingsActivity: void onCreate$lambda$1(com.jonaflow.tv.ui.ControllerSettingsActivity,android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+com.jonaflow.tv.net.ReceivedFileEntry: ReceivedFileEntry(java.lang.String,java.lang.String,java.lang.String,long)
+androidx.appcompat.widget.AppCompatButton: android.content.res.ColorStateList getSupportBackgroundTintList()
+com.jonaflow.tv.ui.SplashActivity: void onCreate(android.os.Bundle)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedHeightMajor()
+androidx.appcompat.app.AppCompatActivity: boolean onSupportNavigateUp()
+androidx.core.os.LocaleListCompat$Api21Impl: java.util.Locale forLanguageTag(java.lang.String)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat getChild(android.view.accessibility.AccessibilityNodeInfo,int,int)
+com.jonaflow.tv.R$id: R$id()
+com.jonaflow.tv.net.LocalFileServer: java.lang.String buildUploadPageHtml(java.lang.String)
+androidx.appcompat.view.menu.ListMenuItemView: void setGroupDividerEnabled(boolean)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int,boolean)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void flagRemovedAndOffsetPosition(int,int,boolean)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostStarted(android.app.Activity)
+androidx.core.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.activity.ComponentActivity: void addOnContextAvailableListener(androidx.activity.contextaware.OnContextAvailableListener)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void offsetPosition(int,boolean)
+androidx.appcompat.widget.AppCompatImageButton: void setImageResource(int)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: androidx.recyclerview.widget.RecyclerView$ViewHolder onCreateViewHolder(android.view.ViewGroup,int)
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl28)
+androidx.appcompat.widget.AppCompatSpinner: androidx.appcompat.widget.AppCompatSpinner$SpinnerPopup getInternalPopup()
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onStartNestedScroll(android.view.ViewParent,android.view.View,android.view.View,int)
+androidx.appcompat.widget.AppCompatCheckedTextView: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatTextClassifierHelper$Api26Impl: android.view.textclassifier.TextClassifier getTextClassifier(android.widget.TextView)
+androidx.appcompat.widget.AppCompatEditText: android.text.Editable getText()
+androidx.appcompat.widget.AppCompatImageButton: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.core.view.MenuItemCompat$Api26Impl: java.lang.CharSequence getTooltipText(android.view.MenuItem)
+com.jonaflow.tv.net.LocalFileServer: java.util.List processMultipartUpload(java.io.BufferedInputStream,long,java.lang.String)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityPaused(android.app.Activity)
+androidx.appcompat.widget.AppCompatButton: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+com.jonaflow.tv.net.ReceivedFileEntry: com.jonaflow.tv.net.ReceivedFileEntry copy(java.lang.String,java.lang.String,java.lang.String,long)
+androidx.fragment.app.FragmentContainerView: void setOnApplyWindowInsetsListener(android.view.View$OnApplyWindowInsetsListener)
+androidx.activity.ComponentActivity: void addMenuProvider(androidx.core.view.MenuProvider,androidx.lifecycle.LifecycleOwner)
+androidx.core.view.ViewCompat$Api30Impl: void setStateDescription(android.view.View,java.lang.CharSequence)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.lang.String toString()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: android.view.WindowInsets createWindowInsetsInstance()
+androidx.activity.ComponentActivity: void onMultiWindowModeChanged(boolean,android.content.res.Configuration)
+androidx.appcompat.app.AppCompatActivity: void setSupportActionBar(androidx.appcompat.widget.Toolbar)
+androidx.activity.ComponentActivity: java.lang.Object onRetainNonConfigurationInstance()
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.graphics.drawable.Drawable loadDrawable(android.graphics.drawable.Icon,android.content.Context)
+androidx.appcompat.widget.AppCompatTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.appcompat.widget.AppCompatToggleButton: void setAllCaps(boolean)
+androidx.appcompat.widget.ViewStubCompat: ViewStubCompat(android.content.Context,android.util.AttributeSet)
+com.jonaflow.tv.emu.ControllerConfig: java.lang.String formatKeyName(int)
+androidx.activity.ComponentActivity: androidx.activity.result.ActivityResultLauncher registerForActivityResult(androidx.activity.result.contract.ActivityResultContract,androidx.activity.result.ActivityResultCallback)
+androidx.core.view.WindowInsetsCompat$Impl21: boolean isConsumed()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: boolean hasRequestInitialAccessibilityFocus(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.app.AppCompatDelegate$Api33Impl: void localeManagerSetApplicationLocales(java.lang.Object,android.os.LocaleList)
+androidx.core.view.ViewCompat$Api29Impl: java.util.List getSystemGestureExclusionRects(android.view.View)
+com.jonaflow.tv.ui.ControllerSettingsActivity: void onCreate$lambda$2(com.jonaflow.tv.ui.ControllerSettingsActivity)
+androidx.appcompat.app.AppCompatActivity: void setTheme(int)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setAllCaps(boolean)
+com.jonaflow.tv.emu.RomEntry: boolean isAsset()
+androidx.core.app.ActivityCompat$Api21Impl: void setEnterSharedElementCallback(android.app.Activity,android.app.SharedElementCallback)
+androidx.appcompat.app.AppLocalesMetadataHolderService$Api24Impl: int getDisabledComponentFlag()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setOverlayMode(boolean)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: void onBindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
+androidx.activity.ComponentActivity: void onSaveInstanceState(android.os.Bundle)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetEnd()
+androidx.core.graphics.drawable.IconCompat$Api28Impl: java.lang.String getResPackage(java.lang.Object)
+androidx.core.view.WindowInsetsCompat$Impl20: void loadReflectionField()
+com.jonaflow.tv.ui.GamePlayerActivity: void surfaceChanged(android.view.SurfaceHolder,int,int,int)
+androidx.core.view.WindowInsetsCompat$Impl28: boolean equals(java.lang.Object)
+androidx.appcompat.widget.AppCompatRadioButton: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.core.view.ViewConfigurationCompat$Api26Impl: float getScaledVerticalScrollFactor(android.view.ViewConfiguration)
+androidx.appcompat.widget.AppCompatTextView: void setAutoSizeTextTypeWithDefaults(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: void setTextSelectable(android.view.accessibility.AccessibilityNodeInfo,boolean)
+androidx.core.view.ViewConfigurationCompat$Api28Impl: boolean shouldShowMenuShortcutsWhenKeyboardPresent(android.view.ViewConfiguration)
+androidx.appcompat.widget.AppCompatEditText: android.view.textclassifier.TextClassifier getTextClassifier()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+com.jonaflow.tv.emu.NativeLibretro: boolean nativeLoadCoreAndGame(java.lang.String,java.lang.String,byte[],java.lang.String)
+androidx.appcompat.widget.Toolbar: int getContentInsetStartWithNavigation()
+androidx.appcompat.widget.AppCompatCheckBox: void setAllCaps(boolean)
+androidx.core.app.AppOpsManagerCompat$Api29Impl: int checkOpNoThrow(android.app.AppOpsManager,java.lang.String,int,java.lang.String)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$LayoutManager getLayoutManager()
+com.jonaflow.tv.ui.GamePlayerActivity$Companion: GamePlayerActivity$Companion(kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.appcompat.widget.MenuPopupWindow$Api29Impl: void setTouchModal(android.widget.PopupWindow,boolean)
+androidx.fragment.app.FragmentActivity: void startActivityFromFragment(androidx.fragment.app.Fragment,android.content.Intent,int)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+androidx.core.view.ViewCompat$Api21Impl: boolean isImportantForAccessibility(android.view.View)
+androidx.recyclerview.widget.LinearLayoutManager: LinearLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void getBoundsInWindow(android.view.accessibility.AccessibilityNodeInfo,android.graphics.Rect)
+androidx.core.view.ViewCompat$Api28Impl: java.lang.Object requireViewById(android.view.View,int)
+androidx.appcompat.widget.Toolbar: void setContentInsetEndWithActions(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getPivotY()
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.FitWindowsLinearLayout: FitWindowsLinearLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.content.ContextCompat$Api23Impl: java.lang.Object getSystemService(android.content.Context,java.lang.Class)
+androidx.core.view.VelocityTrackerCompat$Api34Impl: float getAxisVelocity(android.view.VelocityTracker,int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: androidx.core.view.WindowInsetsCompat build()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+com.jonaflow.tv.ui.GamePlayerActivity: boolean dispatchKeyEvent(android.view.KeyEvent)
+androidx.appcompat.app.AppCompatActivity: boolean onMenuOpened(int,android.view.Menu)
+com.jonaflow.tv.net.LocalFileServer$Companion: LocalFileServer$Companion()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void inflate(android.graphics.drawable.Drawable,android.content.res.Resources,org.xmlpull.v1.XmlPullParser,android.util.AttributeSet,android.content.res.Resources$Theme)
+androidx.core.app.AppOpsManagerCompat$Api23Impl: java.lang.String permissionToOp(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: void setAllCaps(boolean)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPreCreated(android.app.Activity,android.os.Bundle)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: androidx.recyclerview.widget.RecyclerView$Adapter getBindingAdapter()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setKeyListener(android.text.method.KeyListener)
+androidx.activity.ComponentActivity: void addOnPictureInPictureModeChangedListener(androidx.core.util.Consumer)
+androidx.appcompat.widget.AppCompatCheckBox: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.recyclerview.widget.RecyclerView: void setItemViewCacheSize(int)
+androidx.appcompat.app.AppCompatActivity: boolean dispatchKeyEvent(android.view.KeyEvent)
+androidx.appcompat.widget.Toolbar: Toolbar(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.appcompat.widget.AppCompatImageButton: void setImageLevel(int)
+androidx.fragment.app.FragmentActivity: void markFragmentsCreated()
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1: SendFilesActivity$startOnDemandServer$srv$1(com.jonaflow.tv.ui.SendFilesActivity)
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$1: RomRepository$loadCatalog$$inlined$sortedBy$1()
+com.jonaflow.tv.emu.RomRepository$coverCache$1: int sizeOf(java.lang.String,android.graphics.Bitmap)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsets(int)
+androidx.appcompat.widget.AppCompatCheckBox: void setFilters(android.text.InputFilter[])
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedScrollAccepted(android.view.ViewParent,android.view.View,android.view.View,int)
+androidx.appcompat.widget.ButtonBarLayout: ButtonBarLayout(android.content.Context,android.util.AttributeSet)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String component3()
+androidx.core.content.ContextCompat$Api23Impl: java.lang.String getSystemServiceName(android.content.Context,java.lang.Class)
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$2: RomRepository$loadCatalog$$inlined$sortedBy$2()
+androidx.appcompat.widget.AppCompatCheckedTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.core.widget.TextViewCompat$Api28Impl: android.text.PrecomputedText$Params getTextMetricsParams(android.widget.TextView)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: androidx.recyclerview.widget.RecyclerView$ViewHolder onCreateViewHolder(android.view.ViewGroup,int)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isRound()
+androidx.appcompat.widget.AppCompatSpinner: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.core.app.AppOpsManagerCompat$Api29Impl: android.app.AppOpsManager getSystemService(android.content.Context)
+androidx.appcompat.widget.AppCompatRadioButton: android.content.res.ColorStateList getSupportButtonTintList()
+androidx.appcompat.widget.ActionBarContextView: java.lang.CharSequence getSubtitle()
+androidx.appcompat.app.AppCompatActivity: void addContentView(android.view.View,android.view.ViewGroup$LayoutParams)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+com.jonaflow.tv.net.LocalFileServer: void start$lambda$2(com.jonaflow.tv.net.LocalFileServer,java.net.ServerSocket)
+androidx.activity.ComponentActivity: void addMenuProvider(androidx.core.view.MenuProvider,androidx.lifecycle.LifecycleOwner,androidx.lifecycle.Lifecycle$State)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setPivotX(float)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.R$style: R$style()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeAlpha(float)
+androidx.recyclerview.widget.RecyclerView$Adapter: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy getStateRestorationPolicy()
+androidx.recyclerview.widget.RecyclerView: void setAccessibilityDelegateCompat(androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setImeVisibility(boolean)
+androidx.versionedparcelable.CustomVersionedParcelable: CustomVersionedParcelable()
+androidx.appcompat.app.AppCompatActivity: void onNightModeChanged(int)
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: int getItemCount()
+androidx.core.app.ActivityCompat$Api23Impl: boolean shouldShowRequestPermissionRationale(android.app.Activity,java.lang.String)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.appcompat.widget.AppCompatToggleButton: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.core.view.ViewCompat$Api21Impl: void callCompatInsetAnimationCallback(android.view.WindowInsets,android.view.View)
+androidx.appcompat.widget.LinearLayoutCompat: int getOrientation()
+com.jonaflow.tv.ui.CatalogActivity: CatalogActivity()
+androidx.core.widget.EdgeEffectCompat$Api31Impl: android.widget.EdgeEffect create(android.content.Context,android.util.AttributeSet)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getAdapterPosition()
+androidx.appcompat.widget.AppCompatButton: void setEmojiCompatEnabled(boolean)
+androidx.recyclerview.widget.StaggeredGridLayoutManager: StaggeredGridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.recyclerview.widget.GridLayoutManager: GridLayoutManager(android.content.Context,android.util.AttributeSet,int,int)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.core.widget.NestedScrollView: void setOnScrollChangeListener(androidx.core.widget.NestedScrollView$OnScrollChangeListener)
+androidx.core.view.ViewCompat$Api21Impl: void setZ(android.view.View,float)
+com.jonaflow.tv.emu.NativeLibretro: void nativeSetSurface(android.view.Surface)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getLogo()
+com.jonaflow.tv.ui.ControllerSettingsActivity: void onCreate$lambda$0(com.jonaflow.tv.ui.ControllerSettingsActivity,android.view.View)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportImageTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportButtonTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.Toolbar: void setOnMenuItemClickListener(androidx.appcompat.widget.Toolbar$OnMenuItemClickListener)
+androidx.appcompat.widget.AppCompatButton: void setBackgroundResource(int)
+com.jonaflow.tv.emu.RomEntry: java.lang.String component3()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setSystemWindowInsets(androidx.core.graphics.Insets)
+android.support.v4.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.DropDownListView: void setListSelectionHidden(boolean)
+androidx.appcompat.widget.LinearLayoutCompat: void setHorizontalGravity(int)
+androidx.core.view.ViewCompat$Api31Impl: void setOnReceiveContentListener(android.view.View,java.lang.String[],androidx.core.view.OnReceiveContentListener)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.appcompat.widget.AppCompatButton: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTint(android.graphics.drawable.Drawable,int)
+androidx.appcompat.widget.AppCompatButton: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.recyclerview.widget.RecyclerView: void setViewCacheExtension(androidx.recyclerview.widget.RecyclerView$ViewCacheExtension)
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportButtonTintList(android.content.res.ColorStateList)
+androidx.recyclerview.widget.RecyclerView: void setRecyclerListener(androidx.recyclerview.widget.RecyclerView$RecyclerListener)
+androidx.appcompat.widget.Toolbar$Api33Impl: void tryRegisterOnBackInvokedCallback(java.lang.Object,java.lang.Object)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setLogo(int)
+androidx.appcompat.widget.Toolbar: void setTitleTextColor(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatImageView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.text.ICUCompat$Api24Impl: android.icu.util.ULocale addLikelySubtags(java.lang.Object)
+androidx.core.widget.TextViewCompat$Api23Impl: int getHyphenationFrequency(android.widget.TextView)
+androidx.appcompat.widget.AppCompatSpinner: int getDropDownWidth()
+androidx.appcompat.widget.DropDownListView$Api33Impl: boolean isSelectedChildViewEnabled(android.widget.AbsListView)
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.view.ActionMode startSupportActionMode(androidx.appcompat.view.ActionMode$Callback)
+androidx.activity.ComponentActivity: boolean onPreparePanel(int,android.view.View,android.view.Menu)
+androidx.appcompat.widget.AppCompatSpinner: android.graphics.drawable.Drawable getPopupBackground()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTintMode(android.graphics.drawable.Drawable,android.graphics.PorterDuff$Mode)
+androidx.core.app.ActivityCompat$Api23Impl: void onSharedElementsReady(java.lang.Object)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl29: boolean isHorizontallyScrollable(android.widget.TextView)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onBindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder,int,java.util.List)
+androidx.appcompat.widget.ActionMenuView: void setOverflowIcon(android.graphics.drawable.Drawable)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void setIsRecyclable(boolean)
+androidx.appcompat.widget.AppCompatImageView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: void setPathData(androidx.core.graphics.PathParser$PathDataNode[])
+androidx.appcompat.widget.Toolbar: android.content.Context getPopupContext()
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportButtonTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void applyTheme(android.graphics.drawable.Drawable,android.content.res.Resources$Theme)
+androidx.appcompat.widget.AppCompatCheckBox: void setBackgroundResource(int)
+androidx.core.view.WindowInsetsCompat$Impl30: androidx.core.graphics.Insets getInsets(int)
+androidx.recyclerview.widget.RecyclerView: int getBaseline()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setHotspot(android.graphics.drawable.Drawable,float,float)
+com.jonaflow.tv.emu.NativeLibretro: boolean nativeSaveState(java.lang.String)
+androidx.appcompat.widget.Toolbar: void setCollapseContentDescription(int)
+androidx.fragment.app.FragmentActivity: void supportStartPostponedEnterTransition()
+androidx.core.view.ViewCompat$Api20Impl: void requestApplyInsets(android.view.View)
+com.jonaflow.tv.net.LocalFileServer: void start$lambda$2$lambda$1(com.jonaflow.tv.net.LocalFileServer,java.net.Socket)
+androidx.core.widget.NestedScrollView: void setSmoothScrollingEnabled(boolean)
+androidx.recyclerview.widget.RecyclerView$Adapter: int getItemViewType(int)
+androidx.appcompat.widget.AppCompatEditText: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.appcompat.app.AppCompatActivity: void onPostCreate(android.os.Bundle)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+com.jonaflow.tv.ui.TvInfoActivity: TvInfoActivity()
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String toString()
+androidx.core.view.ViewCompat$Api28Impl: void setAutofillId(android.view.View,androidx.core.view.autofill.AutofillIdCompat)
+androidx.appcompat.widget.Toolbar$Api33Impl: void tryUnregisterOnBackInvokedCallback(java.lang.Object,java.lang.Object)
+androidx.appcompat.widget.AppCompatToggleButton: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton[] $values()
+com.jonaflow.tv.ui.GamePlayerActivity: boolean onGenericMotionEvent(android.view.MotionEvent)
+androidx.appcompat.widget.ViewStubCompat: void setLayoutResource(int)
+com.jonaflow.tv.net.QrHelper: android.graphics.Bitmap generateNeonQr(java.lang.String,int)
+android.support.v4.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getRotation()
+androidx.appcompat.widget.AppCompatButton: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setEmojiCompatEnabled(boolean)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setIconTintMode(android.view.MenuItem,android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatTextView: int[] getAutoSizeTextAvailableSizes()
+com.jonaflow.tv.net.LocalFileServer: void handleClient(java.net.Socket)
+androidx.appcompat.widget.AppCompatCheckedTextView: android.graphics.PorterDuff$Mode getSupportCheckMarkTintMode()
+androidx.core.widget.NestedScrollView: int getMaxScrollAmount()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.widget.CompoundButtonCompat$Api23Impl: android.graphics.drawable.Drawable getButtonDrawable(android.widget.CompoundButton)
+androidx.core.view.ViewCompat$Api21Impl: void setBackgroundTintMode(android.view.View,android.graphics.PorterDuff$Mode)
+androidx.activity.ComponentActivity: android.content.Context peekAvailableContext()
+androidx.recyclerview.widget.RecyclerView$Adapter: long getItemId(int)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: SearchView$SearchAutoComplete(android.content.Context,android.util.AttributeSet)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemRangeRemoved(int,int)
+androidx.appcompat.app.AppCompatActivity: void onContentChanged()
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatImageView: void setImageURI(android.net.Uri)
+androidx.appcompat.app.AppCompatActivity: void setSupportProgress(int)
+androidx.profileinstaller.ProfileInstallReceiver: ProfileInstallReceiver()
+androidx.appcompat.widget.AppCompatButton: int getAutoSizeMinTextSize()
+androidx.appcompat.widget.ActionBarContainer: void setTransitioning(boolean)
+com.jonaflow.tv.ui.MainMenuActivity: void onCreate(android.os.Bundle)
+androidx.core.view.ViewCompat$Api26Impl: boolean restoreDefaultFocus(android.view.View)
+androidx.appcompat.widget.Toolbar: java.util.ArrayList getCurrentMenuItems()
+androidx.recyclerview.widget.RecyclerView$Adapter: void unregisterAdapterDataObserver(androidx.recyclerview.widget.RecyclerView$AdapterDataObserver)
+androidx.core.graphics.drawable.IconCompat$Api30Impl: android.graphics.drawable.Icon createWithAdaptiveBitmapContentUri(android.net.Uri)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void stopIgnoring()
+androidx.activity.ComponentActivity: void addOnTrimMemoryListener(androidx.core.util.Consumer)
+androidx.appcompat.widget.AppCompatEditText: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.fragment.app.FragmentActivity: void startIntentSenderFromFragment(androidx.fragment.app.Fragment,android.content.IntentSender,int,android.content.Intent,int,int,int,android.os.Bundle)
+androidx.appcompat.widget.AppCompatSpinner: java.lang.CharSequence getPrompt()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: CatalogActivity$RomAdapter$VH(com.jonaflow.tv.ui.CatalogActivity$RomAdapter,android.view.View)
+androidx.core.view.MenuItemCompat$Api26Impl: android.content.res.ColorStateList getIconTintList(android.view.MenuItem)
+androidx.appcompat.widget.ActionBarOverlayLayout: java.lang.CharSequence getTitle()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setIcon(android.graphics.drawable.Drawable)
+androidx.core.content.ContextCompat$Api21Impl: java.io.File getCodeCacheDir(android.content.Context)
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetTop(android.view.DisplayCutout)
+androidx.core.content.ContextCompat$Api21Impl: android.graphics.drawable.Drawable getDrawable(android.content.Context,int)
+androidx.appcompat.widget.AppCompatImageView: void setImageLevel(int)
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeSystemWindowInsets()
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getCollapseContentDescription()
+com.jonaflow.tv.ui.MainMenuActivity: void onCreate$lambda$1(com.jonaflow.tv.ui.MainMenuActivity,android.view.View)
+androidx.core.view.ViewCompat$Api26Impl: boolean isImportantForAutofill(android.view.View)
+androidx.core.view.ViewCompat$Api21Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.core.text.ICUCompat$Api24Impl: java.lang.String getScript(java.lang.Object)
+androidx.appcompat.widget.AppCompatCheckBox: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getMinWidthMinor()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory getEdgeEffectFactory()
+androidx.appcompat.widget.Toolbar$Api33Impl: android.window.OnBackInvokedCallback newOnBackInvokedCallback(java.lang.Runnable)
+androidx.core.view.ViewCompat$Api21Impl: boolean hasNestedScrollingParent(android.view.View)
+androidx.appcompat.app.AppCompatActivity: android.content.res.Resources getResources()
+com.jonaflow.tv.ui.TvInfoActivity: void onCreate$lambda$0(com.jonaflow.tv.ui.TvInfoActivity,android.view.View)
+androidx.appcompat.widget.Toolbar: android.view.MenuInflater getMenuInflater()
+androidx.appcompat.app.AlertController$RecycleListView: AlertController$RecycleListView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.lifecycle.LegacySavedStateHandleController$OnRecreation: LegacySavedStateHandleController$OnRecreation()
+androidx.core.view.ViewCompat$Api28Impl: boolean isScreenReaderFocusable(android.view.View)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void addFlags(int)
+androidx.appcompat.widget.AppCompatToggleButton: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.appcompat.widget.ActionBarContainer: android.view.View getTabContainer()
+androidx.core.view.ViewCompat$Api28Impl: void removeOnUnhandledKeyEventListener(android.view.View,androidx.core.view.ViewCompat$OnUnhandledKeyEventListenerCompat)
+androidx.appcompat.view.menu.ListMenuItemView: void setTitle(java.lang.CharSequence)
+androidx.core.view.WindowInsetsCompat$Impl30: WindowInsetsCompat$Impl30(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl30)
+androidx.core.os.LocaleListCompat$Api24Impl: android.os.LocaleList getDefault()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isTmpDetached()
+androidx.appcompat.app.AppCompatActivity: void supportInvalidateOptionsMenu()
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.view.ActionMode onWindowStartingSupportActionMode(androidx.appcompat.view.ActionMode$Callback)
+androidx.activity.ComponentActivity: boolean onCreatePanelMenu(int,android.view.Menu)
+androidx.core.view.ViewCompat$Api21Impl: float getZ(android.view.View)
+androidx.profileinstaller.ProfileInstallerInitializer: ProfileInstallerInitializer()
+androidx.appcompat.widget.FitWindowsFrameLayout: FitWindowsFrameLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setShortcut(android.view.MenuItem,char,char,int,int)
+androidx.core.app.CoreComponentFactory: CoreComponentFactory()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setDropDownBackgroundResource(int)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isScrap()
+androidx.appcompat.widget.Toolbar: int getTitleMarginBottom()
+androidx.appcompat.widget.AppCompatSpinner: void setPrompt(java.lang.CharSequence)
+androidx.core.view.ViewCompat$Api21Impl: void stopNestedScroll(android.view.View)
+androidx.appcompat.widget.AppCompatToggleButton: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onNestedFling(android.view.ViewParent,android.view.View,float,float,boolean)
+androidx.core.view.ViewParentCompat$Api21Impl: void onStopNestedScroll(android.view.ViewParent,android.view.View)
+androidx.appcompat.widget.FitWindowsLinearLayout: void setOnFitSystemWindowsListener(androidx.appcompat.widget.FitWindowsViewGroup$OnFitSystemWindowsListener)
+com.jonaflow.tv.ui.GamePlayerActivity$Companion: GamePlayerActivity$Companion()
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: androidx.core.view.WindowInsetsCompat build()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.core.view.ViewCompat$Api29Impl: android.view.contentcapture.ContentCaptureSession getContentCaptureSession(android.view.View)
+androidx.appcompat.app.AppCompatActivity: void closeOptionsMenu()
+androidx.appcompat.widget.Toolbar: androidx.appcompat.widget.ActionMenuPresenter getOuterActionMenuPresenter()
+androidx.core.widget.ImageViewCompat$Api21Impl: android.graphics.PorterDuff$Mode getImageTintMode(android.widget.ImageView)
+androidx.appcompat.view.menu.ActionMenuItemView: void setPopupCallback(androidx.appcompat.view.menu.ActionMenuItemView$PopupCallback)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getVisibleInsets(android.view.View)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setCheckMarkDrawable(int)
+androidx.core.widget.TextViewCompat$Api23Impl: void setCompoundDrawableTintMode(android.widget.TextView,android.graphics.PorterDuff$Mode)
+androidx.core.view.MenuItemCompat$Api26Impl: android.graphics.PorterDuff$Mode getIconTintMode(android.view.MenuItem)
+androidx.appcompat.view.menu.ActionMenuItemView: java.lang.CharSequence getAccessibilityClassName()
+androidx.core.view.ViewCompat$Api21Impl: java.lang.String getTransitionName(android.view.View)
+androidx.appcompat.widget.Toolbar: void setCollapseContentDescription(java.lang.CharSequence)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setSystemWindowInsets(androidx.core.graphics.Insets)
+androidx.core.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setActionBarHideOffset(int)
+androidx.appcompat.widget.AppCompatButton: int getAutoSizeStepGranularity()
+com.jonaflow.tv.emu.NativeLibretro: NativeLibretro()
+androidx.appcompat.app.AppCompatActivity: boolean supportRequestWindowFeature(int)
+androidx.appcompat.widget.ViewStubCompat: android.view.LayoutInflater getLayoutInflater()
+androidx.appcompat.widget.Toolbar: int getTitleMarginEnd()
+androidx.lifecycle.ReportFragment: ReportFragment()
+androidx.core.view.WindowInsetsCompat$Impl: void setStableInsets(androidx.core.graphics.Insets)
+androidx.core.view.ViewCompat$Api21Impl: void setOnApplyWindowInsetsListener(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.core.view.WindowInsetsCompat$Impl20: void copyRootViewBounds(android.view.View)
+androidx.activity.ComponentActivity: androidx.savedstate.SavedStateRegistry getSavedStateRegistry()
+androidx.recyclerview.widget.RecyclerView$Adapter: void bindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean isRound()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: boolean canApplyTheme(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.AppCompatImageView: android.content.res.ColorStateList getSupportImageTintList()
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: android.widget.TextView getTvKey()
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State[] values()
+androidx.core.view.VelocityTrackerCompat$Api34Impl: boolean isAxisSupported(android.view.VelocityTracker,int)
+androidx.core.view.ViewCompat$Api21Impl: boolean isNestedScrollingEnabled(android.view.View)
+androidx.core.widget.TextViewCompat$Api28Impl: java.lang.String[] getDigitStrings(android.icu.text.DecimalFormatSymbols)
+androidx.core.content.ContextCompat$Api23Impl: int getColor(android.content.Context,int)
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1: void invoke$lambda$0(com.jonaflow.tv.ui.SendFilesActivity,com.jonaflow.tv.net.ReceivedFileEntry)
+androidx.appcompat.widget.AppCompatSpinner: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.os.BundleApi21ImplKt: void putSize(android.os.Bundle,java.lang.String,android.util.Size)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$ItemAnimator getItemAnimator()
+com.jonaflow.tv.emu.RomRepository: java.lang.String cleanTitle(java.lang.String)
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$2: int compare(java.lang.Object,java.lang.Object)
+androidx.appcompat.widget.AppCompatTextView: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1: LocalFileServer$handleClient$1$msg$1()
+com.jonaflow.tv.ui.GamePlayerActivity: void initAudioTrack(int)
+androidx.appcompat.widget.LinearLayoutCompat: void setGravity(int)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootWindowInsets(androidx.core.view.WindowInsetsCompat)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: long getItemId()
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.MenuPopupWindow$Api23Impl: void setExitTransition(android.widget.PopupWindow,android.transition.Transition)
+androidx.recyclerview.widget.RecyclerView: void setScrollingTouchSlop(int)
+androidx.core.view.WindowInsetsCompat$Impl: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.ViewConfigurationCompat$Api26Impl: float getScaledHorizontalScrollFactor(android.view.ViewConfiguration)
+androidx.appcompat.widget.Toolbar: void setLogo(int)
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetLeft(android.view.DisplayCutout)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isAttachedToTransitionOverlay()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setScaleX(float)
+androidx.recyclerview.widget.RecyclerView: void setDebugAssertionsEnabled(boolean)
+androidx.core.view.VelocityTrackerCompat$Api34Impl: float getAxisVelocity(android.view.VelocityTracker,int)
+androidx.recyclerview.widget.RecyclerView: void setAdapter(androidx.recyclerview.widget.RecyclerView$Adapter)
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.graphics.drawable.Icon toIcon(androidx.core.graphics.drawable.IconCompat,android.content.Context)
+androidx.fragment.app.SpecialEffectsController$Operation$State: androidx.fragment.app.SpecialEffectsController$Operation$State[] values()
+com.jonaflow.tv.R: R()
+androidx.emoji2.text.EmojiCompatInitializer: EmojiCompatInitializer()
+com.jonaflow.tv.net.QrHelper: QrHelper()
+androidx.appcompat.app.AppCompatDelegateImpl$Api21Impl: boolean isPowerSaveMode(android.os.PowerManager)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getSystemGestureInsets()
+com.jonaflow.tv.emu.RomEntry: java.lang.String getId()
+androidx.appcompat.app.AppCompatActivity: void onSupportContentChanged()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean hasAnyOfTheFlags(int)
+androidx.loader.app.LoaderManagerImpl$LoaderViewModel: LoaderManagerImpl$LoaderViewModel()
+androidx.lifecycle.ProcessLifecycleOwner$Api29Impl: void registerActivityLifecycleCallbacks(android.app.Activity,android.app.Application$ActivityLifecycleCallbacks)
+androidx.core.widget.CompoundButtonCompat$Api21Impl: android.content.res.ColorStateList getButtonTintList(android.widget.CompoundButton)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityStopped(android.app.Activity)
+androidx.core.content.ContextCompat$Api21Impl: java.io.File getNoBackupFilesDir(android.content.Context)
+androidx.appcompat.widget.AppCompatImageButton: void setSupportImageTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatCheckBox: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.activity.ComponentActivity: androidx.activity.result.ActivityResultRegistry getActivityResultRegistry()
+androidx.appcompat.widget.ViewStubCompat: void setLayoutInflater(android.view.LayoutInflater)
+androidx.appcompat.view.WindowCallbackWrapper$Api26Impl: void onPointerCaptureChanged(android.view.Window$Callback,boolean)
+com.jonaflow.tv.R$layout: R$layout()
+com.jonaflow.tv.ui.FocusAnimHelper: void attachFocusScale(android.view.View[])
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedPreScroll(android.view.ViewParent,android.view.View,int,int,int[])
+androidx.core.view.ViewParentCompat$Api21Impl: void onNestedScroll(android.view.ViewParent,android.view.View,int,int,int,int)
+androidx.appcompat.widget.ActionBarContextView: int getAnimatedVisibility()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: java.lang.Object createRangeInfo(int,float,float,float)
+androidx.appcompat.widget.AppCompatImageView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatButton: int getAutoSizeTextType()
+androidx.appcompat.widget.AppCompatCheckBox: void setButtonDrawable(android.graphics.drawable.Drawable)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathOffset()
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setIconTintList(android.view.MenuItem,android.content.res.ColorStateList)
+com.jonaflow.tv.emu.RomEntry: java.lang.String getExternalRomPath()
+com.jonaflow.tv.ui.CatalogActivity: void onCreate(android.os.Bundle)
+androidx.core.app.ComponentActivity: androidx.core.app.ComponentActivity$ExtraData getExtraData(java.lang.Class)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostResumed(android.app.Activity)
+androidx.core.graphics.Insets$Api29Impl: android.graphics.Insets of(int,int,int,int)
+androidx.fragment.app.FragmentActivity: void setEnterSharedElementCallback(androidx.core.app.SharedElementCallback)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat$CollectionItemInfoCompat buildCollectionItemInfoCompat(boolean,int,int,int,int,boolean,java.lang.String,java.lang.String)
+androidx.appcompat.widget.AppCompatEditText: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.Toolbar: void setTitleMarginTop(int)
+androidx.recyclerview.widget.RecyclerView: RecyclerView(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.ViewStubCompat: void setOnInflateListener(androidx.appcompat.widget.ViewStubCompat$OnInflateListener)
+com.jonaflow.tv.ui.CatalogActivity: void onDestroy()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemGestureInsets()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void saveOldPosition()
+androidx.core.view.MenuItemCompat$Api26Impl: int getNumericModifiers(android.view.MenuItem)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onViewRecycled(androidx.recyclerview.widget.RecyclerView$ViewHolder)
+androidx.appcompat.widget.Toolbar: void setTitleTextColor(int)
+androidx.appcompat.app.AppCompatDelegateImpl$Api21Impl: java.lang.String toLanguageTag(java.util.Locale)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView getTvName()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getPosition()
+androidx.appcompat.widget.MenuPopupWindow$Api23Impl: void setEnterTransition(android.widget.PopupWindow,android.transition.Transition)
+com.jonaflow.tv.emu.NativeLibretro: double nativeGetSampleRate()
+androidx.appcompat.widget.AppCompatCheckBox: android.graphics.PorterDuff$Mode getSupportButtonTintMode()
+androidx.recyclerview.widget.RecyclerView: java.lang.CharSequence getAccessibilityClassName()
+androidx.appcompat.widget.AppCompatTextHelper$Api26Impl: void setAutoSizeTextTypeUniformWithConfiguration(android.widget.TextView,int,int,int,int)
+androidx.appcompat.widget.AppCompatRadioButton: void setFilters(android.text.InputFilter[])
+androidx.appcompat.widget.AppCompatSpinner: void setPopupBackgroundResource(int)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: void onBindViewHolder(com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH,int)
+androidx.recyclerview.widget.RecyclerView: void setLayoutTransition(android.animation.LayoutTransition)
+androidx.appcompat.widget.AppCompatTextView: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+com.jonaflow.tv.emu.RomRepository$coverCache$1: RomRepository$coverCache$1()
+androidx.appcompat.widget.Toolbar: void setTitleMarginStart(int)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getAbsoluteAdapterPosition()
+androidx.appcompat.app.AppCompatActivity: void onCreateSupportNavigateUpTaskStack(androidx.core.app.TaskStackBuilder)
+androidx.appcompat.widget.ContentFrameLayout: ContentFrameLayout(android.content.Context,android.util.AttributeSet)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemRangeChanged(int,int)
+androidx.fragment.app.FragmentActivity: void supportPostponeEnterTransition()
+androidx.appcompat.widget.ActionBarContainer: void setPrimaryBackground(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.AppCompatCheckBox: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.appcompat.view.menu.ActionMenuItemView: void setCheckable(boolean)
+androidx.core.view.ViewCompat$Api26Impl: boolean isFocusedByDefault(android.view.View)
+androidx.appcompat.widget.AppCompatImageButton: void setBackgroundResource(int)
+androidx.core.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.core.widget.TextViewCompat$Api34Impl: void setLineHeight(android.widget.TextView,int,float)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: float getAlpha()
+androidx.core.view.WindowInsetsCompat$Impl: void setOverriddenInsets(androidx.core.graphics.Insets[])
+com.jonaflow.tv.emu.RomRepository$loadCatalog$$inlined$sortedBy$1: int compare(java.lang.Object,java.lang.Object)
+androidx.recyclerview.widget.RecyclerView: void setHasFixedSize(boolean)
+androidx.appcompat.widget.AppCompatToggleButton: android.content.res.ColorStateList getSupportBackgroundTintList()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.ImageView getIvCover()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.TextView getTvTitle()
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getNavigationIcon()
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView getTvDest()
+com.jonaflow.tv.R$string: R$string()
+androidx.core.widget.NestedScrollView: NestedScrollView(android.content.Context,android.util.AttributeSet)
+kotlin.jvm.internal.Lambda: int getArity()
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.core.view.ViewCompat$Api30Impl: int getImportantForContentCapture(android.view.View)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: android.graphics.Matrix getLocalMatrix()
+androidx.appcompat.widget.Toolbar: int getContentInsetEndWithActions()
+androidx.core.app.ActivityCompat$Api21Impl: void startPostponedEnterTransition(android.app.Activity)
+androidx.appcompat.widget.AppCompatTextHelper$Api26Impl: boolean setFontVariationSettings(android.widget.TextView,java.lang.String)
+androidx.appcompat.widget.ViewUtils$Api29Impl: void computeFitSystemWindows(android.view.View,android.graphics.Rect,android.graphics.Rect)
+androidx.appcompat.widget.AppCompatTextView: androidx.appcompat.widget.AppCompatTextView$SuperCaller getSuperCaller()
+androidx.fragment.app.FragmentActivity: void validateRequestPermissionsRequestCode(int)
+androidx.appcompat.widget.SearchView$Api29Impl: void refreshAutoCompleteResults(android.widget.AutoCompleteTextView)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.core.view.WindowInsetsCompat$Impl28: androidx.core.view.DisplayCutoutCompat getDisplayCutout()
+androidx.core.widget.TextViewCompat$Api24Impl: android.icu.text.DecimalFormatSymbols getInstance(java.util.Locale)
+com.jonaflow.tv.emu.RomEntry: java.lang.String getConsole()
+androidx.appcompat.widget.AppCompatImageButton: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.ui.SendFilesActivity: SendFilesActivity()
+androidx.appcompat.widget.AppCompatEditText: void setBackgroundResource(int)
+com.jonaflow.tv.ui.GamePlayerActivity: void startEmulationLoop$lambda$7(com.jonaflow.tv.ui.GamePlayerActivity,long)
+androidx.appcompat.widget.AppCompatRadioButton: android.graphics.PorterDuff$Mode getSupportButtonTintMode()
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemChanged(int,java.lang.Object)
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatEditText: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.activity.ComponentActivity: void startIntentSenderForResult(android.content.IntentSender,int,android.content.Intent,int,int,int,android.os.Bundle)
+androidx.appcompat.app.AppCompatDelegateImpl$Api33Impl: android.window.OnBackInvokedDispatcher getOnBackInvokedDispatcher(android.app.Activity)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setPivotY(float)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH onCreateViewHolder(android.view.ViewGroup,int)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String getDestinationFolder()
+androidx.appcompat.app.AppCompatActivity: void invalidateOptionsMenu()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.graphics.Insets getStableInsets()
+com.jonaflow.tv.net.ReceivedFileEntry: boolean equals(java.lang.Object)
+androidx.appcompat.app.AppCompatActivity: void onPrepareSupportNavigateUpTaskStack(androidx.core.app.TaskStackBuilder)
+androidx.activity.ComponentActivity: java.lang.Object onRetainCustomNonConfigurationInstance()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getUniqueId(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.AppCompatCheckBox: void setButtonDrawable(int)
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event valueOf(java.lang.String)
+com.jonaflow.tv.ui.GamePlayerActivity: void startEmulationLoop()
+com.jonaflow.tv.ui.SendFilesActivity: android.widget.TextView access$getTvEmpty$p(com.jonaflow.tv.ui.SendFilesActivity)
+androidx.fragment.app.FragmentActivity: void startActivityFromFragment(androidx.fragment.app.Fragment,android.content.Intent,int,android.os.Bundle)
+androidx.activity.ComponentActivity: void addOnMultiWindowModeChangedListener(androidx.core.util.Consumer)
+com.jonaflow.tv.emu.RomRepository: kotlin.Pair readRomBytes(android.content.Context,com.jonaflow.tv.emu.RomEntry)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedWidthMinor()
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportButtonTintList(android.content.res.ColorStateList)
+androidx.fragment.app.FragmentActivity: void onResume()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void onEnteredHiddenState(androidx.recyclerview.widget.RecyclerView)
+androidx.appcompat.widget.AppCompatEditText: androidx.appcompat.widget.AppCompatEditText$SuperCaller getSuperCaller()
+androidx.appcompat.widget.AppCompatCheckedTextView: android.content.res.ColorStateList getSupportCheckMarkTintList()
+androidx.appcompat.widget.ButtonBarLayout: void setStacked(boolean)
+androidx.core.widget.TextViewCompat$Api28Impl: java.lang.CharSequence castToCharSequence(android.text.PrecomputedText)
+androidx.appcompat.widget.AppCompatImageButton: void setImageBitmap(android.graphics.Bitmap)
+androidx.core.widget.PopupWindowCompat$Api23Impl: boolean getOverlapAnchor(android.widget.PopupWindow)
+androidx.appcompat.widget.AppCompatButton: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.appcompat.widget.AppCompatImageButton: void setImageURI(android.net.Uri)
+androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy[] values()
+com.jonaflow.tv.net.LocalFileServer: void stop()
+androidx.appcompat.app.AppCompatActivity: boolean onMenuItemSelected(int,android.view.MenuItem)
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.ViewCompat$Api21Impl: void setTranslationZ(android.view.View,float)
+androidx.appcompat.widget.AppCompatRadioButton: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.appcompat.app.AppCompatDelegateImpl$Api33Impl: android.window.OnBackInvokedCallback registerOnBackPressedCallback(java.lang.Object,androidx.appcompat.app.AppCompatDelegateImpl)
+androidx.fragment.app.FragmentContainerView: void setLayoutTransition(android.animation.LayoutTransition)
+androidx.recyclerview.widget.RecyclerView: void setLayoutFrozen(boolean)
+androidx.appcompat.app.AppCompatActivity: void setContentView(int)
+kotlin.jvm.internal.Lambda: java.lang.String toString()
+androidx.appcompat.widget.AppCompatTextView: void setBackgroundResource(int)
+com.jonaflow.tv.ui.TvInfoActivity: java.lang.String readCpuHardware()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: void onBindViewHolder$lambda$0(com.jonaflow.tv.ui.CatalogActivity$RomAdapter,com.jonaflow.tv.emu.RomEntry,android.view.View)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: java.lang.String getPathName()
+androidx.core.view.WindowInsetsCompat$Impl28: WindowInsetsCompat$Impl28(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView: int getMaxFlingVelocity()
+androidx.core.app.RemoteActionCompat: RemoteActionCompat()
+androidx.appcompat.widget.AppCompatTextView: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView: void setNestedScrollingEnabled(boolean)
+com.jonaflow.tv.emu.ControllerConfig: int getKeyCode(android.content.Context,com.jonaflow.tv.emu.EmuButton)
+androidx.appcompat.widget.AppCompatImageButton: android.graphics.PorterDuff$Mode getSupportImageTintMode()
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.view.WindowInsetsCompat$Impl20: void copyWindowDataInto(androidx.core.view.WindowInsetsCompat)
+androidx.core.widget.PopupWindowCompat$Api23Impl: void setWindowLayoutType(android.widget.PopupWindow,int)
+androidx.activity.ComponentActivity: java.lang.Object getLastCustomNonConfigurationInstance()
+androidx.appcompat.widget.ActionBarContextView: void setTitle(java.lang.CharSequence)
+androidx.appcompat.view.menu.ListMenuItemView: android.view.LayoutInflater getInflater()
+androidx.core.view.WindowInsetsCompat$Impl30: void copyRootViewBounds(android.view.View)
+androidx.appcompat.widget.AppCompatButton: void setAutoSizeTextTypeWithDefaults(int)
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: androidx.recyclerview.widget.RecyclerView$ViewHolder onCreateViewHolder(android.view.ViewGroup,int)
+androidx.appcompat.app.AppCompatActivity: void setContentView(android.view.View,android.view.ViewGroup$LayoutParams)
+com.jonaflow.tv.emu.NativeLibretro: void nativeSetInputMask(int)
+androidx.fragment.app.FragmentActivity: void onRequestPermissionsResult(int,java.lang.String[],int[])
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeColor(int)
+androidx.appcompat.widget.AppCompatImageView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatSpinner: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyDataSetChanged()
+androidx.appcompat.widget.Toolbar: void setNavigationIcon(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: boolean isAccessibilityDataSensitive(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl: boolean isHorizontallyScrollable(android.widget.TextView)
+androidx.appcompat.app.AppCompatDelegateImpl$Api24Impl: void setDefaultLocales(androidx.core.os.LocaleListCompat)
+androidx.appcompat.widget.AppCompatTextView: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.core.app.ComponentActivity: boolean superDispatchKeyEvent(android.view.KeyEvent)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setEmojiCompatEnabled(boolean)
+androidx.appcompat.widget.AppCompatSpinner: void setAdapter(android.widget.SpinnerAdapter)
+androidx.core.app.RemoteActionCompatParcelizer: androidx.core.app.RemoteActionCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setTranslateY(float)
+androidx.activity.ComponentActivity: androidx.activity.OnBackPressedDispatcher getOnBackPressedDispatcher()
+androidx.core.view.ViewCompat$Api30Impl: void setImportantForContentCapture(android.view.View,int)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetRight()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH onCreateViewHolder(android.view.ViewGroup,int)
+androidx.emoji2.text.EmojiExclusions$EmojiExclusions_Api34: java.util.Set getExclusions()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void addChangePayload(java.lang.Object)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemWindowInsets(androidx.core.graphics.Insets)
+com.jonaflow.tv.emu.ControllerConfig: ControllerConfig()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: java.util.List getUnmodifiedPayloads()
+androidx.emoji2.text.ConcurrencyHelpers$Handler28Impl: android.os.Handler createAsync(android.os.Looper)
+androidx.appcompat.widget.AppCompatTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.appcompat.widget.AppCompatSpinner: void setAdapter(android.widget.Adapter)
+androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy: androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy valueOf(java.lang.String)
+androidx.core.view.WindowInsetsCompat$Impl: void setRootViewData(androidx.core.graphics.Insets)
+androidx.activity.OnBackPressedDispatcher$Api33Impl: void registerOnBackInvokedCallback(java.lang.Object,int,java.lang.Object)
+com.jonaflow.tv.ui.GamePlayerActivity: void surfaceCreated(android.view.SurfaceHolder)
+io.nayuki.qrcodegen.QrCode$Ecc: io.nayuki.qrcodegen.QrCode$Ecc valueOf(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: java.lang.CharSequence getText()
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType[] values()
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$Adapter getAdapter()
+androidx.appcompat.widget.AppCompatButton: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatEditText: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.LinearLayoutCompat: void setMeasureWithLargestChildEnabled(boolean)
+com.jonaflow.tv.ui.MainMenuActivity: void onCreate$lambda$0(com.jonaflow.tv.ui.MainMenuActivity,android.view.View)
+androidx.appcompat.widget.AppCompatSpinner: int getDropDownVerticalOffset()
+androidx.core.view.ViewCompat$Api26Impl: boolean isKeyboardNavigationCluster(android.view.View)
+com.jonaflow.tv.emu.RomEntry: com.jonaflow.tv.emu.RomEntry copy$default(com.jonaflow.tv.emu.RomEntry,java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String,java.lang.String,int,java.lang.Object)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VectorDrawableDelegateState: int getChangingConfigurations()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathEnd()
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeTextType()
+androidx.appcompat.widget.AppCompatToggleButton: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.activity.ComponentActivity: androidx.lifecycle.Lifecycle getLifecycle()
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setThreshold(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: java.lang.CharSequence getContainerTitle(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.AppCompatTextHelper$Api28Impl: android.graphics.Typeface create(android.graphics.Typeface,int,boolean)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStopped(android.app.Activity)
+com.jonaflow.tv.ui.TvInfoActivity: void onCreate$lambda$1(com.jonaflow.tv.ui.TvInfoActivity,android.view.View)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: androidx.core.view.accessibility.AccessibilityNodeInfoCompat getParent(android.view.accessibility.AccessibilityNodeInfo,int)
+androidx.appcompat.widget.AppCompatSpinner: void setPopupBackgroundDrawable(android.graphics.drawable.Drawable)
+com.jonaflow.tv.emu.RomRepository$coverCache$1: int sizeOf(java.lang.Object,java.lang.Object)
+androidx.core.view.WindowInsetsCompat$TypeImpl30: int toPlatformType(int)
+androidx.recyclerview.widget.RecyclerView: androidx.core.view.NestedScrollingChildHelper getScrollingChildHelper()
+androidx.appcompat.view.WindowCallbackWrapper$Api24Impl: void onProvideKeyboardShortcuts(android.view.Window$Callback,java.util.List,android.view.Menu,int)
+androidx.recyclerview.widget.RecyclerView: int getMinFlingVelocity()
+androidx.core.view.ViewCompat$Api26Impl: void setFocusedByDefault(android.view.View,boolean)
+androidx.core.view.ViewCompat$Api21Impl: float getElevation(android.view.View)
+androidx.appcompat.widget.AppCompatCheckBox: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.appcompat.widget.AppCompatCheckedTextView: void setCheckMarkDrawable(android.graphics.drawable.Drawable)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getOldPosition()
+androidx.appcompat.view.menu.ExpandedMenuView: int getWindowAnimations()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void unScrap()
+com.jonaflow.tv.ui.CatalogActivity$onResume$1: java.lang.Object invoke(java.lang.Object)
+androidx.core.widget.ImageViewCompat$Api21Impl: void setImageTintMode(android.widget.ImageView,android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatToggleButton: void setEmojiCompatEnabled(boolean)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getOverflowIcon()
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemRangeInserted(int,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29(androidx.core.view.WindowInsetsCompat)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$RecycledViewPool getRecycledViewPool()
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemMoved(int,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isBound()
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl: AppCompatTextViewAutoSizeHelper$Impl()
+androidx.appcompat.widget.Toolbar: void setLogoDescription(java.lang.CharSequence)
+androidx.appcompat.widget.AppCompatRadioButton: void setAllCaps(boolean)
+androidx.activity.ComponentActivity: void onPictureInPictureModeChanged(boolean)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemRemoved(int)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setTintList(android.graphics.drawable.Drawable,android.content.res.ColorStateList)
+androidx.appcompat.widget.ListPopupWindow$Api29Impl: void setIsClippedToScreen(android.widget.PopupWindow,boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: java.lang.String getGroupName()
+com.jonaflow.tv.net.LocalFileServer: com.jonaflow.tv.net.ReceivedFileEntry saveStreamedPart(java.io.RandomAccessFile,long,long,java.lang.String)
+com.jonaflow.tv.emu.RomRepository: java.util.List loadCatalog(android.content.Context)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setDropDownBackgroundResource(int)
+androidx.recyclerview.widget.RecyclerView: void setOnScrollListener(androidx.recyclerview.widget.RecyclerView$OnScrollListener)
+androidx.appcompat.widget.Toolbar: void setSubtitle(int)
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedPreFling(android.view.View,float,float)
+androidx.appcompat.app.AppCompatDelegateImpl$Api33Impl: void unregisterOnBackInvokedCallback(java.lang.Object,java.lang.Object)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: ProcessLifecycleOwner$attach$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.core.view.ViewCompat$Api26Impl: int getImportantForAutofill(android.view.View)
+androidx.core.view.ViewCompat$Api29Impl: void setContentCaptureSession(android.view.View,androidx.core.view.contentcapture.ContentCaptureSessionCompat)
+androidx.appcompat.widget.Toolbar: int getContentInsetRight()
+androidx.appcompat.widget.ActionMenuView: void setPopupTheme(int)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl29: void computeAndSetTextDirection(android.text.StaticLayout$Builder,android.widget.TextView)
+androidx.appcompat.widget.AppCompatEditText: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.appcompat.view.menu.ActionMenuItemView: void setItemInvoker(androidx.appcompat.view.menu.MenuBuilder$ItemInvoker)
+androidx.appcompat.widget.AppCompatCheckedTextView: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.appcompat.widget.ActionBarContextView: void setCustomView(android.view.View)
+androidx.profileinstaller.ProfileVerifier$Api33Impl: android.content.pm.PackageInfo getPackageInfo(android.content.pm.PackageManager,android.content.Context)
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onAttachedToRecyclerView(androidx.recyclerview.widget.RecyclerView)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.appcompat.view.menu.ListMenuItemView: androidx.appcompat.view.menu.MenuItemImpl getItemData()
+androidx.core.view.ViewCompat$Api26Impl: boolean hasExplicitFocusable(android.view.View)
+androidx.appcompat.app.AppCompatActivity: void onTitleChanged(java.lang.CharSequence,int)
+androidx.appcompat.widget.LinearLayoutCompat: int getDividerPadding()
+androidx.appcompat.widget.AppCompatImageButton: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: void setStateDescription(android.view.accessibility.AccessibilityNodeInfo,java.lang.CharSequence)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPath: androidx.core.graphics.PathParser$PathDataNode[] getPathData()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VectorDrawableCompatState: int getChangingConfigurations()
+androidx.appcompat.widget.AppCompatToggleButton: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.core.app.ComponentActivity: void putExtraData(androidx.core.app.ComponentActivity$ExtraData)
+androidx.core.view.ViewCompat$Api26Impl: android.view.View keyboardNavigationClusterSearch(android.view.View,android.view.View,int)
+androidx.appcompat.app.AppCompatActivity: void onStart()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.Toolbar: android.widget.TextView getSubtitleTextView()
+androidx.appcompat.widget.ListPopupWindow$Api24Impl: int getMaxAvailableHeight(android.widget.PopupWindow,android.view.View,int,boolean)
+androidx.core.widget.CompoundButtonCompat$Api21Impl: void setButtonTintList(android.widget.CompoundButton,android.content.res.ColorStateList)
+androidx.appcompat.view.menu.ActionMenuItemView: void setTitle(java.lang.CharSequence)
+androidx.appcompat.view.menu.ActionMenuItemView: ActionMenuItemView(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.resources.Compatibility$Api21Impl: android.graphics.drawable.Drawable createFromXmlInner(android.content.res.Resources,org.xmlpull.v1.XmlPullParser,android.util.AttributeSet,android.content.res.Resources$Theme)
+androidx.core.view.ViewCompat$Api26Impl: void addKeyboardNavigationClusters(android.view.View,java.util.Collection,int)
+com.jonaflow.tv.ui.SendFilesActivity: void onPause()
+androidx.core.view.ViewCompat$Api21Impl: void setBackgroundTintList(android.view.View,android.content.res.ColorStateList)
+com.jonaflow.tv.emu.RomEntry: java.lang.String getRomFileName()
+com.jonaflow.tv.emu.NativeLibretro: double nativeGetFps()
+androidx.fragment.app.strictmode.FragmentStrictMode$Flag: androidx.fragment.app.strictmode.FragmentStrictMode$Flag valueOf(java.lang.String)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.core.widget.TextViewCompat$Api23Impl: int getBreakStrategy(android.widget.TextView)
+androidx.core.view.WindowInsetsCompat$Impl20: boolean equals(java.lang.Object)
+androidx.appcompat.widget.AppCompatSpinner: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.fragment.app.FragmentActivity: void onResumeFragments()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: CatalogActivity$RomAdapter(com.jonaflow.tv.ui.CatalogActivity,java.util.List,kotlin.jvm.functions.Function1)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setNumericShortcut(android.view.MenuItem,char,int)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreStopped(android.app.Activity)
+com.jonaflow.tv.ui.SendFilesActivity: void onResume()
+androidx.activity.ComponentActivity: void removeOnNewIntentListener(androidx.core.util.Consumer)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean needsUpdate()
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: int getItemCount()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getTappableElementInsets()
+androidx.activity.ComponentActivity: void removeOnPictureInPictureModeChangedListener(androidx.core.util.Consumer)
+androidx.appcompat.widget.Toolbar: int getContentInsetStart()
+androidx.core.view.ViewCompat$Api21Impl: android.graphics.PorterDuff$Mode getBackgroundTintMode(android.view.View)
+androidx.appcompat.widget.AppCompatSpinner: void setDropDownWidth(int)
+androidx.recyclerview.widget.RecyclerView: void setVerboseLoggingEnabled(boolean)
+androidx.appcompat.app.AppCompatActivity: void onLocalesChanged(androidx.core.os.LocaleListCompat)
+androidx.core.widget.TextViewCompat$Api28Impl: void setFirstBaselineToTopHeight(android.widget.TextView,int)
+androidx.appcompat.widget.LinearLayoutCompat: void setBaselineAligned(boolean)
+androidx.activity.ComponentActivity: void setContentView(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl29: androidx.core.graphics.Insets getMandatorySystemGestureInsets()
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView getTvCategory()
+com.jonaflow.tv.emu.EmuButton: java.lang.String getLabel()
+androidx.appcompat.app.AppCompatActivity: void setSupportProgressBarVisibility(boolean)
+androidx.core.widget.TextViewCompat$Api23Impl: void setHyphenationFrequency(android.widget.TextView,int)
+androidx.core.view.ViewGroupCompat$Api21Impl: int getNestedScrollAxes(android.view.ViewGroup)
+androidx.appcompat.widget.ActionBarContainer: void setStackedBackground(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getNavigationContentDescription()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getLayoutPosition()
+androidx.recyclerview.widget.RecyclerView$Adapter: boolean onFailedToRecycleView(androidx.recyclerview.widget.RecyclerView$ViewHolder)
+androidx.core.view.WindowInsetsCompat$Impl21: void setStableInsets(androidx.core.graphics.Insets)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: SendFilesActivity$ReceivedAdapter(java.util.List)
+androidx.appcompat.widget.AppCompatButton: void setFilters(android.text.InputFilter[])
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons valueOf(java.lang.String)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getBindingAdapterPosition()
+androidx.core.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.view.menu.ActionMenuItemView: void setChecked(boolean)
+androidx.core.view.ViewGroupCompat$Api21Impl: boolean isTransitionGroup(android.view.ViewGroup)
+androidx.appcompat.widget.ActionBarContextView: void setSubtitle(java.lang.CharSequence)
+androidx.appcompat.widget.AppCompatTextView: void setLastBaselineToBottomHeight(int)
+androidx.appcompat.view.WindowCallbackWrapper$Api23Impl: android.view.ActionMode onWindowStartingActionMode(android.view.Window$Callback,android.view.ActionMode$Callback,int)
+com.jonaflow.tv.ui.SendFilesActivity: java.util.ArrayList access$getReceivedItems$p(com.jonaflow.tv.ui.SendFilesActivity)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String component1()
+androidx.activity.ComponentActivity: void removeOnContextAvailableListener(androidx.activity.contextaware.OnContextAvailableListener)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: android.widget.TextView getTvLabel()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void clearTmpDetachFlag()
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.app.ActionBarDrawerToggle$Delegate getDrawerToggleDelegate()
+androidx.appcompat.widget.ActionMenuView: void setOnMenuItemClickListener(androidx.appcompat.widget.ActionMenuView$OnMenuItemClickListener)
+androidx.appcompat.view.menu.ExpandedMenuView: ExpandedMenuView(android.content.Context,android.util.AttributeSet)
+androidx.core.view.WindowInsetsCompat$Impl: int hashCode()
+androidx.core.view.WindowInsetsCompat$BuilderImpl30: WindowInsetsCompat$BuilderImpl30()
+com.jonaflow.tv.emu.RomEntry: boolean component5()
+com.jonaflow.tv.emu.RomEntry: java.lang.String getTitle()
+com.jonaflow.tv.emu.RomEntry: java.lang.String toString()
+androidx.appcompat.widget.AppCompatToggleButton: void setFilters(android.text.InputFilter[])
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: android.widget.TextView getTvSize()
+androidx.core.os.BundleApi21ImplKt: void putSizeF(android.os.Bundle,java.lang.String,android.util.SizeF)
+com.jonaflow.tv.ui.SendFilesActivity: void onCreate(android.os.Bundle)
+androidx.appcompat.widget.Toolbar: void setLogo(android.graphics.drawable.Drawable)
+androidx.core.view.ViewCompat$Api21Impl: android.content.res.ColorStateList getBackgroundTintList(android.view.View)
+androidx.appcompat.widget.AppCompatImageView: android.graphics.PorterDuff$Mode getSupportImageTintMode()
+androidx.core.widget.NestedScrollView: float getTopFadingEdgeStrength()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setScaleY(float)
+androidx.activity.ComponentActivity: void onMultiWindowModeChanged(boolean)
+com.jonaflow.tv.emu.ControllerConfig: java.util.Map loadAllMappings(android.content.Context)
+androidx.appcompat.view.menu.ListMenuItemView: void setForceShowIcon(boolean)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Api23Impl: android.text.StaticLayout createStaticLayoutForMeasuring(java.lang.CharSequence,android.text.Layout$Alignment,int,int,android.widget.TextView,android.text.TextPaint,androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl)
+androidx.core.text.ICUCompat$Api21Impl: java.lang.String getScript(java.util.Locale)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setWindowTitle(java.lang.CharSequence)
+androidx.core.app.ActivityCompat$Api21Impl: void finishAfterTransition(android.app.Activity)
+androidx.appcompat.widget.ActionMenuView: void setExpandedActionViewsExclusive(boolean)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getCollectionItemRowTitle(java.lang.Object)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getSubtitle()
+androidx.appcompat.widget.AppCompatReceiveContentHelper$OnDropApi24Impl: boolean onDropForTextView(android.view.DragEvent,android.widget.TextView,android.app.Activity)
+androidx.lifecycle.ProcessLifecycleInitializer: ProcessLifecycleInitializer()
+com.jonaflow.tv.ui.SendFilesActivity: void stopOnDemandServer()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: android.view.DisplayCutout createDisplayCutout(android.graphics.Rect,java.util.List)
+androidx.appcompat.app.AppCompatActivity: void onDestroy()
+androidx.fragment.app.FragmentContainerView: androidx.fragment.app.Fragment getFragment()
+androidx.activity.ComponentActivity: void onPictureInPictureModeChanged(boolean,android.content.res.Configuration)
+androidx.recyclerview.widget.RecyclerView$Adapter: int findRelativeAdapterPositionIn(androidx.recyclerview.widget.RecyclerView$Adapter,androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: android.view.accessibility.AccessibilityNodeInfo$AccessibilityAction getActionScrollInDirection()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityCreated(android.app.Activity,android.os.Bundle)
+androidx.core.app.AppOpsManagerCompat$Api23Impl: int noteProxyOpNoThrow(android.app.AppOpsManager,java.lang.String,java.lang.String)
+androidx.recyclerview.widget.RecyclerView$Adapter: void registerAdapterDataObserver(androidx.recyclerview.widget.RecyclerView$AdapterDataObserver)
+androidx.core.text.ICUCompat$Api24Impl: android.icu.util.ULocale forLocale(java.util.Locale)
+androidx.core.view.ViewCompat$Api30Impl: boolean isImportantForContentCapture(android.view.View)
+androidx.core.graphics.drawable.IconCompat: IconCompat()
+com.jonaflow.tv.ui.GamePlayerActivity: GamePlayerActivity()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: java.lang.String getCollectionItemColumnTitle(java.lang.Object)
+androidx.recyclerview.widget.RecyclerView: boolean getPreserveFocusAfterLayout()
+androidx.appcompat.widget.AppCompatTextView: void setFilters(android.text.InputFilter[])
+androidx.core.view.ViewCompat$Api26Impl: void setKeyboardNavigationCluster(android.view.View,boolean)
+androidx.appcompat.widget.ViewStubCompat: int getLayoutResource()
+androidx.activity.OnBackPressedDispatcher$Api33Impl: void unregisterOnBackInvokedCallback(java.lang.Object,java.lang.Object)
+androidx.core.widget.NestedScrollView: int getNestedScrollAxes()
+com.jonaflow.tv.net.LocalFileServer: void copyRafRange(java.io.RandomAccessFile,long,long,java.io.OutputStream)
+androidx.activity.ComponentActivity: void startActivityForResult(android.content.Intent,int)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate getCompatAccessibilityDelegate()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat consumeDisplayCutout()
+androidx.core.graphics.drawable.IconCompat$Api28Impl: int getType(java.lang.Object)
+androidx.core.app.ComponentActivity: boolean shouldDumpInternalState(java.lang.String[])
+androidx.appcompat.view.menu.ListMenuItemView: void setIcon(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setBackgroundResource(int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getRootStableInsets()
+androidx.appcompat.widget.AppCompatImageView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.recyclerview.widget.RecyclerView: int getScrollState()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getScaleY()
+androidx.appcompat.widget.AppCompatCheckedTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.view.ViewParentCompat$Api21Impl: boolean onNestedPreFling(android.view.ViewParent,android.view.View,float,float)
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate$lambda$1(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View)
+androidx.fragment.app.FragmentActivity: android.view.View onCreateView(java.lang.String,android.content.Context,android.util.AttributeSet)
+androidx.core.view.ViewGroupCompat$Api21Impl: void setTransitionGroup(android.view.ViewGroup,boolean)
+com.jonaflow.tv.emu.RomEntry: int hashCode()
+androidx.recyclerview.widget.RecyclerView: boolean isLayoutSuppressed()
+androidx.core.app.NotificationManagerCompat$Api24Impl: int getImportance(android.app.NotificationManager)
+androidx.appcompat.widget.AppCompatTextView: androidx.core.text.PrecomputedTextCompat$Params getTextMetricsParamsCompat()
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl29)
+androidx.appcompat.widget.ActionBarContextView: void setVisibility(int)
+androidx.appcompat.widget.AppCompatImageButton: void setImageDrawable(android.graphics.drawable.Drawable)
+com.jonaflow.tv.ui.ControllerSettingsActivity: kotlin.enums.EnumEntries access$getButtons$p(com.jonaflow.tv.ui.ControllerSettingsActivity)
+androidx.appcompat.widget.Toolbar: void setPopupTheme(int)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityStopped(android.app.Activity)
+androidx.core.view.MenuItemCompat$Api26Impl: int getAlphabeticModifiers(android.view.MenuItem)
+androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView: void setHoverListener(androidx.appcompat.widget.MenuItemHoverListener)
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: void setHotspotBounds(android.graphics.drawable.Drawable,int,int,int,int)
+androidx.lifecycle.LifecycleDispatcher$DispatcherActivityCallback: LifecycleDispatcher$DispatcherActivityCallback()
+androidx.appcompat.widget.AppCompatSpinner: void setBackgroundResource(int)
+com.jonaflow.tv.ui.CatalogActivity: void onCreate$lambda$1(com.jonaflow.tv.ui.CatalogActivity,android.view.View)
+androidx.core.content.res.ResourcesCompat$ThemeCompat$Api29Impl: void rebase(android.content.res.Resources$Theme)
+androidx.core.graphics.drawable.IconCompat$Api28Impl: int getResId(java.lang.Object)
+androidx.recyclerview.widget.RecyclerView$Adapter: boolean hasObservers()
+androidx.appcompat.widget.Toolbar: void setSubtitleTextColor(android.content.res.ColorStateList)
+androidx.appcompat.widget.AlertDialogLayout: AlertDialogLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.graphics.drawable.DrawableCompat$Api23Impl: int getLayoutDirection(android.graphics.drawable.Drawable)
+com.jonaflow.tv.ui.SplashActivity: void navigateRunnable$lambda$0(com.jonaflow.tv.ui.SplashActivity)
+androidx.core.app.ActivityCompat$Api21Impl: void setExitSharedElementCallback(android.app.Activity,android.app.SharedElementCallback)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemRangeChanged(int,int,java.lang.Object)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getTranslateX()
+androidx.appcompat.widget.AppCompatTextView: void setFirstBaselineToTopHeight(int)
+androidx.core.graphics.drawable.IconCompatParcelizer: void write(androidx.core.graphics.drawable.IconCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.widget.LinearLayoutCompat: void setShowDividers(int)
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: void onBindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
+androidx.appcompat.widget.ActionBarContainer: ActionBarContainer(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.Toolbar: android.widget.TextView getTitleTextView()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isInvalid()
+com.jonaflow.tv.ui.CatalogActivity$onResume$1: CatalogActivity$onResume$1(com.jonaflow.tv.ui.CatalogActivity)
+com.jonaflow.tv.emu.EmuButton: EmuButton(java.lang.String,int,java.lang.String,java.lang.Integer)
+androidx.appcompat.widget.AppCompatEditText: void setTextClassifier(android.view.textclassifier.TextClassifier)
+com.jonaflow.tv.ui.SplashActivity: void onDestroy()
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportCheckMarkTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatTextHelper$Api26Impl: int getAutoSizeStepGranularity(android.widget.TextView)
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetBottom(android.view.DisplayCutout)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20(androidx.core.view.WindowInsetsCompat)
+androidx.core.content.res.ResourcesCompat$Api21Impl: android.graphics.drawable.Drawable getDrawable(android.content.res.Resources,int,android.content.res.Resources$Theme)
+androidx.appcompat.widget.Toolbar: void setTitle(int)
+com.jonaflow.tv.ui.ControllerSettingsActivity: void onCreate(android.os.Bundle)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setContentDescription(android.view.MenuItem,java.lang.CharSequence)
+androidx.appcompat.widget.LinearLayoutCompat: android.graphics.drawable.Drawable getDividerDrawable()
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float onPullDistance(android.widget.EdgeEffect,float,float)
+androidx.core.app.ActivityCompat$Api23Impl: void requestPermissions(android.app.Activity,java.lang.String[],int)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetStart()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: int getFillColor()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getFillAlpha()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setRotation(float)
+androidx.appcompat.app.AppCompatActivity: void onConfigurationChanged(android.content.res.Configuration)
+kotlin.coroutines.intrinsics.CoroutineSingletons: kotlin.coroutines.intrinsics.CoroutineSingletons[] values()
+androidx.activity.ComponentActivity: void startIntentSenderForResult(android.content.IntentSender,int,android.content.Intent,int,int,int)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl23: void computeAndSetTextDirection(android.text.StaticLayout$Builder,android.widget.TextView)
+androidx.core.view.ViewCompat$Api21Impl$1: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.core.view.ViewCompat$Api21Impl$1: ViewCompat$Api21Impl$1(android.view.View,androidx.core.view.OnApplyWindowInsetsListener)
+androidx.appcompat.widget.ActionMenuView: void setOverflowReserved(boolean)
+com.jonaflow.tv.emu.NativeLibretro: void nativeReset()
+androidx.appcompat.widget.ViewStubCompat: void setVisibility(int)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void onLeftHiddenState(androidx.recyclerview.widget.RecyclerView)
+com.jonaflow.tv.net.LocalFileServer: java.lang.String extractBoundary(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: void setTextMetricsParamsCompat(androidx.core.text.PrecomputedTextCompat$Params)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityResumed(android.app.Activity)
+androidx.appcompat.app.AppCompatActivity: boolean onKeyDown(int,android.view.KeyEvent)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter$VH: SendFilesActivity$ReceivedAdapter$VH(android.view.View)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean shouldBeKeptAsChild()
+androidx.appcompat.view.menu.ListMenuItemView: void setSubMenuArrowVisible(boolean)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String getFileName()
+com.jonaflow.tv.ui.MainMenuActivity: MainMenuActivity()
+androidx.core.view.ViewCompat$Api23Impl: int getScrollIndicators(android.view.View)
+androidx.core.widget.CompoundButtonCompat$Api21Impl: void setButtonTintMode(android.widget.CompoundButton,android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.AppCompatRadioButton: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setMandatorySystemGestureInsets(androidx.core.graphics.Insets)
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setAlphabeticShortcut(android.view.MenuItem,char,int)
+androidx.appcompat.widget.SearchView$Api29Impl: void setInputMethodMode(androidx.appcompat.widget.SearchView$SearchAutoComplete,int)
+androidx.appcompat.widget.ActionBarContainer: void setSplitBackground(android.graphics.drawable.Drawable)
+androidx.recyclerview.widget.RecyclerView: void setClipToPadding(boolean)
+com.jonaflow.tv.emu.RomEntry: java.lang.String component7()
+androidx.appcompat.widget.AppCompatButton: void setAllCaps(boolean)
+androidx.appcompat.widget.LinearLayoutCompat: void setVerticalGravity(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: WindowInsetsCompat$BuilderImpl29()
+com.jonaflow.tv.R$color: R$color()
+androidx.appcompat.view.menu.ListMenuItemView: void setChecked(boolean)
+androidx.appcompat.app.AppCompatActivity: void onSupportActionModeStarted(androidx.appcompat.view.ActionMode)
+androidx.appcompat.widget.Toolbar: void setTitleMarginEnd(int)
+com.jonaflow.tv.ui.TvInfoActivity: void onCreate(android.os.Bundle)
+androidx.appcompat.app.AppCompatDelegate$Api24Impl: android.os.LocaleList localeListForLanguageTags(java.lang.String)
+com.jonaflow.tv.net.LocalFileServer: boolean start()
+androidx.fragment.app.FragmentActivity: android.view.View dispatchFragmentsOnCreateView(android.view.View,java.lang.String,android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.Toolbar: void setOverflowIcon(android.graphics.drawable.Drawable)
+androidx.activity.ComponentActivity: androidx.lifecycle.ViewModelStore getViewModelStore()
+androidx.core.view.MenuItemCompat$Api26Impl: android.view.MenuItem setTooltipText(android.view.MenuItem,java.lang.CharSequence)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl()
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setSystemGestureInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.AppCompatCheckBox: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.core.os.LocaleListCompat$Api24Impl: android.os.LocaleList getAdjustedDefault()
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeMaxTextSize()
+androidx.core.view.ViewCompat$Api31Impl: java.lang.String[] getReceiveContentMimeTypes(android.view.View)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathStart(float)
+androidx.core.view.ViewCompat$Api29Impl: android.view.View$AccessibilityDelegate getAccessibilityDelegate(android.view.View)
+androidx.appcompat.widget.AppCompatRadioButton: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.core.view.MenuItemCompat$Api26Impl: java.lang.CharSequence getContentDescription(android.view.MenuItem)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setQueryFromAppProcessEnabled(android.view.accessibility.AccessibilityNodeInfo,android.view.View,boolean)
+androidx.appcompat.widget.AppCompatTextView: int getLastBaselineToBottomHeight()
+androidx.activity.ComponentActivity: void removeMenuProvider(androidx.core.view.MenuProvider)
+androidx.appcompat.widget.AppCompatTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.core.graphics.drawable.IconCompat$Api28Impl: android.net.Uri getUri(java.lang.Object)
+androidx.core.view.ViewCompat$Api21Impl: boolean startNestedScroll(android.view.View,int)
+androidx.core.view.WindowInsetsCompat$Impl: void copyRootViewBounds(android.view.View)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setMinDurationBetweenContentChangeMillis(android.view.accessibility.AccessibilityNodeInfo,long)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onViewAttachedToWindow(androidx.recyclerview.widget.RecyclerView$ViewHolder)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportCheckMarkTintList(android.content.res.ColorStateList)
+androidx.activity.ComponentActivity: void onTrimMemory(int)
+io.nayuki.qrcodegen.QrCode$Ecc: io.nayuki.qrcodegen.QrCode$Ecc[] values()
+androidx.appcompat.widget.AppCompatRadioButton: void setBackgroundResource(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: void setTranslateX(float)
+androidx.appcompat.widget.AppCompatEditText: void setKeyListener(android.text.method.KeyListener)
+androidx.core.view.DisplayCutoutCompat$Api28Impl: java.util.List getBoundingRects(android.view.DisplayCutout)
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate$lambda$4(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View)
+androidx.appcompat.app.AppCompatDelegateImpl$Api24Impl: androidx.core.os.LocaleListCompat getLocales(android.content.res.Configuration)
+com.jonaflow.tv.emu.RomEntry: java.lang.String component6()
+androidx.core.view.ViewCompat$Api20Impl: android.view.WindowInsets onApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPreDestroyed(android.app.Activity)
+androidx.appcompat.widget.AppCompatTextView: void setTextClassifier(android.view.textclassifier.TextClassifier)
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.TextView getTvBadge()
+androidx.core.content.res.ResourcesCompat$Api23Impl: android.content.res.ColorStateList getColorStateList(android.content.res.Resources,int,android.content.res.Resources$Theme)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void registerIn(android.app.Activity)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemInserted(int)
+androidx.fragment.app.strictmode.FragmentStrictMode$Flag: androidx.fragment.app.strictmode.FragmentStrictMode$Flag[] values()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setIcon(int)
+androidx.core.view.ViewCompat$Api28Impl: void setAccessibilityPaneTitle(android.view.View,java.lang.CharSequence)
+com.jonaflow.tv.emu.RomRepository: void clearCoverCache()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setAccessibilityDataSensitive(android.view.accessibility.AccessibilityNodeInfo,boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: int getRootAlpha()
+com.jonaflow.tv.net.ReceivedFileEntry: com.jonaflow.tv.net.ReceivedFileEntry copy$default(com.jonaflow.tv.net.ReceivedFileEntry,java.lang.String,java.lang.String,java.lang.String,long,int,java.lang.Object)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.emu.NativeLibretro: boolean nativeLoadState(java.lang.String)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setShowingForActionMode(boolean)
+androidx.appcompat.widget.AppCompatEditText: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedHeightMinor()
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.appcompat.app.AppCompatActivity: void setSupportProgressBarIndeterminateVisibility(boolean)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.activity.ComponentActivity: void ensureViewModelStore()
+androidx.core.view.ViewCompat$Api31Impl: androidx.core.view.ContentInfoCompat performReceiveContent(android.view.View,androidx.core.view.ContentInfoCompat)
+com.jonaflow.tv.emu.ControllerConfig: void resetToDualShock4(android.content.Context)
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton[] values()
+androidx.appcompat.app.AppCompatActivity: void attachBaseContext(android.content.Context)
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedFling(android.view.View,float,float,boolean)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onDetachedFromRecyclerView(androidx.recyclerview.widget.RecyclerView)
+androidx.appcompat.widget.AppCompatImageView: void setSupportImageTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.emu.RomEntry: boolean equals(java.lang.Object)
+androidx.appcompat.widget.AppCompatEditText: android.view.ActionMode$Callback getCustomSelectionActionModeCallback()
+androidx.appcompat.widget.AppCompatSpinner: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityCreated(android.app.Activity,android.os.Bundle)
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter: void onBindViewHolder(com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH,int)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: void onBindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder,int)
+androidx.appcompat.app.AppCompatDelegateImpl$Api24Impl: void generateConfigDelta_locale(android.content.res.Configuration,android.content.res.Configuration,android.content.res.Configuration)
+androidx.appcompat.widget.AppCompatEditText: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+androidx.core.app.AppOpsManagerCompat$Api23Impl: int noteProxyOp(android.app.AppOpsManager,java.lang.String,java.lang.String)
+kotlin.collections.AbstractList: AbstractList()
+androidx.activity.ComponentActivity: androidx.activity.result.ActivityResultLauncher registerForActivityResult(androidx.activity.result.contract.ActivityResultContract,androidx.activity.result.ActivityResultRegistry,androidx.activity.result.ActivityResultCallback)
+androidx.appcompat.widget.Toolbar: int getTitleMarginStart()
+androidx.core.view.ViewCompat$Api28Impl: void addOnUnhandledKeyEventListener(android.view.View,androidx.core.view.ViewCompat$OnUnhandledKeyEventListenerCompat)
+com.jonaflow.tv.net.ReceivedFileEntry: long getSizeBytes()
+com.jonaflow.tv.net.LocalFileServer: LocalFileServer(android.content.Context,int,kotlin.jvm.functions.Function1,int,kotlin.jvm.internal.DefaultConstructorMarker)
+androidx.appcompat.widget.ViewStubCompat: int getInflatedId()
+com.jonaflow.tv.ui.TvInfoActivity: long cleanCachesAndSuggestGc()
+androidx.appcompat.view.menu.ListMenuItemView: ListMenuItemView(android.content.Context,android.util.AttributeSet)
+androidx.core.graphics.drawable.DrawableCompat$Api23Impl: boolean setLayoutDirection(android.graphics.drawable.Drawable,int)
+androidx.appcompat.widget.Toolbar: void setTitle(java.lang.CharSequence)
+androidx.fragment.app.FragmentActivity: void onAttachFragment(androidx.fragment.app.Fragment)
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate(android.os.Bundle)
+androidx.appcompat.widget.AppCompatImageView: void setImageResource(int)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: void setAlpha(float)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: androidx.core.view.WindowInsetsCompat build()
+androidx.core.view.ViewCompat$Api26Impl: void setNextClusterForwardId(android.view.View,int)
+androidx.core.view.ViewCompat$Api28Impl: void setAccessibilityHeading(android.view.View,boolean)
+androidx.appcompat.widget.LinearLayoutCompat: void setBaselineAlignedChildIndex(int)
+androidx.appcompat.widget.AppCompatRadioButton: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.core.view.ViewCompat$Api23Impl: void setScrollIndicators(android.view.View,int)
+androidx.appcompat.widget.AppCompatButton: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.ActionBarContextView: ActionBarContextView(android.content.Context,android.util.AttributeSet)
+com.jonaflow.tv.emu.NativeLibretro: void nativeUnload()
+com.jonaflow.tv.ui.SplashActivity: SplashActivity()
+com.jonaflow.tv.ui.SendFilesActivity: void onCreate$lambda$0(com.jonaflow.tv.ui.SendFilesActivity,android.view.View)
+androidx.appcompat.view.menu.ListMenuItemView: void setCheckable(boolean)
+androidx.core.app.NotificationManagerCompat$Api24Impl: boolean areNotificationsEnabled(android.app.NotificationManager)
+androidx.core.widget.NestedScrollView$Api21Impl: boolean getClipToPadding(android.view.ViewGroup)
+com.jonaflow.tv.emu.RomRepository: RomRepository()
+androidx.appcompat.widget.LinearLayoutCompat: void setWeightSum(float)
+androidx.appcompat.widget.Toolbar: int getCurrentContentInsetLeft()
+com.jonaflow.tv.ui.SendFilesActivity: com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter access$getAdapter$p(com.jonaflow.tv.ui.SendFilesActivity)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: ControllerSettingsActivity$MapAdapter(com.jonaflow.tv.ui.ControllerSettingsActivity)
+androidx.appcompat.widget.ActionBarOverlayLayout: int getActionBarHideOffset()
+androidx.core.view.ViewCompat$Api29Impl: void saveAttributeDataForStyleable(android.view.View,android.content.Context,int[],android.util.AttributeSet,android.content.res.TypedArray,int,int)
+androidx.appcompat.widget.Toolbar: void setSubtitle(java.lang.CharSequence)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: long getMinDurationBetweenContentChangeMillis(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.AppCompatImageView: void setBackgroundResource(int)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+com.jonaflow.tv.ui.FocusAnimHelper: void attachFocusScale$lambda$0(android.view.View,boolean)
+com.jonaflow.tv.emu.ControllerConfig: void setKeyCode(android.content.Context,com.jonaflow.tv.emu.EmuButton,int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.accessibility.AccessibilityNodeInfo)
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate$lambda$2(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View)
+androidx.appcompat.widget.Toolbar: int getTitleMarginTop()
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl: void computeAndSetTextDirection(android.text.StaticLayout$Builder,android.widget.TextView)
+androidx.appcompat.widget.AppCompatEditText: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.appcompat.app.AppCompatActivity: void openOptionsMenu()
+androidx.core.widget.ImageViewCompat$Api21Impl: android.content.res.ColorStateList getImageTintList(android.widget.ImageView)
+androidx.appcompat.widget.AppCompatImageButton: android.content.res.ColorStateList getSupportImageTintList()
+com.jonaflow.tv.emu.RomEntry: java.lang.String component8()
+androidx.appcompat.view.menu.ActionMenuItemView: androidx.appcompat.view.menu.MenuItemImpl getItemData()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPaused(android.app.Activity)
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeMinTextSize()
+androidx.core.widget.TextViewCompat$Api23Impl: android.graphics.PorterDuff$Mode getCompoundDrawableTintMode(android.widget.TextView)
+com.jonaflow.tv.ui.CatalogActivity: void onResume()
+androidx.fragment.app.FragmentContainerView: void setDrawDisappearingViewsLast(boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathEnd(float)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String getCategory()
+androidx.core.view.WindowInsetsCompat$Impl: boolean equals(java.lang.Object)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: void onBindViewHolder$lambda$0(com.jonaflow.tv.ui.ControllerSettingsActivity,com.jonaflow.tv.emu.EmuButton,android.view.View)
+androidx.fragment.app.FragmentActivity: void onPause()
+androidx.core.widget.NestedScrollView: void setFillViewport(boolean)
+androidx.appcompat.widget.AppCompatTextView: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1: java.lang.Object invoke(java.lang.Object)
+androidx.appcompat.widget.ActionBarContextView: int getContentHeight()
+androidx.appcompat.widget.Toolbar: void setNavigationOnClickListener(android.view.View$OnClickListener)
+androidx.appcompat.view.menu.ActionMenuItemView: void setExpandedFormat(boolean)
+androidx.appcompat.widget.ListPopupWindow$Api29Impl: void setEpicenterBounds(android.widget.PopupWindow,android.graphics.Rect)
+androidx.activity.ComponentActivity: void removeOnConfigurationChangedListener(androidx.core.util.Consumer)
+androidx.activity.ComponentActivity: androidx.lifecycle.viewmodel.CreationExtras getDefaultViewModelCreationExtras()
+com.jonaflow.tv.emu.RomEntry: java.lang.String component1()
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getFixedWidthMajor()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: android.view.accessibility.AccessibilityNodeInfo$ExtraRenderingInfo getExtraRenderingInfo(android.view.accessibility.AccessibilityNodeInfo)
+com.jonaflow.tv.ui.GamePlayerActivity: void setPaused(boolean)
+androidx.appcompat.widget.AppCompatTextView: void setLineHeight(int)
+androidx.core.view.ViewCompat$Api28Impl: java.lang.CharSequence getAccessibilityPaneTitle(android.view.View)
+androidx.appcompat.widget.ActionMenuView: ActionMenuView(android.content.Context,android.util.AttributeSet)
+com.jonaflow.tv.ui.TvInfoActivity: java.lang.String readCpuMaxFreqMhz()
+androidx.appcompat.widget.AppCompatToggleButton: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.core.os.LocaleListCompat$Api21Impl: boolean matchesLanguageAndScript(java.util.Locale,java.util.Locale)
+androidx.appcompat.widget.AppCompatReceiveContentHelper$OnDropApi24Impl: boolean onDropForView(android.view.DragEvent,android.view.View,android.app.Activity)
+io.nayuki.qrcodegen.QrSegment$Mode: io.nayuki.qrcodegen.QrSegment$Mode valueOf(java.lang.String)
+androidx.core.content.res.ResourcesCompat$Api23Impl: int getColor(android.content.res.Resources,int,android.content.res.Resources$Theme)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setFillAlpha(float)
+androidx.core.view.ViewCompat$Api29Impl: void setSystemGestureExclusionRects(android.view.View,java.util.List)
+androidx.core.view.WindowInsetsCompat$Impl29: void setStableInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.AppCompatTextView: android.view.ActionMode$Callback getCustomSelectionActionModeCallback()
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.app.AppCompatDelegate getDelegate()
+androidx.appcompat.widget.AppCompatRadioButton: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.core.widget.CompoundButtonCompat$Api21Impl: android.graphics.PorterDuff$Mode getButtonTintMode(android.widget.CompoundButton)
+com.jonaflow.tv.ui.GamePlayerActivity: void onDestroy()
+androidx.recyclerview.widget.RecyclerView: void setEdgeEffectFactory(androidx.recyclerview.widget.RecyclerView$EdgeEffectFactory)
+androidx.appcompat.resources.Compatibility$Api21Impl: int getChangingConfigurations(android.content.res.TypedArray)
+androidx.activity.ComponentActivity: androidx.lifecycle.ViewModelProvider$Factory getDefaultViewModelProviderFactory()
+com.jonaflow.tv.ui.TvInfoActivity: void onCreate$lambda$2(com.jonaflow.tv.ui.TvInfoActivity,android.view.View)
+androidx.appcompat.widget.AppCompatTextView: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.activity.ComponentActivity: void addOnConfigurationChangedListener(androidx.core.util.Consumer)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setBackgroundResource(int)
+androidx.core.view.WindowInsetsCompat$Impl29: WindowInsetsCompat$Impl29(androidx.core.view.WindowInsetsCompat,android.view.WindowInsets)
+com.jonaflow.tv.net.ReceivedFileEntry: int hashCode()
+androidx.appcompat.widget.ActivityChooserView$InnerLayout: ActivityChooserView$InnerLayout(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.AppCompatSpinner$Api23Impl: void setDropDownViewTheme(android.widget.ThemedSpinnerAdapter,android.content.res.Resources$Theme)
+androidx.core.widget.EdgeEffectCompat$Api21Impl: void onPull(android.widget.EdgeEffect,float,float)
+androidx.appcompat.widget.DropDownListView$Api21Impl: void drawableHotspotChanged(android.view.View,float,float)
+com.jonaflow.tv.net.LocalFileServer$Companion: java.lang.String getLocalIpAddress()
+androidx.appcompat.widget.Toolbar: void setLogoDescription(int)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.core.view.WindowInsetsCompat$Impl: boolean isConsumed()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setBackgroundResource(int)
+com.jonaflow.tv.emu.NativeLibretro: short[] nativeStepFrame()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.appcompat.widget.AppCompatTextView: android.view.textclassifier.TextClassifier getTextClassifier()
+androidx.core.view.ViewCompat$Api23Impl: void setScrollIndicators(android.view.View,int,int)
+androidx.core.widget.EdgeEffectCompat$Api31Impl: float getDistance(android.widget.EdgeEffect)
+androidx.appcompat.widget.AppCompatSpinner: void setDropDownVerticalOffset(int)
+androidx.appcompat.widget.LinearLayoutCompat: int getVirtualChildCount()
+com.jonaflow.tv.ui.TvInfoActivity: void updateSystemSpecs()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivitySaveInstanceState(android.app.Activity,android.os.Bundle)
+androidx.core.app.ComponentActivity: boolean dispatchKeyShortcutEvent(android.view.KeyEvent)
+androidx.recyclerview.widget.RecyclerView$Adapter: boolean hasStableIds()
+androidx.appcompat.widget.AppCompatTextView: void setTextFuture(java.util.concurrent.Future)
+androidx.appcompat.view.WindowCallbackWrapper$Api23Impl: boolean onSearchRequested(android.view.Window$Callback,android.view.SearchEvent)
+androidx.core.content.res.ResourcesCompat$Api21Impl: android.graphics.drawable.Drawable getDrawableForDensity(android.content.res.Resources,int,int,android.content.res.Resources$Theme)
+androidx.appcompat.widget.FitWindowsFrameLayout: void setOnFitSystemWindowsListener(androidx.appcompat.widget.FitWindowsViewGroup$OnFitSystemWindowsListener)
+androidx.fragment.app.FragmentActivity: void supportFinishAfterTransition()
+androidx.core.view.DisplayCutoutCompat$Api28Impl: int getSafeInsetRight(android.view.DisplayCutout)
+com.jonaflow.tv.emu.EmuButton: com.jonaflow.tv.emu.EmuButton valueOf(java.lang.String)
+androidx.core.view.ViewCompat$Api21Impl: void setTransitionName(android.view.View,java.lang.String)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+androidx.core.widget.TextViewCompat$Api23Impl: void setBreakStrategy(android.widget.TextView,int)
+com.jonaflow.tv.emu.RomEntry: java.lang.String component4()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void clearOldPosition()
+com.jonaflow.tv.ui.FocusAnimHelper: FocusAnimHelper()
+androidx.core.view.ViewCompat$Api21Impl: void setNestedScrollingEnabled(android.view.View,boolean)
+androidx.appcompat.widget.MenuPopupWindow$MenuDropDownListView: void setSelector(android.graphics.drawable.Drawable)
+androidx.lifecycle.SavedStateHandlesVM: SavedStateHandlesVM()
+androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact: androidx.fragment.app.SpecialEffectsController$Operation$LifecycleImpact[] values()
+androidx.appcompat.app.AppCompatActivity: void supportNavigateUpTo(android.content.Intent)
+androidx.appcompat.widget.AppCompatTextView: void setPrecomputedText(androidx.core.text.PrecomputedTextCompat)
+androidx.appcompat.widget.ActionBarContextView: void setContentHeight(int)
+androidx.appcompat.widget.ActionBarContextView: java.lang.CharSequence getTitle()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostResumed(android.app.Activity)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setTrimPathOffset(float)
+com.jonaflow.tv.net.ReceivedFileEntry: long component4()
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH onCreateViewHolder(android.view.ViewGroup,int)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void clearReturnedFromScrapFlag()
+androidx.appcompat.widget.Toolbar: void setTitleMarginBottom(int)
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.view.ActionMode$Callback getCustomSelectionActionModeCallback()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setBoundsInWindow(android.view.accessibility.AccessibilityNodeInfo,android.graphics.Rect)
+com.jonaflow.tv.ui.SendFilesActivity: void startOnDemandServer()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getPivotX()
+androidx.appcompat.widget.AppCompatSpinner: void setDropDownHorizontalOffset(int)
+androidx.core.graphics.PaintCompat$Api23Impl: boolean hasGlyph(android.graphics.Paint,java.lang.String)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: void setStableInsets(androidx.core.graphics.Insets)
+androidx.appcompat.widget.AppCompatTextHelper$Api24Impl: void setTextLocales(android.widget.TextView,android.os.LocaleList)
+androidx.appcompat.app.AppCompatActivity: androidx.appcompat.app.ActionBar getSupportActionBar()
+android.support.v4.graphics.drawable.IconCompatParcelizer: androidx.core.graphics.drawable.IconCompat read(androidx.versionedparcelable.VersionedParcel)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getStrokeAlpha()
+androidx.core.view.ViewCompat$Api28Impl: boolean isAccessibilityHeading(android.view.View)
+androidx.fragment.app.FragmentActivity: void onActivityResult(int,int,android.content.Intent)
+com.jonaflow.tv.ui.CatalogActivity: void onCreate$lambda$0(com.jonaflow.tv.ui.CatalogActivity,android.view.View)
+androidx.appcompat.widget.LinearLayoutCompat: int getBaselineAlignedChildIndex()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setKeyListener(android.text.method.KeyListener)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setHideOnContentScrollEnabled(boolean)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setWindowCallback(android.view.Window$Callback)
+androidx.activity.ComponentActivity: void access$001(androidx.activity.ComponentActivity)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: void setSearchView(androidx.appcompat.widget.SearchView)
+androidx.appcompat.view.menu.ActionMenuItemView: void setIcon(android.graphics.drawable.Drawable)
+androidx.appcompat.app.AppCompatDelegate$Api33Impl: android.os.LocaleList localeManagerGetApplicationLocales(java.lang.Object)
+androidx.appcompat.widget.Toolbar: void setBackInvokedCallbackEnabled(boolean)
+androidx.appcompat.widget.AppCompatSpinner: int getDropDownHorizontalOffset()
+androidx.appcompat.widget.AppCompatCheckedTextView: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.core.view.ViewCompat$Api26Impl: int getNextClusterForwardId(android.view.View)
+androidx.appcompat.widget.AppCompatButton: android.graphics.PorterDuff$Mode getSupportCompoundDrawablesTintMode()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+com.jonaflow.tv.ui.SendFilesActivity$ReceivedAdapter: int getItemCount()
+androidx.core.view.ViewCompat$Api21Impl: void setElevation(android.view.View,float)
+androidx.core.view.ViewCompat$Api21Impl: androidx.core.view.WindowInsetsCompat computeSystemWindowInsets(android.view.View,androidx.core.view.WindowInsetsCompat,android.graphics.Rect)
+androidx.core.view.ViewCompat$Api26Impl: void setTooltipText(android.view.View,java.lang.CharSequence)
+com.jonaflow.tv.emu.RomEntry: java.lang.String component2()
+androidx.activity.ComponentActivity: void startActivityForResult(android.content.Intent,int,android.os.Bundle)
+androidx.appcompat.app.AppCompatActivity: void onPanelClosed(int,android.view.Menu)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPostCreated(android.app.Activity,android.os.Bundle)
+androidx.appcompat.widget.LinearLayoutCompat: void setOrientation(int)
+com.jonaflow.tv.ui.TvInfoActivity: void updateStorageInfo()
+androidx.lifecycle.Lifecycle$Event: androidx.lifecycle.Lifecycle$Event[] values()
+androidx.core.widget.ImageViewCompat$Api21Impl: void setImageTintList(android.widget.ImageView,android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+com.jonaflow.tv.net.LocalFileServer: LocalFileServer(android.content.Context,int,kotlin.jvm.functions.Function1)
+androidx.core.app.AppOpsManagerCompat$Api29Impl: java.lang.String getOpPackageName(android.content.Context)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH: ControllerSettingsActivity$MapAdapter$VH(com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter,android.view.View)
+androidx.appcompat.widget.ActionMenuView: android.view.Menu getMenu()
+androidx.appcompat.widget.LinearLayoutCompat: void setDividerPadding(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setTappableElementInsets(androidx.core.graphics.Insets)
+androidx.activity.ComponentActivity: void removeOnMultiWindowModeChangedListener(androidx.core.util.Consumer)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setRequestInitialAccessibilityFocus(android.view.accessibility.AccessibilityNodeInfo,boolean)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isRecyclable()
+androidx.appcompat.widget.DialogTitle: DialogTitle(android.content.Context,android.util.AttributeSet)
+androidx.appcompat.widget.Toolbar: int getContentInsetLeft()
+androidx.core.widget.NestedScrollView: int getScrollRange()
+androidx.core.view.ViewCompat$Api26Impl: android.view.autofill.AutofillId getAutofillId(android.view.View)
+androidx.core.app.AppOpsManagerCompat$Api23Impl: java.lang.Object getSystemService(android.content.Context,java.lang.Class)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+androidx.appcompat.widget.AppCompatTextView: android.content.res.ColorStateList getSupportCompoundDrawablesTintList()
+androidx.fragment.app.FragmentActivity: void onStateNotSaved()
+androidx.appcompat.widget.AppCompatCheckBox: void setEmojiCompatEnabled(boolean)
+com.jonaflow.tv.ui.ControllerSettingsActivity: void access$setCapturingButton$p(com.jonaflow.tv.ui.ControllerSettingsActivity,com.jonaflow.tv.emu.EmuButton)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setStrokeWidth(float)
+androidx.appcompat.widget.Toolbar: void setCollapseIcon(android.graphics.drawable.Drawable)
+androidx.core.widget.NestedScrollView: float getBottomFadingEdgeStrength()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getInsetsForType(int,boolean)
+androidx.recyclerview.widget.RecyclerView$Adapter: void setStateRestorationPolicy(androidx.recyclerview.widget.RecyclerView$Adapter$StateRestorationPolicy)
+androidx.appcompat.widget.AppCompatCheckBox: android.content.res.ColorStateList getSupportButtonTintList()
+android.support.v4.app.RemoteActionCompatParcelizer: RemoteActionCompatParcelizer()
+androidx.appcompat.widget.AppCompatImageButton: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.core.widget.NestedScrollView: float getVerticalScrollFactorCompat()
+androidx.core.widget.PopupWindowCompat$Api23Impl: int getWindowLayoutType(android.widget.PopupWindow)
+io.nayuki.qrcodegen.QrSegment$Mode: io.nayuki.qrcodegen.QrSegment$Mode[] values()
+androidx.appcompat.widget.AppCompatAutoCompleteTextView: android.graphics.PorterDuff$Mode getSupportBackgroundTintMode()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1: void onActivityPaused(android.app.Activity)
+androidx.appcompat.widget.AppCompatToggleButton: void setBackgroundResource(int)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: void setUniqueId(android.view.accessibility.AccessibilityNodeInfo,java.lang.String)
+androidx.recyclerview.widget.RecyclerView$Adapter: void setHasStableIds(boolean)
+androidx.fragment.app.FragmentActivity: void dump(java.lang.String,java.io.FileDescriptor,java.io.PrintWriter,java.lang.String[])
+androidx.recyclerview.widget.RecyclerView: void setScrollState(int)
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl29: AppCompatTextViewAutoSizeHelper$Impl29()
+androidx.recyclerview.widget.RecyclerView: void setItemAnimator(androidx.recyclerview.widget.RecyclerView$ItemAnimator)
+androidx.core.view.ViewCompat$Api30Impl: java.lang.CharSequence getStateDescription(android.view.View)
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getInsets(int)
+androidx.recyclerview.widget.RecyclerView: void setOnFlingListener(androidx.recyclerview.widget.RecyclerView$OnFlingListener)
+androidx.appcompat.widget.SearchView$SearchAutoComplete: int getSearchViewTextMinWidthDp()
+androidx.appcompat.app.AppCompatActivity: void setContentView(android.view.View)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getScaleX()
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: ReportFragment$LifecycleCallbacks()
+androidx.profileinstaller.ProfileInstallerInitializer$Choreographer16Impl: void postFrameCallback(java.lang.Runnable)
+androidx.recyclerview.widget.RecyclerView$Adapter: void onViewDetachedFromWindow(androidx.recyclerview.widget.RecyclerView$ViewHolder)
+com.jonaflow.tv.net.LocalFileServer: long indexOfBytes(java.io.RandomAccessFile,byte[],long,long)
+androidx.appcompat.widget.Toolbar: int getPopupTheme()
+androidx.lifecycle.Lifecycle$State: androidx.lifecycle.Lifecycle$State valueOf(java.lang.String)
+androidx.core.graphics.drawable.IconCompat$Api23Impl: android.net.Uri getUri(java.lang.Object)
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api33Impl: boolean isTextSelectable(android.view.accessibility.AccessibilityNodeInfo)
+androidx.appcompat.widget.LinearLayoutCompat: int getGravity()
+androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api34Impl: void setContainerTitle(android.view.accessibility.AccessibilityNodeInfo,java.lang.CharSequence)
+androidx.recyclerview.widget.RecyclerView: void setRecycledViewPool(androidx.recyclerview.widget.RecyclerView$RecycledViewPool)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: int getItemViewType()
+androidx.appcompat.app.AppCompatActivity: android.content.Intent getSupportParentActivityIntent()
+androidx.appcompat.widget.Toolbar: void setNavigationContentDescription(int)
+androidx.fragment.app.SpecialEffectsController$Operation$State: androidx.fragment.app.SpecialEffectsController$Operation$State valueOf(java.lang.String)
+androidx.core.widget.PopupWindowCompat$Api23Impl: void setOverlapAnchor(android.widget.PopupWindow,boolean)
+androidx.appcompat.widget.AppCompatRadioButton: void setEmojiCompatEnabled(boolean)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void resetInternal()
+androidx.appcompat.widget.AppCompatImageView: void setImageBitmap(android.graphics.Bitmap)
+androidx.appcompat.widget.AppCompatButton: void setSupportAllCaps(boolean)
+com.jonaflow.tv.net.LocalFileServer: void sendHtmlResponse(java.io.OutputStream,int,java.lang.String,java.lang.String)
+androidx.core.view.ViewConfigurationCompat$Api28Impl: int getScaledHoverSlop(android.view.ViewConfiguration)
+androidx.core.os.LocaleListCompat$Api24Impl: android.os.LocaleList createLocaleList(java.util.Locale[])
+androidx.activity.ComponentActivity: void invalidateMenu()
+com.jonaflow.tv.emu.EmuButton: java.lang.Integer getRetroBit()
+androidx.appcompat.widget.AppCompatRadioButton: void setButtonDrawable(int)
+com.jonaflow.tv.emu.EmuButton: kotlin.enums.EnumEntries getEntries()
+androidx.appcompat.widget.AppCompatTextViewAutoSizeHelper$Impl23: AppCompatTextViewAutoSizeHelper$Impl23()
+androidx.appcompat.widget.ActionBarContainer: void setVisibility(int)
+androidx.appcompat.widget.LinearLayoutCompat: int getDividerWidth()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: void applyInsetTypes()
+androidx.core.view.ViewCompat$Api28Impl: void setScreenReaderFocusable(android.view.View,boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: int getStrokeColor()
+androidx.appcompat.widget.ActionMenuView: int getWindowAnimations()
+androidx.core.widget.NestedScrollView: void setNestedScrollingEnabled(boolean)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setHasNonEmbeddedTabs(boolean)
+com.jonaflow.tv.net.LocalFileServer: java.lang.String readLineCrlf(java.io.InputStream)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isRemoved()
+androidx.appcompat.widget.ViewStubCompat: void setInflatedId(int)
+com.jonaflow.tv.ui.CatalogActivity$onResume$1: void invoke(com.jonaflow.tv.emu.RomEntry)
+androidx.appcompat.widget.ActionMenuView: void setPresenter(androidx.appcompat.widget.ActionMenuPresenter)
+androidx.appcompat.app.AppCompatActivity: void setSupportProgressBarIndeterminate(boolean)
+androidx.startup.InitializationProvider: InitializationProvider()
+androidx.activity.ComponentActivity: void removeOnTrimMemoryListener(androidx.core.util.Consumer)
+androidx.appcompat.widget.AppCompatButton: void setCustomSelectionActionModeCallback(android.view.ActionMode$Callback)
+androidx.appcompat.widget.Toolbar: int getContentInsetEnd()
+androidx.activity.OnBackPressedDispatcher$Api33Impl: android.window.OnBackInvokedCallback createOnBackInvokedCallback(kotlin.jvm.functions.Function0)
+androidx.activity.ComponentActivity: void onNewIntent(android.content.Intent)
+androidx.appcompat.widget.ActionMenuView: android.graphics.drawable.Drawable getOverflowIcon()
+androidx.recyclerview.widget.RecyclerView: void setChildDrawingOrderCallback(androidx.recyclerview.widget.RecyclerView$ChildDrawingOrderCallback)
+androidx.appcompat.widget.AppCompatEditText: void setEmojiCompatEnabled(boolean)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getStrokeWidth()
+androidx.appcompat.widget.AppCompatTextView: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.profileinstaller.FileSectionType: androidx.profileinstaller.FileSectionType valueOf(java.lang.String)
+androidx.recyclerview.widget.RecyclerView: void setPreserveFocusAfterLayout(boolean)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isAdapterPositionUnknown()
+androidx.appcompat.widget.AppCompatTextView: int getFirstBaselineToTopHeight()
+androidx.appcompat.widget.Toolbar: void setSubtitleTextColor(int)
+androidx.core.view.ViewCompat$Api21Impl: float getTranslationZ(android.view.View)
+androidx.appcompat.widget.AppCompatCheckedTextView: void setSupportBackgroundTintMode(android.graphics.PorterDuff$Mode)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityPrePaused(android.app.Activity)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: float getTrimPathStart()
+com.jonaflow.tv.ui.SendFilesActivity$startOnDemandServer$srv$1: void invoke(com.jonaflow.tv.net.ReceivedFileEntry)
+androidx.appcompat.widget.ActionBarContextView: void setTitleOptional(boolean)
+androidx.appcompat.widget.Toolbar: void setCollapsible(boolean)
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: ProcessLifecycleOwner$attach$1$onActivityPreCreated$1(androidx.lifecycle.ProcessLifecycleOwner)
+androidx.appcompat.widget.Toolbar: android.graphics.drawable.Drawable getCollapseIcon()
+com.jonaflow.tv.emu.RomEntry: java.lang.String getAssetImgName()
+androidx.fragment.app.FragmentActivity: androidx.fragment.app.FragmentManager getSupportFragmentManager()
+androidx.recyclerview.widget.RecyclerView: long getNanoTime()
+androidx.core.view.ViewCompat$Api23Impl: androidx.core.view.WindowInsetsCompat getRootWindowInsets(android.view.View)
+androidx.appcompat.widget.DropDownListView$Api33Impl: void setSelectedChildViewEnabled(android.widget.AbsListView,boolean)
+com.jonaflow.tv.ui.GamePlayerActivity: void surfaceDestroyed(android.view.SurfaceHolder)
+androidx.core.graphics.drawable.IconCompat$Api26Impl: android.graphics.drawable.Drawable createAdaptiveIconDrawable(android.graphics.drawable.Drawable,android.graphics.drawable.Drawable)
+androidx.appcompat.widget.AppCompatCheckedTextView: android.view.ActionMode$Callback getCustomSelectionActionModeCallback()
+androidx.appcompat.widget.AppCompatButton: androidx.appcompat.widget.AppCompatEmojiTextHelper getEmojiTextViewHelper()
+androidx.core.graphics.drawable.IconCompat$Api26Impl: android.graphics.drawable.Icon createWithAdaptiveBitmap(android.graphics.Bitmap)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VFullPath: void setFillColor(int)
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.view.WindowInsetsCompat inset(int,int,int,int)
+com.jonaflow.tv.emu.RomEntry: RomEntry(java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String,java.lang.String)
+androidx.appcompat.widget.ActionBarContainer: void setTabContainer(androidx.appcompat.widget.ScrollingTabContainerView)
+com.jonaflow.tv.ui.TvInfoActivity: void refreshDiagnostics()
+androidx.appcompat.widget.AppCompatCheckedTextView: void setEmojiCompatEnabled(boolean)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void setFlags(int,int)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean isUpdated()
+androidx.appcompat.app.AppCompatActivity: android.view.MenuInflater getMenuInflater()
+androidx.appcompat.widget.AppCompatSpinner: android.content.Context getPopupContext()
+com.jonaflow.tv.net.LocalFileServer$Companion: LocalFileServer$Companion(kotlin.jvm.internal.DefaultConstructorMarker)
+com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1: java.lang.CharSequence invoke(com.jonaflow.tv.net.ReceivedFileEntry)
+com.jonaflow.tv.ui.TvInfoActivity: long deleteDirContents(java.io.File)
+androidx.appcompat.widget.AppCompatButton: int getAutoSizeMaxTextSize()
+androidx.activity.ComponentActivity: void addMenuProvider(androidx.core.view.MenuProvider)
+com.jonaflow.tv.ui.CatalogActivity: void onResume$lambda$2(com.jonaflow.tv.ui.CatalogActivity)
+androidx.core.widget.TextViewCompat$Api23Impl: void setCompoundDrawableTintList(android.widget.TextView,android.content.res.ColorStateList)
+com.jonaflow.tv.net.LocalFileServer: java.lang.String extractFilename(java.lang.String)
+androidx.appcompat.resources.Compatibility$Api21Impl: void inflate(android.graphics.drawable.Drawable,android.content.res.Resources,org.xmlpull.v1.XmlPullParser,android.util.AttributeSet,android.content.res.Resources$Theme)
+androidx.appcompat.widget.ActionBarOverlayLayout: ActionBarOverlayLayout(android.content.Context,android.util.AttributeSet)
+androidx.core.widget.TextViewCompat$Api23Impl: android.content.res.ColorStateList getCompoundDrawableTintList(android.widget.TextView)
+androidx.appcompat.widget.AppCompatButton: android.view.ActionMode$Callback getCustomSelectionActionModeCallback()
+androidx.core.graphics.drawable.DrawableCompat$Api21Impl: android.graphics.ColorFilter getColorFilter(android.graphics.drawable.Drawable)
+android.support.v4.app.RemoteActionCompatParcelizer: void write(androidx.core.app.RemoteActionCompat,androidx.versionedparcelable.VersionedParcel)
+androidx.appcompat.app.AppCompatDelegateImpl$Api24Impl: void setLocales(android.content.res.Configuration,androidx.core.os.LocaleListCompat)
+androidx.core.view.WindowInsetsCompat$Impl20: void setRootViewData(androidx.core.graphics.Insets)
+androidx.appcompat.app.AppCompatActivity: void onSupportActionModeFinished(androidx.appcompat.view.ActionMode)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void clearPayload()
+com.jonaflow.tv.R$drawable: R$drawable()
+androidx.appcompat.widget.AppCompatTextView: int getAutoSizeStepGranularity()
+androidx.core.view.WindowInsetsCompat$BuilderImpl: WindowInsetsCompat$BuilderImpl(androidx.core.view.WindowInsetsCompat)
+androidx.appcompat.widget.Toolbar: void setCollapseIcon(int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl29: void setStableInsets(androidx.core.graphics.Insets)
+com.jonaflow.tv.net.ReceivedFileEntry: java.lang.String component2()
+androidx.appcompat.widget.AppCompatImageView: void setSupportImageTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.AppCompatTextHelper$Api24Impl: android.os.LocaleList forLanguageTags(java.lang.String)
+androidx.appcompat.widget.AppCompatImageView: void setImageDrawable(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.Toolbar: androidx.appcompat.widget.DecorToolbar getWrapper()
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate$lambda$3(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View)
+androidx.appcompat.widget.LinearLayoutCompat: void setDividerDrawable(android.graphics.drawable.Drawable)
+androidx.core.view.WindowInsetsCompat$Impl: WindowInsetsCompat$Impl(androidx.core.view.WindowInsetsCompat)
+androidx.core.view.ViewCompat$Api20Impl: android.view.WindowInsets dispatchApplyWindowInsets(android.view.View,android.view.WindowInsets)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getLogoDescription()
+androidx.appcompat.widget.Toolbar: android.view.Menu getMenu()
+androidx.core.view.WindowInsetsCompat$Impl20: androidx.core.graphics.Insets getSystemWindowInsets()
+androidx.appcompat.widget.ActionBarOverlayLayout: void setActionBarVisibilityCallback(androidx.appcompat.widget.ActionBarOverlayLayout$ActionBarVisibilityCallback)
+androidx.appcompat.widget.ActionBarOverlayLayout: void setUiOptions(int)
+com.jonaflow.tv.net.QrHelper: android.graphics.Bitmap generateNeonQr$default(com.jonaflow.tv.net.QrHelper,java.lang.String,int,int,java.lang.Object)
+com.jonaflow.tv.ui.ControllerSettingsActivity: android.widget.TextView access$getTvHint$p(com.jonaflow.tv.ui.ControllerSettingsActivity)
+androidx.recyclerview.widget.RecyclerView$ViewHolder: void setScrapContainer(androidx.recyclerview.widget.RecyclerView$Recycler,boolean)
+androidx.appcompat.widget.Toolbar: java.lang.CharSequence getTitle()
+androidx.core.view.WindowInsetsCompat$Impl21: androidx.core.view.WindowInsetsCompat consumeStableInsets()
+androidx.activity.ComponentActivity$Api33Impl: android.window.OnBackInvokedDispatcher getOnBackInvokedDispatcher(android.app.Activity)
+androidx.appcompat.widget.AppCompatButton: int[] getAutoSizeTextAvailableSizes()
+com.jonaflow.tv.net.LocalFileServer: java.lang.String sanitizeFileName(java.lang.String)
+com.jonaflow.tv.ui.GamePlayerActivity: void onPause()
+androidx.core.content.res.FontResourcesParserCompat$Api21Impl: int getType(android.content.res.TypedArray,int)
+androidx.core.view.WindowInsetsCompat$BuilderImpl20: WindowInsetsCompat$BuilderImpl20()
+androidx.lifecycle.ProcessLifecycleOwner$attach$1$onActivityPreCreated$1: void onActivityPostStarted(android.app.Activity)
+androidx.recyclerview.widget.RecyclerView$Adapter: void notifyItemChanged(int)
+androidx.appcompat.widget.AppCompatRadioButton: void setButtonDrawable(android.graphics.drawable.Drawable)
+androidx.appcompat.app.AppCompatActivity: void onPostResume()
+androidx.core.view.ViewCompat$Api21Impl: boolean dispatchNestedScroll(android.view.View,int,int,int,int,int[])
+androidx.core.view.ViewConfigurationCompat$Api34Impl: int getScaledMaximumFlingVelocity(android.view.ViewConfiguration,int,int,int)
+androidx.fragment.app.FragmentActivity: androidx.loader.app.LoaderManager getSupportLoaderManager()
+com.jonaflow.tv.emu.RomRepository: java.lang.String detectConsole(java.io.File)
+androidx.appcompat.widget.AppCompatTextHelper$Api21Impl: java.util.Locale forLanguageTag(java.lang.String)
+androidx.appcompat.widget.AppCompatTextView: void setEmojiCompatEnabled(boolean)
+com.jonaflow.tv.net.LocalFileServer$handleClient$1$msg$1: java.lang.Object invoke(java.lang.Object)
+androidx.appcompat.widget.TooltipCompat$Api26Impl: void setTooltipText(android.view.View,java.lang.CharSequence)
+androidx.activity.ComponentActivity: androidx.activity.FullyDrawnReporter getFullyDrawnReporter()
+androidx.core.os.BuildCompat$Api30Impl: int getExtensionVersion(int)
+androidx.appcompat.widget.AppCompatRadioButton: void setSupportBackgroundTintList(android.content.res.ColorStateList)
+androidx.appcompat.widget.Toolbar: void setNavigationIcon(android.graphics.drawable.Drawable)
+androidx.appcompat.widget.ContentFrameLayout: android.util.TypedValue getMinWidthMajor()
+androidx.core.view.ViewCompat$Api26Impl: void setImportantForAutofill(android.view.View,int)
+com.jonaflow.tv.emu.RomEntry: com.jonaflow.tv.emu.RomEntry copy(java.lang.String,java.lang.String,java.lang.String,java.lang.String,boolean,java.lang.String,java.lang.String,java.lang.String)
+androidx.appcompat.widget.AppCompatTextHelper$Api26Impl: void setAutoSizeTextTypeUniformWithPresetSizes(android.widget.TextView,int[],int)
+androidx.appcompat.widget.LinearLayoutCompat: int getBaseline()
+androidx.appcompat.widget.AppCompatImageButton: void setBackgroundDrawable(android.graphics.drawable.Drawable)
+androidx.core.app.ActivityCompat$Api21Impl: void postponeEnterTransition(android.app.Activity)
+com.jonaflow.tv.ui.GamePlayerActivity: void onCreate$lambda$5(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View)
+androidx.appcompat.widget.Toolbar: void setNavigationContentDescription(java.lang.CharSequence)
+androidx.recyclerview.widget.RecyclerView$Adapter: androidx.recyclerview.widget.RecyclerView$ViewHolder createViewHolder(android.view.ViewGroup,int)
+com.jonaflow.tv.ui.MainMenuActivity: void onCreate$lambda$2(com.jonaflow.tv.ui.MainMenuActivity,android.view.View)
+androidx.appcompat.widget.AppCompatEditText: android.content.res.ColorStateList getSupportBackgroundTintList()
+androidx.appcompat.widget.Toolbar: android.view.View getNavButtonView()
+androidx.appcompat.widget.AppCompatEditText: java.lang.CharSequence getText()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean wasReturnedFromScrap()
+androidx.core.view.WindowInsetsCompat$Impl20: WindowInsetsCompat$Impl20(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl20)
+androidx.recyclerview.widget.RecyclerView: void setLayoutManager(androidx.recyclerview.widget.RecyclerView$LayoutManager)
+androidx.fragment.app.FragmentActivity: android.view.View onCreateView(android.view.View,java.lang.String,android.content.Context,android.util.AttributeSet)
+androidx.lifecycle.ReportFragment$LifecycleCallbacks: void onActivityStarted(android.app.Activity)
+androidx.recyclerview.widget.RecyclerView: int getItemDecorationCount()
+androidx.appcompat.widget.AppCompatCheckBox: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter: void onBindViewHolder(com.jonaflow.tv.ui.ControllerSettingsActivity$MapAdapter$VH,int)
+androidx.recyclerview.widget.RecyclerView: void suppressLayout(boolean)
+androidx.recyclerview.widget.RecyclerView: boolean getClipToPadding()
+androidx.core.view.WindowInsetsCompat$Impl28: int hashCode()
+androidx.core.view.ViewCompat$Api26Impl: void setAutofillHints(android.view.View,java.lang.String[])
+androidx.appcompat.widget.ContentFrameLayout: void setAttachListener(androidx.appcompat.widget.ContentFrameLayout$OnAttachListener)
+androidx.appcompat.widget.Toolbar: void setContentInsetStartWithNavigation(int)
+androidx.lifecycle.EmptyActivityLifecycleCallbacks: void onActivityDestroyed(android.app.Activity)
+androidx.appcompat.widget.LinearLayoutCompat: float getWeightSum()
+androidx.core.view.ViewConfigurationCompat$Api34Impl: int getScaledMinimumFlingVelocity(android.view.ViewConfiguration,int,int,int)
+androidx.profileinstaller.ProfileInstallerInitializer$Handler28Impl: android.os.Handler createAsync(android.os.Looper)
+com.jonaflow.tv.emu.RomRepository: android.graphics.Bitmap loadCoverBitmap(android.content.Context,com.jonaflow.tv.emu.RomEntry)
+android.support.v4.graphics.drawable.IconCompatParcelizer: IconCompatParcelizer()
+androidx.activity.ComponentActivity: void reportFullyDrawn()
+androidx.appcompat.widget.AppCompatToggleButton: void setSupportCompoundDrawablesTintMode(android.graphics.PorterDuff$Mode)
+androidx.appcompat.widget.ActionMenuView: int getPopupTheme()
+androidx.appcompat.widget.LinearLayoutCompat: int getShowDividers()
+com.jonaflow.tv.ui.CatalogActivity$RomAdapter$VH: android.widget.ImageView getIvFallback()
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VGroup: float getTranslateY()
+androidx.recyclerview.widget.RecyclerView$ViewHolder: boolean doesTransientStatePreventRecycling()
+androidx.appcompat.app.AppCompatActivity: boolean supportShouldUpRecreateTask(android.content.Intent)
+androidx.appcompat.app.AppCompatActivity: void onStop()
+androidx.core.view.WindowInsetsCompat$Impl: androidx.core.graphics.Insets getStableInsets()
+androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView: void setSupportCompoundDrawablesTintList(android.content.res.ColorStateList)
+com.jonaflow.tv.emu.RomEntry: java.lang.String getExternalImgPath()
+androidx.activity.ComponentActivity: void addOnNewIntentListener(androidx.core.util.Consumer)
+androidx.vectordrawable.graphics.drawable.VectorDrawableCompat$VPathRenderer: void setRootAlpha(int)
+androidx.recyclerview.widget.RecyclerView: androidx.recyclerview.widget.RecyclerView$OnFlingListener getOnFlingListener()
+androidx.recyclerview.widget.RecyclerView$Adapter: boolean canRestoreState()
+androidx.appcompat.widget.ActionBarOverlayLayout: int getNestedScrollAxes()
+androidx.core.view.WindowInsetsCompat$Impl21: WindowInsetsCompat$Impl21(androidx.core.view.WindowInsetsCompat,androidx.core.view.WindowInsetsCompat$Impl21)
