@@ -90,3 +90,4 @@ string card_send_title
 string menu_header_subtitle
 string splash_subtitle
 style Theme.JonaFlow
+xml file_paths

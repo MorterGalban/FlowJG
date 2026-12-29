@@ -6,6 +6,7 @@ import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.jonaflow.tv.R
+import com.jonaflow.tv.net.AppUpdater
 
 class MainMenuActivity : AppCompatActivity() {
 
@@ -32,5 +33,6 @@ class MainMenuActivity : AppCompatActivity() {
         }
 
         cardEmulator.requestFocus()
+        AppUpdater.checkInBackground(this)
     }
 }

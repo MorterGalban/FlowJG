@@ -221,6 +221,7 @@ com.jonaflow.tv:string/app_name = 0x7f0c001c
 com.jonaflow.tv:string/androidx_startup = 0x7f0c001b
 com.jonaflow.tv:string/abc_shareactionprovider_share_with_application = 0x7f0c0019
 com.jonaflow.tv:string/abc_shareactionprovider_share_with = 0x7f0c0018
+com.jonaflow.tv:xml/file_paths = 0x7f0f0000
 com.jonaflow.tv:string/abc_searchview_description_search = 0x7f0c0015
 com.jonaflow.tv:string/abc_searchview_description_query = 0x7f0c0014
 com.jonaflow.tv:style/Base.Animation.AppCompat.DropDownUp = 0x7f0d0008

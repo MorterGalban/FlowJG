@@ -373,6 +373,7 @@
 # End of content from C:\Users\roblox guanipa\.gradle\caches\transforms-4\1937f24a52101e2992625ba6d58b424f\transformed\rules\lib\META-INF\com.android.tools\r8-from-1.6.0\coroutines.pro
 # The proguard configuration file for the following section is C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\aapt_proguard_file\release\processReleaseResources\aapt_rules.txt
 -keep class androidx.core.app.CoreComponentFactory { <init>(); }
+-keep class androidx.core.content.FileProvider { <init>(); }
 -keep class androidx.profileinstaller.ProfileInstallReceiver { <init>(); }
 -keep class androidx.startup.InitializationProvider { <init>(); }
 -keep class com.jonaflow.tv.ui.CatalogActivity { <init>(); }

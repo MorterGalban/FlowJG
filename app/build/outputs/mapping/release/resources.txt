@@ -212,6 +212,7 @@ removeItemAt
 A
 setNextSelectedPositionInt
 B
+displayName
 emoji2.text.DefaultEmojiConfig
 android.intent.extra.PROCESS_TEXT_REA...
 L
@@ -242,6 +243,7 @@ java.lang.Module
 TypefaceCompatApi26Impl
 v
 this$0
+w
 x
 Loaders:
 Startup
@@ -278,6 +280,7 @@ repeatMode
 ACTION_CLEAR_FOCUS
 RESULT_BASELINE_PROFILE_NOT_FOUND
 KANJI
+com.jonaflow.tv
 ACTION_SCROLL_BACKWARD
 locale
 androidx.core.view.inputmethod.InputC...
@@ -306,6 +309,7 @@ java.lang.Float
 centerY
 centerX
 setExclusiveCheckable
+release
 ACTION_CONTEXT_CLICK
 addLikelySubtags
 androidx.profileinstaller.action.SAVE...
@@ -317,6 +321,7 @@ TooltipCompatHandler
 androidx.view.accessibility.Accessibi...
 fullPackage
 write
+$apkFile
 imgs
 byte
 android.content.res.ThemedResourceCache
@@ -324,6 +329,7 @@ attrs
 onBackInvoked
 tvSystemSpecs
 RESULT_NOT_WRITABLE
+update.apk
 .xml
 RESULT_INSTALL_SKIP_FILE_SUCCESS
 other
@@ -373,6 +379,7 @@ handleLifecycleEvent
 java.lang.Iterable
 androidx.appcompat.widget.LinearLayou...
 kotlin.Annotation
+$activity
 OK
 No
 androidx.core.view.inputmethod.InputC...
@@ -462,7 +469,9 @@ font_variation_settings
 bool
 android
 java.lang.module.ModuleDescriptor
+updates
 tint
+rwt
 button
 android.support.v13.view.inputmethod....
 status_bar_height
@@ -485,6 +494,7 @@ pair
 target
 endY
 endX
+android.intent.action.VIEW
 short
 startY
 Sí
@@ -548,6 +558,7 @@ AppLocalesStorageHelper
 java.lang.Byte
 group
 java.lang.Cloneable
+.fileprovider
 $btn
 CANCELLED
 android.support.v13.view.inputmethod....
@@ -567,6 +578,7 @@ http://schemas.android.com/apk/res/an...
 ACTION_SHOW_TOOLTIP
 titulo_limpio
 addFontFromAssetManager
+versionCode
 androidx.lifecycle.savedstate.vm.tag
 WindowInsetsCompat
 android.intent.action.PROCESS_TEXT
@@ -581,6 +593,7 @@ fig
 kotlin.Cloneable
 libsnes9x2010.so
 path
+https://github.com/MorterGalban/FlowJ...
 ViewHolder
 Button
 propertyValuesHolder
@@ -627,6 +640,7 @@ REL
 ACTION_NEXT_AT_MOVEMENT_GRANULARITY
 $this$initializer
 android.support.PARENT_ACTIVITY
+https://github.com/MorterGalban/FlowJ...
 font
 androidx.core.view.inputmethod.InputC...
 ADD
@@ -677,6 +691,7 @@ strokeMiterLimit
 android.support.text.emoji.emojiCompa...
 .fig
 viewportHeight
+android.support.FILE_PROVIDER_PATHS
 clipboard
 androidx.activity.result.contract.ext...
 tvHeapDetail
@@ -732,6 +747,7 @@ application_locales
 mDrawableCache
 suffix
 tintMode
+_size
 mVisibleInsets
 .sfc
 roms/
@@ -743,6 +759,7 @@ separator
 entry
 ROM
 entries
+1.0
 null
 font_italic
 androidx.lifecycle.internal.SavedStat...
@@ -773,6 +790,7 @@ MenuItemImpl
 PAUSE_MENU
 ACTVAutoSizeHelper
 android.widget.
+0%
 initializers
 _LifecycleAdapter
 callback
@@ -808,12 +826,14 @@ components
 RESULT_CANCELED
 activity
 Abajo
+rw
 kotlin.Function
 fillAlpha
 rom_is_asset
 .smc
 long
 ToolbarWidgetWrapper
+apkUrl
 ACTION_PAGE_DOWN
 classes_to_restore
 vector
@@ -824,6 +844,7 @@ key
 kotlin.Enum.Companion
 RESOURCE
 profileinstaller_profileWrittenFor_la...
+su
 ACTION_EXPAND
 window.decorView
 WRITE_SKIP_FILE
@@ -837,7 +858,9 @@ compressed
 android.os.action.POWER_SAVE_MODE_CHA...
 Operations:
 Juego
+versionName
 DrawableDelegate
+$apkUrl
 androidx.profileinstaller.action.INST...
 ON_START
 up
@@ -858,6 +881,7 @@ romFileName
 removeObserver
 destination
 ON_DESTROY
+wa
 abortCreation
 ViewParentCompat
 android:menu:actionviewstates
@@ -865,6 +889,7 @@ RESULT_ALREADY_INSTALLED
 onBackPressedCallback
 FontsProvider
 setClipToScreenEnabled
+wt
 getMaxAvailableHeight
 text/plain
 android.intent.action.TIMEZONE_CHANGED
@@ -1169,6 +1194,7 @@ Marking id:item_touch_helper_previous_elevation:2131230834 used because it match
 Marking layout:item_button_map:2131427366 used because it matches string pool constant it
 Marking layout:item_received_file:2131427367 used because it matches string pool constant it
 Marking layout:item_rom_card:2131427368 used because it matches string pool constant it
+Marking xml:file_paths:2131689472 used because it matches string pool constant file
 Marking attr:menu:2130903225 used because it matches string pool constant menu
 Marking string:menu_header_subtitle:2131492909 used because it matches string pool constant menu
 Marking id:btnResumeGame:2131230796 used because it matches string pool constant btnResume
@@ -1192,6 +1218,16 @@ Marking layout:activity_main_menu:2131427359 used because it matches string pool
 Marking layout:activity_send_files:2131427360 used because it matches string pool constant activity
 Marking layout:activity_splash:2131427361 used because it matches string pool constant activity
 Marking layout:activity_tv_info:2131427362 used because it matches string pool constant activity
+Marking attr:subMenuArrow:2130903275 used because it matches string pool constant su
+Marking attr:submitBackground:2130903276 used because it matches string pool constant su
+Marking attr:subtitle:2130903277 used because it matches string pool constant su
+Marking attr:subtitleTextAppearance:2130903278 used because it matches string pool constant su
+Marking attr:subtitleTextColor:2130903279 used because it matches string pool constant su
+Marking attr:subtitleTextStyle:2130903280 used because it matches string pool constant su
+Marking attr:suggestionRowLayout:2130903281 used because it matches string pool constant su
+Marking id:submenuarrow:2131230893 used because it matches string pool constant su
+Marking id:submit_area:2131230894 used because it matches string pool constant su
+Marking layout:support_simple_spinner_dropdown_item:2131427378 used because it matches string pool constant su
 Marking id:up:2131230942 used because it matches string pool constant up
 Marking anim:fragment_fast_out_extra_slow_in:2130771992 used because it matches string pool constant fragment_
 Marking animator:fragment_close_enter:2130837504 used because it matches string pool constant fragment_
@@ -1506,13 +1542,13 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @attr/srcCompat : reachable=false
 @attr/stackFromEnd : reachable=false
 @attr/state_above_anchor : reachable=true
-@attr/subMenuArrow : reachable=false
-@attr/submitBackground : reachable=false
-@attr/subtitle : reachable=false
-@attr/subtitleTextAppearance : reachable=false
-@attr/subtitleTextColor : reachable=false
-@attr/subtitleTextStyle : reachable=false
-@attr/suggestionRowLayout : reachable=false
+@attr/subMenuArrow : reachable=true
+@attr/submitBackground : reachable=true
+@attr/subtitle : reachable=true
+@attr/subtitleTextAppearance : reachable=true
+@attr/subtitleTextColor : reachable=true
+@attr/subtitleTextStyle : reachable=true
+@attr/suggestionRowLayout : reachable=true
 @attr/switchMinWidth : reachable=false
 @attr/switchPadding : reachable=false
 @attr/switchStyle : reachable=false
@@ -2259,7 +2295,7 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @id/src_in : reachable=false
 @id/src_over : reachable=false
 @id/submenuarrow : reachable=true
-@id/submit_area : reachable=false
+@id/submit_area : reachable=true
 @id/tabMode : reachable=false
 @id/tag_accessibility_actions : reachable=true
 @id/tag_accessibility_clickable_spans : reachable=true
@@ -4060,6 +4096,7 @@ Marking id:fragment_container_view_tag:2131230822 used because it matches string
 @style/Widget_Compat_NotificationActionText : reachable=false
     @color/androidx_core_secondary_text_default_material_light
     @dimen/notification_action_text_size
+@xml/file_paths : reachable=true
 
 The root reachable resources are:
  anim:fragment_fast_out_extra_slow_in:2130771992
@@ -4168,6 +4205,13 @@ The root reachable resources are:
  attr:shortcutMatchRequired:2130903261
  attr:spinnerStyle:2130903270
  attr:state_above_anchor:2130903274
+ attr:subMenuArrow:2130903275
+ attr:submitBackground:2130903276
+ attr:subtitle:2130903277
+ attr:subtitleTextAppearance:2130903278
+ attr:subtitleTextColor:2130903279
+ attr:subtitleTextStyle:2130903280
+ attr:suggestionRowLayout:2130903281
  attr:tint:2130903306
  attr:tintMode:2130903307
  attr:title:2130903308
@@ -4396,6 +4440,7 @@ The root reachable resources are:
  id:spacer:2131230887
  id:split_action_bar:2131230889
  id:submenuarrow:2131230893
+ id:submit_area:2131230894
  id:tag_accessibility_actions:2131230896
  id:tag_accessibility_clickable_spans:2131230897
  id:tag_accessibility_heading:2131230898
@@ -4492,6 +4537,7 @@ The root reachable resources are:
  style:Theme_AppCompat_Empty:2131558657
  style:Theme_AppCompat_Light:2131558658
  style:Theme_JonaFlow:2131558666
+ xml:file_paths:2131689472
 Unused resources are: 
  anim:abc_fade_in:2130771968
  anim:abc_fade_out:2130771969
@@ -4661,7 +4707,6 @@ Unused resources are:
  id:src_atop:2131230890
  id:src_in:2131230891
  id:src_over:2131230892
- id:submit_area:2131230894
  id:tabMode:2131230895
  id:tag_transition_group:2131230905
  id:text:2131230909

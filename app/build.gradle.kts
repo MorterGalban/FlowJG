@@ -35,6 +35,19 @@ android {
         }
     }
 
+    signingConfigs {
+        create("shared") {
+            storeFile = file("jonaflow-release.jks")
+            storePassword = "jonaflow2026"
+            keyAlias = "jonaflow"
+            keyPassword = "jonaflow2026"
+        }
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -43,10 +56,11 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("shared")
         }
         debug {
             isMinifyEnabled = false
+            signingConfig = signingConfigs.getByName("shared")
         }
     }
 
