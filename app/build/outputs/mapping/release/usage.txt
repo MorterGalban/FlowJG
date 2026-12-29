@@ -9708,7 +9708,6 @@ kotlin.collections.CollectionsKt___CollectionsKt:
     public static final void forEach(java.lang.Iterable,kotlin.jvm.functions.Function1)
     public static final void forEachIndexed(java.lang.Iterable,kotlin.jvm.functions.Function2)
     private static final java.lang.Object getOrElse(java.util.List,int,kotlin.jvm.functions.Function1)
-    public static final java.lang.Object getOrNull(java.util.List,int)
     public static final java.util.Map groupBy(java.lang.Iterable,kotlin.jvm.functions.Function1)
     public static final java.util.Map groupBy(java.lang.Iterable,kotlin.jvm.functions.Function1,kotlin.jvm.functions.Function1)
     public static final java.util.Map groupByTo(java.lang.Iterable,java.util.Map,kotlin.jvm.functions.Function1)
@@ -10977,7 +10976,6 @@ kotlin.ranges.RangesKt___RangesKt:
     public static final java.lang.Comparable coerceAtMost(java.lang.Comparable,java.lang.Comparable)
     public static final short coerceAtMost(short,short)
     public static final byte coerceIn(byte,byte,byte)
-    public static final float coerceIn(float,float,float)
     public static final int coerceIn(int,kotlin.ranges.ClosedRange)
     public static final long coerceIn(long,long,long)
     public static final long coerceIn(long,kotlin.ranges.ClosedRange)
@@ -11781,8 +11779,6 @@ kotlin.text.StringsKt__StringNumberConversionsKt:
     public static final java.lang.Void numberFormatError(java.lang.String)
     public static final java.lang.Byte toByteOrNull(java.lang.String)
     public static final java.lang.Byte toByteOrNull(java.lang.String,int)
-    public static final java.lang.Integer toIntOrNull(java.lang.String)
-    public static final java.lang.Integer toIntOrNull(java.lang.String,int)
     public static final java.lang.Short toShortOrNull(java.lang.String)
     public static final java.lang.Short toShortOrNull(java.lang.String,int)
 kotlin.text.StringsKt__StringsJVMKt:
@@ -17625,6 +17621,8 @@ kotlin.jvm.internal.ClassReference:
     public void <init>()
     public final java.lang.Class getJClass()
 kotlin.jvm.internal.FunctionBase
+kotlin.jvm.internal.Intrinsics:
+    public static int compare(int)
 kotlin.jvm.internal.Reflection:
     public static final kotlin.reflect.KClass[] EMPTY_K_CLASS_ARRAY
 kotlin.jvm.internal.ReflectionFactory:

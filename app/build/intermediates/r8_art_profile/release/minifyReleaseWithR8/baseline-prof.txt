@@ -420,7 +420,7 @@ HSPLk/g1;-><init>(Lk/h1;)V
 Lk/h1;
 HSPLk/h1;-><init>(Landroidx/appcompat/widget/Toolbar;Z)V
 HSPLk/h1;->a(I)V
-HSPLA/n;->M(Landroid/view/View;Ljava/lang/CharSequence;)V
+HSPLA/n;->O(Landroid/view/View;Ljava/lang/CharSequence;)V
 Lk/m1;
 Lk/p1;
 HSPLk/p1;-><clinit>()V
@@ -830,9 +830,9 @@ PLandroidx/recyclerview/widget/i0;->i(Landroid/view/View;Landroid/view/accessibi
 HSPLandroidx/recyclerview/widget/j0;-><init>(Landroidx/recyclerview/widget/RecyclerView;)V
 HSPLandroidx/recyclerview/widget/j0;->c(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
 HSPLandroidx/recyclerview/widget/j0;->d(Landroid/view/View;LB/k;)V
-HSPLA/n;->h(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;Z)I
-HSPLA/n;->i(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;ZZ)I
 HSPLA/n;->j(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;Z)I
+HSPLA/n;->k(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;ZZ)I
+HSPLA/n;->l(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;Z)I
 HSPLandroidx/recyclerview/widget/q0;->a()Z
 HSPLJ/a;-><init>(Landroidx/recyclerview/widget/O;)V
 HSPLJ/a;->i(IIII)Landroid/view/View;

@@ -15,13 +15,18 @@ class MainMenuActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main_menu)
 
         val cardEmulator: View = findViewById(R.id.cardEmulator)
+        val cardStreamPc: View = findViewById(R.id.cardStreamPc)
         val cardSendFiles: View = findViewById(R.id.cardSendFiles)
         val cardTvInfo: View = findViewById(R.id.cardTvInfo)
 
-        FocusAnimHelper.attachFocusScale(cardEmulator, cardSendFiles, cardTvInfo)
+        FocusAnimHelper.attachFocusScale(cardEmulator, cardStreamPc, cardSendFiles, cardTvInfo)
 
         cardEmulator.setOnClickListener {
             startActivity(Intent(this, CatalogActivity::class.java))
+        }
+
+        cardStreamPc.setOnClickListener {
+            startActivity(Intent(this, JonaLinkActivity::class.java))
         }
 
         cardSendFiles.setOnClickListener {

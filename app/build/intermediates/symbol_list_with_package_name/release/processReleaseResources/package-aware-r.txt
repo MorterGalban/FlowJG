@@ -365,6 +365,7 @@ color background_floating_material_light
 color background_material_dark
 color background_material_light
 color bg_abyss
+color bg_abyss_mid
 color bg_card
 color bg_card_elevated
 color border_subtle
@@ -402,6 +403,7 @@ color material_grey_850
 color material_grey_900
 color neon_crimson
 color neon_cyan
+color neon_emerald
 color neon_gold
 color notification_action_color_filter
 color notification_icon_bg_color
@@ -634,6 +636,10 @@ drawable abc_textfield_search_activated_mtrl_alpha
 drawable abc_textfield_search_default_mtrl_alpha
 drawable abc_textfield_search_material
 drawable abc_vector_test
+drawable bg_abyss_gradient
+drawable bg_card_crimson_selector
+drawable bg_card_emerald_selector
+drawable bg_card_gold_selector
 drawable bg_info_card
 drawable bg_neon_button_selector
 drawable bg_neon_card_selector
@@ -655,6 +661,7 @@ drawable ic_chest_files
 drawable ic_chip_info
 drawable ic_gamepad_neon
 drawable ic_helm_emblem
+drawable ic_pc_stream
 drawable notification_action_background
 drawable notification_bg
 drawable notification_bg_low
@@ -743,7 +750,10 @@ id btnBackCatalog
 id btnBackControls
 id btnBackInfo
 id btnBackSend
+id btnBackStream
 id btnCleanRam
+id btnConnectDiscovered
+id btnConnectManual
 id btnControllerSettings
 id btnExitGame
 id btnHintPlay
@@ -756,12 +766,14 @@ id btnSaveState
 id buttonPanel
 id cardEmulator
 id cardSendFiles
+id cardStreamPc
 id cardTvInfo
 id center_vertical
 id checkbox
 id checked
 id chronometer
 id collapseActionView
+id connectLobby
 id content
 id contentPanel
 id custom
@@ -774,6 +786,7 @@ id edit_query
 id edit_text_id
 id emuSurfaceView
 id end
+id etManualIp
 id expand_activities_button
 id expanded_menu
 id forever
@@ -848,6 +861,7 @@ id split_action_bar
 id src_atop
 id src_in
 id src_over
+id streamSurfaceView
 id submenuarrow
 id submit_area
 id tabAll
@@ -880,6 +894,7 @@ id topPanel
 id tvCaptureHint
 id tvCleanStatus
 id tvConsoleBadge
+id tvDiscoveryStatus
 id tvEmptyReceived
 id tvGameCounter
 id tvHeapDetail
@@ -898,7 +913,9 @@ id tvServerStatus
 id tvServerUrl
 id tvStorageDetail
 id tvStorageSummary
+id tvStreamHud
 id tvSystemSpecs
+id tvVersionFooter
 id unchecked
 id uniform
 id up
@@ -953,6 +970,7 @@ layout abc_tooltip
 layout activity_catalog
 layout activity_controller_settings
 layout activity_game_player
+layout activity_jonalink
 layout activity_main_menu
 layout activity_send_files
 layout activity_splash
@@ -1019,6 +1037,8 @@ string card_info_desc
 string card_info_title
 string card_send_desc
 string card_send_title
+string card_stream_desc
+string card_stream_title
 string menu_header_subtitle
 string search_menu_title
 string splash_subtitle

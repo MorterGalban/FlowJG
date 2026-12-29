@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg_abyss">#070B14</color>
-    <color name="bg_card">#0E1626</color>
-    <color name="bg_card_elevated">#131E33</color>
-    <color name="border_subtle">#1E2E4A</color>
+    <color name="bg_abyss">#050811</color>
+    <color name="bg_abyss_mid">#0A1222</color>
+    <color name="bg_card">#0D1526</color>
+    <color name="bg_card_elevated">#142038</color>
+    <color name="border_subtle">#1C2C47</color>
     <color name="neon_crimson">#FF2A55</color>
     <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_emerald">#00FFA3</color>
     <color name="neon_gold">#FFB300</color>
     <color name="text_primary">#F0F6FC</color>
     <color name="text_secondary">#8FA3BF</color>
@@ -13,13 +15,15 @@
     <string name="btn_back">Volver</string>
     <string name="btn_clean_ram">Liberar RAM / Limpiar caché</string>
     <string name="btn_refresh">Actualizar</string>
-    <string name="card_emulator_desc">Catálogo offline, portadas optimizadas y mapeo DualShock 4</string>
+    <string name="card_emulator_desc">Catálogo Coverflow offline, Save States y DualShock 4</string>
     <string name="card_emulator_title">Emulador SNES &amp; NES</string>
-    <string name="card_info_desc">Diagnóstico en tiempo real: RAM, Heap, CPU, almacenamiento y pantalla</string>
+    <string name="card_info_desc">Diagnóstico en tiempo real: RAM, Heap, CPU, disco y pantalla</string>
     <string name="card_info_title">Info del TV</string>
     <string name="card_send_desc">Servidor Wi-Fi bajo demanda en puerto 8080 con código QR</string>
     <string name="card_send_title">Send Files to TV</string>
-    <string name="menu_header_subtitle">Selecciona un módulo con D-Pad o DualShock 4</string>
+    <string name="card_stream_desc">Streaming PC a TV ultra-baja latencia + DualShock 4 virtual</string>
+    <string name="card_stream_title">JonaLink PC Stream</string>
+    <string name="menu_header_subtitle">Centro Retro &amp; Streaming PC · D-Pad / DualShock 4</string>
     <string name="splash_subtitle">GRAND LINE TV EDITION</string>
     <style name="Theme.JonaFlow" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowBackground">@color/bg_abyss</item>

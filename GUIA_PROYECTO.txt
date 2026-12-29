@@ -1,0 +1,155 @@
+================================================================================
+JONAFLOW - GUÍA TÉCNICA Y ARQUITECTURA PARA DESARROLLO / IA
+================================================================================
+Repositorio: https://github.com/MorterGalban/FlowJG
+Paquete Android: com.jonaflow.tv
+Última versión configurada: v1.2 (versionCode = 3)
+
+Este documento resume toda la arquitectura, decisiones técnicas, rutas de archivos,
+compilación NDK/Gradle y flujo OTA de JonaFlow para que cualquier desarrollador o
+asistente de IA pueda entender y modificar el proyecto sin romper nada.
+
+--------------------------------------------------------------------------------
+1. HARDWARE OBJETIVO Y RESTRICCIONES CRÍTICAS
+--------------------------------------------------------------------------------
+La app está optimizada específicamente para televisores Android / AOSP modestos:
+- OS / API: Android 12 (API 31), build userdebug, heap VM de 96 MB.
+- minSdk = 23 | compileSdk = 34 | targetSdk = 34
+- CPU / ABI: 4x ARM Cortex-A53 @ 1000 MHz, modo 32 bits (armeabi-v7a únicamente).
+- GPU: Mali-450 MP, OpenGL ES 2.0.
+- Pantalla: 1280x720, 160 dpi, orientación horizontal fija (landscape).
+- Controles: D-Pad / control remoto TV + DualShock 4 (Bluetooth/USB).
+
+REGLAS DE RENDIMIENTO (NO ROMPER):
+1. Usar SOLO XML + View tradicionales (NO Jetpack Compose).
+2. NO usar Glide, Coil, Google Play Services, Firebase ni librerías pesadas.
+3. Imágenes en `Bitmap.Config.RGB_565` con `LruCache` de 5 MB (`RomRepository.kt`).
+4. Estética "One Piece Dark Neon":
+   - Fondos: `#070B14` (bg_abyss), `#0E1626` (bg_card), `#131E33` (bg_card_elevated)
+   - Acentos: `#00E5FF` (cian), `#FFB300` (dorado), `#FF2A55` (carmesí)
+   - Animaciones de foco por hardware (`scaleX`/`scaleY` en 120ms).
+
+--------------------------------------------------------------------------------
+2. ESTRUCTURA DEL PROYECTO
+--------------------------------------------------------------------------------
+FlowJG/
+├── .github/workflows/auto-release.yml   -> CI/CD OTA automático en push a `main`
+├── .gitignore                           -> Excluye build/, .cxx/, .gradle/, local.properties
+├── build.gradle.kts                     -> AGP 8.5.2, Kotlin 1.9.24
+├── settings.gradle.kts                  -> rootProject.name = "JonaFlow"
+├── gradle.properties                    -> JVM args y AndroidX
+├── README.md                            -> Manual de usuario + galería con docs/jonaflow-banner.jpg
+├── assets/
+│   ├── roms/                            -> 11 ROMs SNES (.sfc) y NES (.nes)
+│   ├── imgs/                            -> 11 portadas optimizadas (.webp, máx 300px ancho)
+│   └── roms_manifest.json               -> Mapeo: archivo_rom, archivo_img, consola, titulo_limpio
+├── third_party/
+│   ├── snes9x2010-master/               -> Código fuente C del núcleo SNES (libretro)
+│   └── QuickNES_Core-master/            -> Código fuente C del núcleo NES (libretro)
+└── app/
+    ├── build.gradle.kts                 -> Config Gradle, ABI armeabi-v7a, CMake, R8, firma shared
+    ├── jonaflow-release.jks             -> Keystore ÚNICO compartido (PC + GitHub Actions)
+    ├── proguard-rules.pro               -> Reglas R8 (`-keep class com.jonaflow.tv.**`)
+    └── src/main/
+        ├── AndroidManifest.xml          -> Permisos, FileProvider, actividades landscape
+        ├── cpp/
+        │   ├── CMakeLists.txt           -> Compila libsnes9x2010.so, libquicknes.so, libjonaflow_jni.so
+        │   └── jonaflow_jni.cpp         -> Host libretro JNI (dlopen/dlsym, ANativeWindow, audio, states)
+        ├── java/com/jonaflow/tv/
+        │   ├── ui/
+        │   │   ├── FocusAnimHelper.kt           -> Animación de foco (1.04x en 120ms)
+        │   │   ├── SplashActivity.kt            -> Pantalla inicial (900ms) -> MainMenuActivity
+        │   │   ├── MainMenuActivity.kt          -> 3 tarjetas + llama a AppUpdater.checkInBackground()
+        │   │   ├── CatalogActivity.kt           -> Carrusel Coverflow horizontal + filtros L1/R1
+        │   │   ├── ControllerSettingsActivity.kt-> Remapeo manual por botón + Reset DualShock 4
+        │   │   ├── GamePlayerActivity.kt        -> SurfaceView, AudioTrack, pausa y Save/Load State
+        │   │   ├── SendFilesActivity.kt         -> UI + QR del servidor Wi-Fi bajo demanda
+        │   │   └── TvInfoActivity.kt            -> Diagnóstico AIDA64 + limpieza de RAM/caché
+        │   ├── emu/
+        │   │   ├── NativeLibretro.kt            -> Declaraciones JNI de libjonaflow_jni.so
+        │   │   ├── RomRepository.kt             -> Lee manifest + Download/JonaFlow/ROMs + LruCache RGB_565
+        │   │   └── ControllerConfig.kt          -> SharedPreferences + perfil predeterminado DualShock 4
+        │   └── net/
+        │       ├── LocalFileServer.kt           -> Servidor HTTP ServerSocket puerto 8080 (streaming)
+        │       ├── QrHelper.kt                  -> Generador QR Bitmap RGB_565 (io.nayuki:qrcodegen)
+        │       └── AppUpdater.kt                -> Auto-actualizador OTA desde GitHub Releases
+        └── res/
+            ├── drawable/                        -> Selectores XML, barras neon, íconos vectoriales
+            ├── layout/                          -> Layouts XML landscape para TV
+            ├── values/                          -> colors.xml, strings.xml, styles.xml
+            └── xml/file_paths.xml               -> cache-path "updates/" para FileProvider
+
+--------------------------------------------------------------------------------
+3. DETALLE TÉCNICO DE CADA MÓDULO
+--------------------------------------------------------------------------------
+
+A) NÚCLEOS DE EMULACIÓN Y JNI (`cpp/CMakeLists.txt`, `cpp/jonaflow_jni.cpp`)
+- Se compilan 3 librerías compartidas para `armeabi-v7a`:
+  1. `libsnes9x2010.so` (SNES, con NEON y RGB565).
+  2. `libquicknes.so` (NES).
+  3. `libjonaflow_jni.so` (puente JNI).
+- Por qué `dlopen` / `dlsym`: ambos núcleos exportan símbolos `retro_*` idénticos.
+  Cargarlos dinámicamente evita colisiones y permite llamar `dlclose` en `nativeUnload()`
+  para liberar el 100% de la RAM del núcleo al salir al catálogo.
+- Video: `ANativeWindow_setBuffersGeometry(..., WINDOW_FORMAT_RGB_565)` + `ANativeWindow_lock`
+  y copia directa al `SurfaceView`.
+- Audio: `retro_audio_batch_cb` acumula muestras PCM16 estéreo y las devuelve por frame
+  a `AudioTrack` (`MODE_STREAM`, `WRITE_NON_BLOCKING`) en `GamePlayerActivity.kt`.
+- Save/Load State: usa `retro_serialize` / `retro_unserialize` guardando archivos `.state`
+  en `filesDir/saves/`.
+
+B) CATÁLOGO COVERFLOW (`CatalogActivity.kt`, `item_rom_coverflow.xml`, `RomRepository.kt`)
+- Carga ROMs desde:
+  1. `assets/roms/` usando `assets/roms_manifest.json`
+  2. `Download/JonaFlow/ROMs/` y portadas en `Download/JonaFlow/imgs/`
+- Carrusel horizontal con `LinearLayoutManager(HORIZONTAL)` + `PagerSnapHelper`.
+- Cada portada conserva su relación de aspecto original (`wrap_content` ancho, `210dp` alto,
+  `adjustViewBounds="true"`, `scaleType="fitCenter"`).
+- Atajos de mando en catálogo:
+  - `L1` / `R1`: cambia filtro `TODOS` / `SNES` / `NES`.
+  - `△ (BUTTON_Y)`: abre `Ajustes / Controles`.
+  - `◯ (BUTTON_B)` / `Back`: vuelve al menú principal.
+
+C) CONTROLES Y DUALSHOCK 4 (`ControllerConfig.kt`, `GamePlayerActivity.kt`)
+- Mapeo guardado en `SharedPreferences` (`jonaflow_controller_prefs`).
+- Perfil predeterminado DS4:
+  - Cruz (`BUTTON_A`) -> `B` | Círculo (`BUTTON_B`) -> `A`
+  - Cuadrado (`BUTTON_X`) -> `Y` | Triángulo (`BUTTON_Y`) -> `X`
+  - `L1`/`R1` -> `L`/`R` | `Options` -> `Start` | `Share` -> `Select`
+  - Cruceta + Stick izquierdo (`AXIS_X`/`AXIS_Y`/`AXIS_HAT_*`) -> D-Pad
+  - `PS (BUTTON_MODE)`, `Back` o `Start + Select` -> Menú de Pausa in-game.
+
+D) SEND FILES TO TV (`LocalFileServer.kt`, `SendFilesActivity.kt`)
+- Encendido estricto en `onResume()`, apagado estricto en `onPause()` y `onDestroy()`.
+- Puerto `8080`. Parsea `multipart/form-data` escribiendo a archivo temporal por bloques de 8 KB
+  (no satura los 96 MB de heap).
+- Clasificación automática por extensión:
+  - `.smc`, `.sfc`, `.fig`, `.nes`, `.zip` -> `Download/JonaFlow/ROMs/`
+  - `.webp`, `.jpg`, `.jpeg`, `.png` -> `Download/JonaFlow/imgs/`
+  - Otros (ej. `.apk`) -> `Download/JonaFlow/`
+- Incluye fallback a `MediaStore.Downloads` para Android 10+ (API 29+).
+
+E) AUTO-ACTUALIZACIÓN OTA (`AppUpdater.kt`, `auto-release.yml`, `jonaflow-release.jks`)
+- Keystore compartido: `app/jonaflow-release.jks` (storepass/keypass: `jonaflow2026`,
+  alias: `jonaflow`). Se usa tanto en `debug` como en `release` para evitar conflictos de firma.
+- Al abrir `MainMenuActivity`, `AppUpdater` consulta:
+  `https://github.com/MorterGalban/FlowJG/releases/download/latest/version.json`
+- Si `versionCode` remoto > `BuildConfig.VERSION_CODE`, descarga el APK en
+  `cacheDir/updates/update.apk` e intenta:
+  1. Instalación silenciosa root (`su -c "pm install -r ..."`).
+  2. Fallback estándar con `FileProvider` (`${applicationId}.fileprovider`).
+- En GitHub Actions (`.github/workflows/auto-release.yml`): cada `push` a `main`
+  incrementa `versionCode = 10 + github.run_number`, compila `assembleRelease` y
+  publica `JonaFlow.apk` + `version.json` en el release con tag fijo `latest`.
+
+--------------------------------------------------------------------------------
+4. COMPILACIÓN LOCAL EN WINDOWS (REFERENCIA)
+--------------------------------------------------------------------------------
+- SDK requerido: `compileSdk 34`, `ndk;26.3.11579264`, `cmake;3.22.1`.
+- Java: usar JDK 17 o JDK 22 (Nota: Gradle 8.7 falla con Java 25 del JBR moderno).
+- Comando de compilación local:
+  $env:JAVA_HOME = "C:\Program Files\Java\jdk-22"
+  & "<ruta_a_gradle_8.7>\bin\gradle.bat" assembleRelease --no-daemon
+- APK generado en:
+  `app/build/outputs/apk/release/app-release.apk`
+================================================================================

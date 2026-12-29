@@ -1,14 +1,20 @@
 R_DEF: Internal format may change without notice
 local
 color bg_abyss
+color bg_abyss_mid
 color bg_card
 color bg_card_elevated
 color border_subtle
 color neon_crimson
 color neon_cyan
+color neon_emerald
 color neon_gold
 color text_primary
 color text_secondary
+drawable bg_abyss_gradient
+drawable bg_card_crimson_selector
+drawable bg_card_emerald_selector
+drawable bg_card_gold_selector
 drawable bg_info_card
 drawable bg_neon_button_selector
 drawable bg_neon_card_selector
@@ -16,6 +22,7 @@ drawable ic_chest_files
 drawable ic_chip_info
 drawable ic_gamepad_neon
 drawable ic_helm_emblem
+drawable ic_pc_stream
 drawable progress_neon_cyan
 drawable progress_neon_gold
 drawable tv_banner
@@ -23,7 +30,10 @@ id btnBackCatalog
 id btnBackControls
 id btnBackInfo
 id btnBackSend
+id btnBackStream
 id btnCleanRam
+id btnConnectDiscovered
+id btnConnectManual
 id btnControllerSettings
 id btnExitGame
 id btnHintPlay
@@ -35,8 +45,11 @@ id btnResumeGame
 id btnSaveState
 id cardEmulator
 id cardSendFiles
+id cardStreamPc
 id cardTvInfo
+id connectLobby
 id emuSurfaceView
+id etManualIp
 id ivFallbackIcon
 id ivQrCode
 id ivRomCover
@@ -47,12 +60,14 @@ id pbStorage
 id rvButtonMap
 id rvReceivedFiles
 id rvRomCatalog
+id streamSurfaceView
 id tabAll
 id tabNes
 id tabSnes
 id tvCaptureHint
 id tvCleanStatus
 id tvConsoleBadge
+id tvDiscoveryStatus
 id tvEmptyReceived
 id tvGameCounter
 id tvHeapDetail
@@ -71,10 +86,13 @@ id tvServerStatus
 id tvServerUrl
 id tvStorageDetail
 id tvStorageSummary
+id tvStreamHud
 id tvSystemSpecs
+id tvVersionFooter
 layout activity_catalog
 layout activity_controller_settings
 layout activity_game_player
+layout activity_jonalink
 layout activity_main_menu
 layout activity_send_files
 layout activity_splash
@@ -93,6 +111,8 @@ string card_info_desc
 string card_info_title
 string card_send_desc
 string card_send_title
+string card_stream_desc
+string card_stream_title
 string menu_header_subtitle
 string splash_subtitle
 style Theme.JonaFlow
