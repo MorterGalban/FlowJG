@@ -17,7 +17,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Ajustes / Mapeo de Control (DualShock 4)"
+            android:text="Ajustes / Mapeo DualShock 4 (SNES · NES · GBA)"
             android:textColor="@color/neon_gold"
             android:textSize="22sp"
             android:textStyle="bold" />

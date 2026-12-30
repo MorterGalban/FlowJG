@@ -12,8 +12,8 @@ android {
         applicationId = "com.jonaflow.tv"
         minSdk = 23
         targetSdk = 34
-        versionCode = 5
-        versionName = "1.4"
+        versionCode = 6
+        versionName = "1.5.0"
 
         ndk {
             abiFilters += "armeabi-v7a"
@@ -80,7 +80,7 @@ android {
     }
 
     androidResources {
-        noCompress += listOf("nes", "sfc", "smc", "fig", "zip")
+        noCompress += listOf("nes", "sfc", "smc", "fig", "gba", "zip")
     }
 }
 

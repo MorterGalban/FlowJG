@@ -5,7 +5,6 @@
 -keep class com.jonaflow.tv.ui.CatalogActivity { <init>(); }
 -keep class com.jonaflow.tv.ui.ControllerSettingsActivity { <init>(); }
 -keep class com.jonaflow.tv.ui.GamePlayerActivity { <init>(); }
--keep class com.jonaflow.tv.ui.JonaLinkActivity { <init>(); }
 -keep class com.jonaflow.tv.ui.MainMenuActivity { <init>(); }
 -keep class com.jonaflow.tv.ui.SendFilesActivity { <init>(); }
 -keep class com.jonaflow.tv.ui.SplashActivity { <init>(); }

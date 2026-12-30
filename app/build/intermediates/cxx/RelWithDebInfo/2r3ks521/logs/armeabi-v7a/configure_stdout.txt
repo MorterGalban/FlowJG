@@ -1,3 +1,5 @@
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: C:/Users/roblox guanipa/AppData/Local/Android/Sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe
 -- Configuring done
 -- Generating done
 -- Build files have been written to: C:/Users/roblox guanipa/Desktop/FlowJG/app/.cxx/RelWithDebInfo/2r3ks521/armeabi-v7a

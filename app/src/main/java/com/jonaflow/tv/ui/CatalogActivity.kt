@@ -25,10 +25,11 @@ class CatalogActivity : AppCompatActivity() {
     private lateinit var tabAll: TextView
     private lateinit var tabSnes: TextView
     private lateinit var tabNes: TextView
+    private lateinit var tabGba: TextView
 
     private var allEntries: List<RomEntry> = emptyList()
     private var filteredEntries: List<RomEntry> = emptyList()
-    private var filterIndex = 0 // 0=TODOS, 1=SNES, 2=NES
+    private var filterIndex = 0 // 0=TODOS, 1=SNES, 2=NES, 3=GBA
     private var selectedPos = 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -40,6 +41,7 @@ class CatalogActivity : AppCompatActivity() {
         tabAll = findViewById(R.id.tabAll)
         tabSnes = findViewById(R.id.tabSnes)
         tabNes = findViewById(R.id.tabNes)
+        tabGba = findViewById(R.id.tabGba)
 
         rvCatalog = findViewById(R.id.rvRomCatalog)
         rvCatalog.layoutManager = LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
@@ -51,6 +53,7 @@ class CatalogActivity : AppCompatActivity() {
         tabAll.setOnClickListener { applyFilter(0) }
         tabSnes.setOnClickListener { applyFilter(1) }
         tabNes.setOnClickListener { applyFilter(2) }
+        tabGba.setOnClickListener { applyFilter(3) }
         btnSettings.setOnClickListener {
             startActivity(Intent(this, ControllerSettingsActivity::class.java))
         }
@@ -72,11 +75,11 @@ class CatalogActivity : AppCompatActivity() {
         if (event.action == KeyEvent.ACTION_DOWN) {
             when (event.keyCode) {
                 KeyEvent.KEYCODE_BUTTON_L1 -> {
-                    applyFilter((filterIndex + 2) % 3)
+                    applyFilter((filterIndex + 3) % 4)
                     return true
                 }
                 KeyEvent.KEYCODE_BUTTON_R1 -> {
-                    applyFilter((filterIndex + 1) % 3)
+                    applyFilter((filterIndex + 1) % 4)
                     return true
                 }
                 KeyEvent.KEYCODE_BUTTON_Y -> {
@@ -97,6 +100,7 @@ class CatalogActivity : AppCompatActivity() {
         filteredEntries = when (filterIndex) {
             1 -> allEntries.filter { it.console == "SNES" }
             2 -> allEntries.filter { it.console == "NES" }
+            3 -> allEntries.filter { it.console == "GBA" }
             else -> allEntries
         }
 
@@ -105,6 +109,7 @@ class CatalogActivity : AppCompatActivity() {
         tabAll.setTextColor(if (filterIndex == 0) cyan else secondary)
         tabSnes.setTextColor(if (filterIndex == 1) cyan else secondary)
         tabNes.setTextColor(if (filterIndex == 2) cyan else secondary)
+        tabGba.setTextColor(if (filterIndex == 3) cyan else secondary)
 
         selectedPos = 0
         rvCatalog.adapter = CoverflowAdapter(filteredEntries) { entry -> launchGame(entry) }
@@ -167,7 +172,11 @@ class CatalogActivity : AppCompatActivity() {
             holder.tvBadge.setTextColor(
                 ContextCompat.getColor(
                     holder.itemView.context,
-                    if (item.console == "SNES") R.color.neon_cyan else R.color.neon_gold
+                    when (item.console) {
+                        "SNES" -> R.color.neon_cyan
+                        "GBA" -> R.color.neon_emerald
+                        else -> R.color.neon_gold
+                    }
                 )
             )
 

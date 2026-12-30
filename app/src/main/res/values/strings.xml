@@ -2,15 +2,13 @@
 <resources>
     <string name="app_name">JonaFlow</string>
     <string name="splash_subtitle">GRAND LINE TV EDITION</string>
-    <string name="menu_header_subtitle">Centro Retro &amp; Streaming PC · D-Pad / DualShock 4</string>
-    <string name="card_emulator_title">Emulador SNES &amp; NES</string>
-    <string name="card_emulator_desc">Catálogo Coverflow offline, Save States y DualShock 4</string>
-    <string name="card_stream_title">JonaLink PC Stream</string>
-    <string name="card_stream_desc">Streaming PC a TV ultra-baja latencia + DualShock 4 virtual</string>
+    <string name="menu_header_subtitle">Consola Retro Offline · D-Pad y DualShock 4</string>
+    <string name="card_emulator_title">Emulador SNES · NES · GBA</string>
+    <string name="card_emulator_desc">Catálogo Coverflow con 21 juegos listos, Save States y mapeo DualShock 4</string>
     <string name="card_send_title">Send Files to TV</string>
-    <string name="card_send_desc">Servidor Wi-Fi bajo demanda en puerto 8080 con código QR</string>
+    <string name="card_send_desc">Servidor Wi-Fi bajo demanda en puerto 8080 con código QR para subir ROMs y portadas</string>
     <string name="card_info_title">Info del TV</string>
-    <string name="card_info_desc">Diagnóstico en tiempo real: RAM, Heap, CPU, disco y pantalla</string>
+    <string name="card_info_desc">Monitor estilo AIDA64: RAM, Heap 96 MB, CPU/ABI, almacenamiento y limpieza</string>
     <string name="btn_refresh">Actualizar</string>
     <string name="btn_clean_ram">Liberar RAM / Limpiar caché</string>
     <string name="btn_back">Volver</string>

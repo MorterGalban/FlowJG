@@ -643,6 +643,7 @@ drawable bg_card_gold_selector
 drawable bg_info_card
 drawable bg_neon_button_selector
 drawable bg_neon_card_selector
+drawable bg_pill_neon
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
 drawable btn_checkbox_unchecked_mtrl
@@ -661,7 +662,6 @@ drawable ic_chest_files
 drawable ic_chip_info
 drawable ic_gamepad_neon
 drawable ic_helm_emblem
-drawable ic_pc_stream
 drawable notification_action_background
 drawable notification_bg
 drawable notification_bg_low
@@ -750,10 +750,7 @@ id btnBackCatalog
 id btnBackControls
 id btnBackInfo
 id btnBackSend
-id btnBackStream
 id btnCleanRam
-id btnConnectDiscovered
-id btnConnectManual
 id btnControllerSettings
 id btnExitGame
 id btnHintPlay
@@ -766,14 +763,12 @@ id btnSaveState
 id buttonPanel
 id cardEmulator
 id cardSendFiles
-id cardStreamPc
 id cardTvInfo
 id center_vertical
 id checkbox
 id checked
 id chronometer
 id collapseActionView
-id connectLobby
 id content
 id contentPanel
 id custom
@@ -786,7 +781,6 @@ id edit_query
 id edit_text_id
 id emuSurfaceView
 id end
-id etManualIp
 id expand_activities_button
 id expanded_menu
 id forever
@@ -861,10 +855,10 @@ id split_action_bar
 id src_atop
 id src_in
 id src_over
-id streamSurfaceView
 id submenuarrow
 id submit_area
 id tabAll
+id tabGba
 id tabMode
 id tabNes
 id tabSnes
@@ -894,7 +888,6 @@ id topPanel
 id tvCaptureHint
 id tvCleanStatus
 id tvConsoleBadge
-id tvDiscoveryStatus
 id tvEmptyReceived
 id tvGameCounter
 id tvHeapDetail
@@ -913,7 +906,6 @@ id tvServerStatus
 id tvServerUrl
 id tvStorageDetail
 id tvStorageSummary
-id tvStreamHud
 id tvSystemSpecs
 id tvVersionFooter
 id unchecked
@@ -970,7 +962,6 @@ layout abc_tooltip
 layout activity_catalog
 layout activity_controller_settings
 layout activity_game_player
-layout activity_jonalink
 layout activity_main_menu
 layout activity_send_files
 layout activity_splash
@@ -1037,8 +1028,6 @@ string card_info_desc
 string card_info_title
 string card_send_desc
 string card_send_title
-string card_stream_desc
-string card_stream_title
 string menu_header_subtitle
 string search_menu_title
 string splash_subtitle

@@ -1,9 +1,39 @@
 [
   {
+    "archivo_rom": "1548 - DragonBall Z - Supersonic Warriors (U)(Rising Sun).gba",
+    "archivo_img": "1548 - DragonBall Z - Supersonic Warriors (U)(Rising Sun).gba.webp",
+    "consola": "GBA",
+    "titulo_limpio": "DragonBall Z - Supersonic Warriors"
+  },
+  {
     "archivo_rom": "Adventure Island Classic (E) [!].nes",
     "archivo_img": "Adventure Island Classic (E) [!].nes.webp",
     "consola": "NES",
     "titulo_limpio": "Adventure Island Classic"
+  },
+  {
+    "archivo_rom": "Aladdin (Spain).sfc",
+    "archivo_img": "Aladdin (Spain).webp",
+    "consola": "SNES",
+    "titulo_limpio": "Aladdin"
+  },
+  {
+    "archivo_rom": "Beyblade G-Revolution (Europe) (En,De,Es,It).gba",
+    "archivo_img": "Beyblade G-Revolution (Europe) (En,De,Es,It).gba.webp",
+    "consola": "GBA",
+    "titulo_limpio": "Beyblade G-Revolution"
+  },
+  {
+    "archivo_rom": "Castlevania - Aria of Sorrow (Spanish)[Wastor].gba",
+    "archivo_img": "Castlevania - Aria of Sorrow (Spanish)[Wastor].gba.webp",
+    "consola": "GBA",
+    "titulo_limpio": "Castlevania - Aria Of Sorrow"
+  },
+  {
+    "archivo_rom": "Contra (U) [!] (Spanish translation by Wave).nes",
+    "archivo_img": "Contra (U) [!] (Spanish translation by Wave).webp",
+    "consola": "NES",
+    "titulo_limpio": "Contra"
   },
   {
     "archivo_rom": "Doom (USA).sfc",
@@ -12,10 +42,34 @@
     "titulo_limpio": "Doom"
   },
   {
+    "archivo_rom": "Excitebike (JU) [!] (traducido al castellano por Wave).nes",
+    "archivo_img": "Excitebike (JU) [!] (traducido al castellano por Wave).webp",
+    "consola": "NES",
+    "titulo_limpio": "Excitebike"
+  },
+  {
+    "archivo_rom": "Golden Sun (Spain).gba",
+    "archivo_img": "Golden Sun (Spain).gba.webp",
+    "consola": "GBA",
+    "titulo_limpio": "Golden Sun"
+  },
+  {
     "archivo_rom": "Mike Tyson's Punch-Out!! (USA).nes",
     "archivo_img": "Mike Tyson's Punch-Out!! (USA).nes.webp",
     "consola": "NES",
     "titulo_limpio": "Mike Tyson's Punch-Out!!"
+  },
+  {
+    "archivo_rom": "Ninja Gaiden (ES) [!].nes",
+    "archivo_img": "Ninja Gaiden (ES) [!].webp",
+    "consola": "NES",
+    "titulo_limpio": "Ninja Gaiden"
+  },
+  {
+    "archivo_rom": "Pokemon - Edicion Esmeralda (Spain).gba",
+    "archivo_img": "Pokemon - Edicion Esmeralda (Spain).gba.webp",
+    "consola": "GBA",
+    "titulo_limpio": "Pokemon - Edicion Esmeralda"
   },
   {
     "archivo_rom": "Street Fighter II Turbo - Hyper Fighting (USA).sfc",
@@ -52,6 +106,12 @@
     "archivo_img": "Tetris (USA).nes.webp",
     "consola": "NES",
     "titulo_limpio": "Tetris"
+  },
+  {
+    "archivo_rom": "Top Gear (USA) (Spanish translation by Wave).sfc",
+    "archivo_img": "Top Gear (USA) (Spanish translation by Wave).webp",
+    "consola": "SNES",
+    "titulo_limpio": "Top Gear"
   },
   {
     "archivo_rom": "Track & Field (USA).nes",

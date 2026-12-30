@@ -29,6 +29,7 @@ object RomRepository {
 
     private val snesExts = setOf("smc", "sfc", "fig")
     private val nesExts = setOf("nes")
+    private val gbaExts = setOf("gba")
     private val imgExts = listOf("webp", "jpg", "jpeg", "png")
 
     // 5 MB LruCache for RGB_565 cover bitmaps
@@ -90,8 +91,15 @@ object RomRepository {
             }
         }
 
-        extRomsDir.listFiles()?.sortedBy { it.name.lowercase(Locale.US) }?.forEach { f ->
-            if (!f.isFile || f.length() == 0L) return@forEach
+        val extFiles = ArrayList<File>()
+        extRomsDir.listFiles()?.forEach { f ->
+            if (f.isFile) extFiles.add(f)
+            else if (f.isDirectory) {
+                f.listFiles()?.filter { it.isFile }?.let { extFiles.addAll(it) }
+            }
+        }
+        extFiles.sortedBy { it.name.lowercase(Locale.US) }.forEach { f ->
+            if (f.length() == 0L) return@forEach
             val console = detectConsole(f) ?: return@forEach
             val matchImg = extImgMap[f.name.lowercase(Locale.US)]
                 ?: extImgMap[f.nameWithoutExtension.lowercase(Locale.US)]
@@ -151,7 +159,7 @@ object RomRepository {
                     var ze = zis.nextEntry
                     while (ze != null) {
                         val ext = ze.name.substringAfterLast('.', "").lowercase(Locale.US)
-                        if (ext in snesExts || ext in nesExts) {
+                        if (ext in snesExts || ext in nesExts || ext in gbaExts) {
                             return ze.name to zis.readBytes()
                         }
                         ze = zis.nextEntry
@@ -170,6 +178,7 @@ object RomRepository {
         val ext = file.extension.lowercase(Locale.US)
         if (ext in snesExts) return "SNES"
         if (ext in nesExts) return "NES"
+        if (ext in gbaExts) return "GBA"
         if (ext == "zip") {
             return try {
                 ZipInputStream(file.inputStream()).use { zis ->
@@ -178,6 +187,7 @@ object RomRepository {
                         val innerExt = ze.name.substringAfterLast('.', "").lowercase(Locale.US)
                         if (innerExt in snesExts) return "SNES"
                         if (innerExt in nesExts) return "NES"
+                        if (innerExt in gbaExts) return "GBA"
                         ze = zis.nextEntry
                     }
                     null
@@ -191,7 +201,7 @@ object RomRepository {
 
     private fun cleanTitle(name: String): String {
         var stem = name.substringBeforeLast('.')
-        for (ext in listOf(".nes", ".sfc", ".smc", ".fig")) {
+        for (ext in listOf(".nes", ".sfc", ".smc", ".fig", ".gba")) {
             if (stem.lowercase(Locale.US).endsWith(ext)) {
                 stem = stem.dropLast(ext.length)
             }

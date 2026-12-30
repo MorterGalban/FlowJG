@@ -96,7 +96,11 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             return
         }
 
-        val coreLib = if (console == "SNES") "libsnes9x2010.so" else "libquicknes.so"
+        val coreLib = when (console) {
+            "SNES" -> "libsnes9x2010.so"
+            "GBA" -> "libgpsp.so"
+            else -> "libquicknes.so"
+        }
         val ok = NativeLibretro.nativeLoadCoreAndGame(
             coreLib,
             loadedRom.first,

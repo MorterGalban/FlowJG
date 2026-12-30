@@ -229,7 +229,7 @@ class LocalFileServer(
     ): ReceivedFileEntry? {
         val ext = fileName.substringAfterLast('.', "").lowercase()
         val (subFolder, category) = when (ext) {
-            "smc", "sfc", "fig", "nes", "zip" -> "JonaFlow/ROMs" to "ROM"
+            "smc", "sfc", "fig", "nes", "gba", "zip" -> "JonaFlow/ROMs" to "ROM"
             "webp", "jpg", "jpeg", "png" -> "JonaFlow/imgs" to "Portada"
             else -> "JonaFlow" to "Archivo"
         }
@@ -395,7 +395,7 @@ class LocalFileServer(
                 <h1>JonaFlow · Send Files to TV</h1>
                 <p>Sube tus archivos desde el teléfono o PC:</p>
                 <p>
-                  <span class="tag">ROMs</span> (.smc, .sfc, .fig, .nes, .zip) → Download/JonaFlow/ROMs/<br>
+                  <span class="tag">ROMs</span> (.smc, .sfc, .fig, .nes, .gba, .zip) → Download/JonaFlow/ROMs/<br>
                   <span class="tag">Portadas</span> (.webp, .jpg, .png) → Download/JonaFlow/imgs/<br>
                   <span class="tag">Otros</span> (.apk, etc.) → Download/JonaFlow/
                 </p>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.jonaflow.tv"
-    android:versionCode="5"
-    android:versionName="1.4" >
+    android:versionCode="6"
+    android:versionName="1.5.0" >
 
     <uses-sdk
         android:minSdkVersion="23"
@@ -78,10 +78,6 @@
             android:screenOrientation="landscape" />
         <activity
             android:name="com.jonaflow.tv.ui.GamePlayerActivity"
-            android:exported="false"
-            android:screenOrientation="landscape" />
-        <activity
-            android:name="com.jonaflow.tv.ui.JonaLinkActivity"
             android:exported="false"
             android:screenOrientation="landscape" />
 

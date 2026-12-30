@@ -131,7 +131,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="14dp"
-                android:text="Esperando archivos...\nROMs → Download/JonaFlow/ROMs/\nPortadas → Download/JonaFlow/imgs/\nOtros → Download/JonaFlow/"
+                android:text="Esperando archivos...\nROMs (SNES/NES/GBA) → Download/JonaFlow/ROMs/\nPortadas → Download/JonaFlow/imgs/\nOtros → Download/JonaFlow/"
                 android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 

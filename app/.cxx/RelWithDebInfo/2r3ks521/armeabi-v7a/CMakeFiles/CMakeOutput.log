@@ -266,3 +266,8 @@ Parsed CXX implicit link information from above output:
   implicit fwks: []
 
 
+Checking whether the ASM compiler is Clang using "--version" matched "(clang version)":
+Android (11349228, based on r487747e) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/roblox guanipa/AppData/Local/Android/Sdk/ndk/26.3.11579264/toolchains/llvm/prebuilt/windows-x86_64/bin

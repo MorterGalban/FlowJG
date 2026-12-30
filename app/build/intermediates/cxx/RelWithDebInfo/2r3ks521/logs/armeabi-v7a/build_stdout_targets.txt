@@ -1,2 +1,35 @@
 ninja: Entering directory `C:\Users\roblox guanipa\Desktop\FlowJG\app\.cxx\RelWithDebInfo\2r3ks521\armeabi-v7a'
-ninja: no work to do.
+[1/34] Building ASM object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/bios_data.S.o
+[2/34] Building ASM object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/arm/arm_stub.S.o
+[3/34] Linking C shared library "C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\cxx\RelWithDebInfo\2r3ks521\obj\armeabi-v7a\libquicknes.so"
+[4/34] Linking C shared library "C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\cxx\RelWithDebInfo\2r3ks521\obj\armeabi-v7a\libsnes9x2010.so"
+[5/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/link_sio.c.o
+[6/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/main.c.o
+[7/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/savestate.c.o
+[8/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/input.c.o
+[9/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/compat/compat_posix_string.c.o
+[10/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/gba_cc_lut.c.o
+[11/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/link_bus.c.o
+[12/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/gba_memory.c.o
+[13/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/memmap.c.o
+[14/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/gbp.c.o
+[15/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/cheats.c.o
+[16/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/serial_proto.c.o
+[17/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/serial.c.o
+[18/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro.c.o
+[19/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/compat/compat_strl.c.o
+[20/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/streams/file_stream.c.o
+[21/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/file/file_path_io.c.o
+[22/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/encodings/encoding_utf.c.o
+[23/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/rfu.c.o
+[24/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/compat/fopen_utf8.c.o
+[25/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/file/file_path.c.o
+[26/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/sound.c.o
+[27/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/time/rtime.c.o
+[28/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/string/stdstring.c.o
+[29/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/libretro/libretro-common/vfs/vfs_implementation.c.o
+[30/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/cpu.c.o
+[31/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/video.c.o
+[32/34] Building C object CMakeFiles/gpsp.dir/C_/Users/roblox_guanipa/Desktop/FlowJG/third_party/gpsp-master/cpu_threaded.c.o
+[33/34] Linking C shared library "C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\cxx\RelWithDebInfo\2r3ks521\obj\armeabi-v7a\libgpsp.so"
+[34/34] Linking CXX shared library "C:\Users\roblox guanipa\Desktop\FlowJG\app\build\intermediates\cxx\RelWithDebInfo\2r3ks521\obj\armeabi-v7a\libjonaflow_jni.so"
