@@ -146,6 +146,48 @@ object RomRepository {
         return bmp
     }
 
+    /**
+     * Streams ROM (or extracts from .zip) into a real file in cacheDir so cores with
+     * need_fullpath=true (like gpSP) can open it directly without exhausting the 96 MB Java heap.
+     */
+    fun prepareRomFile(context: Context, entry: RomEntry): File? {
+        return try {
+            val cacheRomsDir = File(context.cacheDir, "active_rom").apply { mkdirs() }
+            cacheRomsDir.listFiles()?.forEach { it.delete() }
+
+            val inputStream = if (entry.isAsset) {
+                context.assets.open("roms/${entry.romFileName}")
+            } else {
+                File(entry.externalRomPath ?: return null).inputStream()
+            }
+
+            inputStream.use { rawIn ->
+                if (entry.romFileName.lowercase(Locale.US).endsWith(".zip")) {
+                    ZipInputStream(rawIn).use { zis ->
+                        var ze = zis.nextEntry
+                        while (ze != null) {
+                            val ext = ze.name.substringAfterLast('.', "").lowercase(Locale.US)
+                            if (ext in snesExts || ext in nesExts || ext in gbaExts) {
+                                val outFile = File(cacheRomsDir, "rom.$ext")
+                                outFile.outputStream().use { zis.copyTo(it, 16384) }
+                                return outFile
+                            }
+                            ze = zis.nextEntry
+                        }
+                    }
+                    null
+                } else {
+                    val ext = entry.romFileName.substringAfterLast('.', "bin").lowercase(Locale.US)
+                    val outFile = File(cacheRomsDir, "rom.$ext")
+                    outFile.outputStream().use { rawIn.copyTo(it, 16384) }
+                    outFile
+                }
+            }
+        } catch (_: Exception) {
+            null
+        }
+    }
+
     fun readRomBytes(context: Context, entry: RomEntry): Pair<String, ByteArray>? {
         return try {
             val rawBytes = if (entry.isAsset) {

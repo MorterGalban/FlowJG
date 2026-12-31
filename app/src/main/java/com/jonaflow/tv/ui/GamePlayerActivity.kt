@@ -3,6 +3,7 @@ package com.jonaflow.tv.ui
 import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioTrack
+import android.os.Build
 import android.os.Bundle
 import android.view.InputDevice
 import android.view.KeyEvent
@@ -22,6 +23,7 @@ import com.jonaflow.tv.emu.RomEntry
 import com.jonaflow.tv.emu.RomRepository
 import java.io.File
 import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.locks.LockSupport
 
 class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
@@ -45,9 +47,17 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
     private var audioTrack: AudioTrack? = null
 
     private var keyMap: Map<EmuButton, Int> = emptyMap()
-    private var keyMask = 0
-    private var stickMask = 0
+
+    // Player 1 & Player 2 controller tracking by deviceId
+    private var p1DeviceId: Int? = null
+    private var p2DeviceId: Int? = null
+    @Volatile private var p1KeyMask = 0
+    @Volatile private var p1StickMask = 0
+    @Volatile private var p2KeyMask = 0
+    @Volatile private var p2StickMask = 0
+
     private var stateFile: File? = null
+    private var tempRomFile: File? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -89,24 +99,33 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             externalImgPath = null
         )
 
-        val loadedRom = RomRepository.readRomBytes(this, entry)
-        if (loadedRom == null) {
-            Toast.makeText(this, "Error leyendo la ROM", Toast.LENGTH_LONG).show()
-            finish()
-            return
-        }
-
         val coreLib = when (console) {
             "SNES" -> "libsnes9x2010.so"
             "GBA" -> "libgpsp.so"
             else -> "libquicknes.so"
         }
-        val ok = NativeLibretro.nativeLoadCoreAndGame(
-            coreLib,
-            loadedRom.first,
-            loadedRom.second,
-            saveDir.absolutePath
-        )
+
+        // For GBA (gpSP need_fullpath=true) stream to a real file on disk and pass null bytes
+        // to avoid holding 16 MB in the 96 MB Java heap.
+        val ok = if (console == "GBA") {
+            val romFile = RomRepository.prepareRomFile(this, entry)
+            if (romFile == null) {
+                Toast.makeText(this, "Error preparando ROM GBA", Toast.LENGTH_LONG).show()
+                finish()
+                return
+            }
+            tempRomFile = romFile
+            NativeLibretro.nativeLoadCoreAndGame(coreLib, romFile.absolutePath, null, saveDir.absolutePath)
+        } else {
+            val loadedRom = RomRepository.readRomBytes(this, entry)
+            if (loadedRom == null) {
+                Toast.makeText(this, "Error leyendo la ROM", Toast.LENGTH_LONG).show()
+                finish()
+                return
+            }
+            NativeLibretro.nativeLoadCoreAndGame(coreLib, loadedRom.first, loadedRom.second, saveDir.absolutePath)
+        }
+
         if (!ok) {
             Toast.makeText(this, "Error iniciando núcleo $coreLib", Toast.LENGTH_LONG).show()
             finish()
@@ -145,9 +164,9 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             sampleRate,
             AudioFormat.CHANNEL_OUT_STEREO,
             AudioFormat.ENCODING_PCM_16BIT
-        ).coerceAtLeast(4096)
+        ).coerceAtLeast(2048)
 
-        audioTrack = AudioTrack.Builder()
+        val builder = AudioTrack.Builder()
             .setAudioAttributes(
                 AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_GAME)
@@ -161,10 +180,14 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
                     .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO)
                     .build()
             )
-            .setBufferSizeInBytes(minBuf * 2)
+            .setBufferSizeInBytes(minBuf)
             .setTransferMode(AudioTrack.MODE_STREAM)
-            .build()
-            .apply { play() }
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            builder.setPerformanceMode(AudioTrack.PERFORMANCE_MODE_LOW_LATENCY)
+        }
+
+        audioTrack = builder.build().apply { play() }
     }
 
     private fun startEmulationLoop() {
@@ -177,16 +200,12 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             var nextFrame = System.nanoTime()
             while (running.get()) {
                 if (paused.get()) {
-                    try {
-                        Thread.sleep(30L)
-                    } catch (_: InterruptedException) {
-                        break
-                    }
+                    LockSupport.parkNanos(25_000_000L)
                     nextFrame = System.nanoTime()
                     continue
                 }
 
-                NativeLibretro.nativeSetInputMask(keyMask or stickMask)
+                pushInputMasks()
                 val samples = NativeLibretro.nativeStepFrame()
                 if (samples != null && samples.isNotEmpty()) {
                     audioTrack?.write(samples, 0, samples.size, AudioTrack.WRITE_NON_BLOCKING)
@@ -194,12 +213,8 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
                 nextFrame += frameNanos
                 val sleepNs = nextFrame - System.nanoTime()
-                if (sleepNs > 1_000_000L) {
-                    try {
-                        Thread.sleep(sleepNs / 1_000_000L)
-                    } catch (_: InterruptedException) {
-                        break
-                    }
+                if (sleepNs > 200_000L) {
+                    LockSupport.parkNanos(sleepNs)
                 } else if (sleepNs < -frameNanos * 3) {
                     nextFrame = System.nanoTime()
                 }
@@ -208,6 +223,32 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             priority = Thread.MAX_PRIORITY
             start()
         }
+    }
+
+    private fun pushInputMasks() {
+        NativeLibretro.nativeSetInputMasks(p1KeyMask or p1StickMask, p2KeyMask or p2StickMask)
+    }
+
+    private fun resolvePlayerPort(deviceId: Int, source: Int): Int {
+        val isGamepad = (source and InputDevice.SOURCE_GAMEPAD) == InputDevice.SOURCE_GAMEPAD ||
+            (source and InputDevice.SOURCE_JOYSTICK) == InputDevice.SOURCE_JOYSTICK
+        if (!isGamepad) return 0
+
+        if (p1DeviceId == null) {
+            p1DeviceId = deviceId
+            return 0
+        }
+        if (p1DeviceId == deviceId) return 0
+
+        if (p2DeviceId == null) {
+            p2DeviceId = deviceId
+            runOnUiThread {
+                Toast.makeText(this, "Mando 2 (J2) detectado", Toast.LENGTH_SHORT).show()
+            }
+            return 1
+        }
+        if (p2DeviceId == deviceId) return 1
+        return 0
     }
 
     private fun setPaused(pause: Boolean) {
@@ -223,7 +264,6 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
         val isDown = event.action == KeyEvent.ACTION_DOWN
         val isUp = event.action == KeyEvent.ACTION_UP
 
-        // Pause menu triggers: mapped PAUSE_MENU, BACK, or START+SELECT
         val pauseKey = keyMap[EmuButton.PAUSE_MENU]
         if (isDown && event.repeatCount == 0 && (code == pauseKey || code == KeyEvent.KEYCODE_BACK)) {
             setPaused(!paused.get())
@@ -234,26 +274,34 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             return super.dispatchKeyEvent(event)
         }
 
+        val port = resolvePlayerPort(event.deviceId, event.source)
+        var mask = if (port == 0) p1KeyMask else p2KeyMask
         var matched = false
+
         for ((btn, mappedCode) in keyMap) {
             val bit = btn.retroBit ?: continue
             if (code == mappedCode) {
                 matched = true
-                if (isDown) keyMask = keyMask or (1 shl bit)
-                else if (isUp) keyMask = keyMask and (1 shl bit).inv()
+                if (isDown) mask = mask or (1 shl bit)
+                else if (isUp) mask = mask and (1 shl bit).inv()
             }
         }
 
-        // Check Start + Select combo
-        val startBit = EmuButton.START.retroBit!!
-        val selectBit = EmuButton.SELECT.retroBit!!
-        if (isDown && ((keyMask and (1 shl startBit)) != 0) && ((keyMask and (1 shl selectBit)) != 0)) {
-            keyMask = 0
-            setPaused(true)
+        if (matched) {
+            if (port == 0) p1KeyMask = mask else p2KeyMask = mask
+            pushInputMasks()
+
+            val startBit = EmuButton.START.retroBit!!
+            val selectBit = EmuButton.SELECT.retroBit!!
+            if (isDown && ((mask and (1 shl startBit)) != 0) && ((mask and (1 shl selectBit)) != 0)) {
+                p1KeyMask = 0
+                p2KeyMask = 0
+                pushInputMasks()
+                setPaused(true)
+            }
             return true
         }
-
-        return if (matched) true else super.dispatchKeyEvent(event)
+        return super.dispatchKeyEvent(event)
     }
 
     override fun onGenericMotionEvent(event: MotionEvent): Boolean {
@@ -261,6 +309,7 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
         if ((event.source and InputDevice.SOURCE_JOYSTICK) == InputDevice.SOURCE_JOYSTICK &&
             event.action == MotionEvent.ACTION_MOVE
         ) {
+            val port = resolvePlayerPort(event.deviceId, event.source)
             val x = event.getAxisValue(MotionEvent.AXIS_X)
             val y = event.getAxisValue(MotionEvent.AXIS_Y)
             val hatX = event.getAxisValue(MotionEvent.AXIS_HAT_X)
@@ -271,7 +320,9 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
             if (x > 0.4f || hatX > 0.5f) mask = mask or (1 shl EmuButton.RIGHT.retroBit!!)
             if (y < -0.4f || hatY < -0.5f) mask = mask or (1 shl EmuButton.UP.retroBit!!)
             if (y > 0.4f || hatY > 0.5f) mask = mask or (1 shl EmuButton.DOWN.retroBit!!)
-            stickMask = mask
+
+            if (port == 0) p1StickMask = mask else p2StickMask = mask
+            pushInputMasks()
             return true
         }
         return super.onGenericMotionEvent(event)
@@ -312,6 +363,8 @@ class GamePlayerActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
         NativeLibretro.nativeSetSurface(null)
         NativeLibretro.nativeUnload()
+        tempRomFile?.delete()
+        tempRomFile = null
         super.onDestroy()
     }
 }

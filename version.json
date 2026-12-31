@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.0",
+  "versionCode": 7,
+  "versionName": "1.6.0",
   "apkFile": "JonaFlow.apk",
   "apkUrl": "https://github.com/MorterGalban/FlowJG/releases/download/latest/JonaFlow.apk",
-  "changelog": "Añadido emulador GBA ligero (gpSP), soporte .gba en catálogo y Send Files to TV, y renovación visual One Piece Dark Neon."
+  "changelog": "Corregido emulador GBA (gpSP), soporte para 2 mandos independientes (J1/J2) y menor latencia de audio y video."
 }

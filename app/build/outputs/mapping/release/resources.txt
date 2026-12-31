@@ -235,6 +235,7 @@ c
 RESULT_PARSE_EXCEPTION
 tabGba
 truncated
+rom.
 kotlin.String
 SNES
 r
@@ -585,6 +586,7 @@ versionCode
 androidx.lifecycle.savedstate.vm.tag
 WindowInsetsCompat
 android.intent.action.PROCESS_TEXT
+1.6.0
 mAttachInfo
 mIsChildViewEnabled
 classes.dex
@@ -674,6 +676,7 @@ title
 androidx.view.accessibility.Accessibi...
 content
 timeout
+active_rom
 duration
 kotlin.collections.Map
 ListPopupWindow
@@ -695,6 +698,7 @@ ACTION_MOVE_WINDOW
 strokeMiterLimit
 android.support.text.emoji.emojiCompa...
 .fig
+bin
 viewportHeight
 android.support.FILE_PROVIDER_PATHS
 clipboard
@@ -970,7 +974,6 @@ RESULT_UNSUPPORTED_ART_VERSION
 webp
 archivo.bin
 Izquierda
-1.5.0
 ActivityRecreator
 kotlin.collections.Iterable
 DATA

@@ -10,12 +10,12 @@ object NativeLibretro {
     external fun nativeLoadCoreAndGame(
         coreLibName: String,
         romPath: String,
-        romBytes: ByteArray,
+        romBytes: ByteArray?,
         saveDir: String
     ): Boolean
 
     external fun nativeSetSurface(surface: Surface?)
-    external fun nativeSetInputMask(mask: Int)
+    external fun nativeSetInputMasks(p1Mask: Int, p2Mask: Int)
     external fun nativeStepFrame(): ShortArray?
     external fun nativeGetSampleRate(): Double
     external fun nativeGetFps(): Double

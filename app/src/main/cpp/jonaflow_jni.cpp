@@ -3,6 +3,7 @@
 #include <android/native_window.h>
 #include <android/native_window_jni.h>
 #include <dlfcn.h>
+#include <atomic>
 #include <cstdint>
 #include <cstring>
 #include <vector>
@@ -43,7 +44,7 @@ struct CoreApi {
 CoreApi g_core;
 std::mutex g_mutex;
 ANativeWindow* g_window = nullptr;
-uint16_t g_input_mask = 0;
+std::atomic<uint16_t> g_input_masks[2] = {0, 0};
 int g_pixel_format = RETRO_PIXEL_FORMAT_RGB565;
 double g_fps = 60.0;
 double g_sample_rate = 32040.0;
@@ -51,9 +52,7 @@ std::string g_save_dir;
 std::string g_system_dir;
 bool g_game_loaded = false;
 
-// Audio ring/frame buffer collected per retro_run()
 std::vector<int16_t> g_audio_frame;
-// Temporary ROM buffer if needed by core
 std::vector<uint8_t> g_rom_buffer;
 
 void retro_log_cb(enum retro_log_level level, const char* fmt, ...) {
@@ -92,6 +91,8 @@ bool retro_env_cb(unsigned cmd, void* data) {
             *static_cast<bool*>(data) = true;
             return true;
         }
+        case RETRO_ENVIRONMENT_GET_INPUT_BITMASKS:
+            return true;
         case RETRO_ENVIRONMENT_SET_INPUT_DESCRIPTORS:
         case RETRO_ENVIRONMENT_SET_VARIABLES:
         case RETRO_ENVIRONMENT_SET_SUPPORT_ACHIEVEMENTS:
@@ -184,8 +185,15 @@ size_t retro_audio_batch_cb(const int16_t* data, size_t frames) {
 void retro_input_poll_cb() {}
 
 int16_t retro_input_state_cb(unsigned port, unsigned device, unsigned index, unsigned id) {
-    if (port != 0 || device != RETRO_DEVICE_JOYPAD || index != 0 || id >= 16) return 0;
-    return (g_input_mask & (1u << id)) ? 1 : 0;
+    if (port >= 2 || device != RETRO_DEVICE_JOYPAD || index != 0) return 0;
+    uint16_t mask = g_input_masks[port].load(std::memory_order_relaxed);
+    if (id == RETRO_DEVICE_ID_JOYPAD_MASK) {
+        return static_cast<int16_t>(mask);
+    }
+    if (id < 16) {
+        return (mask & (1u << id)) ? 1 : 0;
+    }
+    return 0;
 }
 
 template <typename T>
@@ -210,6 +218,8 @@ void unload_core_locked() {
     }
     g_core = CoreApi{};
     g_game_loaded = false;
+    g_input_masks[0].store(0, std::memory_order_relaxed);
+    g_input_masks[1].store(0, std::memory_order_relaxed);
     std::vector<uint8_t>().swap(g_rom_buffer);
     std::vector<int16_t>().swap(g_audio_frame);
 }
@@ -278,15 +288,20 @@ Java_com_jonaflow_tv_emu_NativeLibretro_nativeLoadCoreAndGame(
     g_core.retro_set_input_state(retro_input_state_cb);
     g_core.retro_init();
 
-    jsize len = env->GetArrayLength(jRomBytes);
-    g_rom_buffer.resize(static_cast<size_t>(len));
-    env->GetByteArrayRegion(jRomBytes, 0, len, reinterpret_cast<jbyte*>(g_rom_buffer.data()));
-
     struct retro_game_info game{};
     game.path = romPath;
-    game.data = g_rom_buffer.data();
-    game.size = g_rom_buffer.size();
     game.meta = nullptr;
+
+    if (jRomBytes != nullptr) {
+        jsize len = env->GetArrayLength(jRomBytes);
+        g_rom_buffer.resize(static_cast<size_t>(len));
+        env->GetByteArrayRegion(jRomBytes, 0, len, reinterpret_cast<jbyte*>(g_rom_buffer.data()));
+        game.data = g_rom_buffer.data();
+        game.size = g_rom_buffer.size();
+    } else {
+        game.data = nullptr;
+        game.size = 0;
+    }
 
     g_game_loaded = g_core.retro_load_game(&game);
     if (g_game_loaded) {
@@ -319,8 +334,9 @@ Java_com_jonaflow_tv_emu_NativeLibretro_nativeSetSurface(JNIEnv* env, jobject, j
 }
 
 JNIEXPORT void JNICALL
-Java_com_jonaflow_tv_emu_NativeLibretro_nativeSetInputMask(JNIEnv*, jobject, jint mask) {
-    g_input_mask = static_cast<uint16_t>(mask & 0xFFFF);
+Java_com_jonaflow_tv_emu_NativeLibretro_nativeSetInputMasks(JNIEnv*, jobject, jint p1Mask, jint p2Mask) {
+    g_input_masks[0].store(static_cast<uint16_t>(p1Mask & 0xFFFF), std::memory_order_relaxed);
+    g_input_masks[1].store(static_cast<uint16_t>(p2Mask & 0xFFFF), std::memory_order_relaxed);
 }
 
 JNIEXPORT jshortArray JNICALL

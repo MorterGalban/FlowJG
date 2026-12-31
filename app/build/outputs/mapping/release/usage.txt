@@ -17606,6 +17606,8 @@ kotlin.internal.jdk7.JDK7PlatformImplementations$ReflectSdkVersion:
     public static final kotlin.internal.jdk7.JDK7PlatformImplementations$ReflectSdkVersion INSTANCE
 kotlin.internal.jdk7.JDK7PlatformImplementations
 kotlin.internal.jdk8.JDK8PlatformImplementations
+kotlin.io.ByteStreamsKt:
+    public static synthetic void copyTo$default(java.io.InputStream,java.io.ByteArrayOutputStream)
 kotlin.io.FilesKt:
     public static java.lang.String getExtension(java.io.File)
 kotlin.io.FilesKt__FileReadWriteKt$readLines$1:

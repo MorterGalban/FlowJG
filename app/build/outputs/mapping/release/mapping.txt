@@ -3,8 +3,8 @@
 # min_api: 23
 # common_typos_disable
 # {"id":"com.android.tools.r8.mapping","version":"2.2"}
-# pg_map_id: 3dbd71b
-# pg_map_hash: SHA-256 3dbd71bfb498734a5602ceff57ae73c5212ecf45b51733ea59f7085b359f22aa
+# pg_map_id: c294820
+# pg_map_hash: SHA-256 c29482035d78fafa4a2f70d347ca64b5c9ba3cd7bfabeea4b4636a2eaf0a98c9
 android.app.AppComponentFactory -> android.app.AppComponentFactory:
 # {"id":"com.android.tools.r8.synthesized"}
     void <clinit>() -> <clinit>
@@ -277,84 +277,84 @@ androidx.activity.ComponentActivity$$ExternalSyntheticLambda0 -> androidx.activi
       # {"id":"com.android.tools.r8.synthesized"}
     1:1:void <init>(int,java.lang.Object):0:0 -> <init>
       # {"id":"com.android.tools.r8.synthesized"}
-    48:56:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0:0 -> run
-    48:56:void run():0 -> run
+    56:64:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0:0 -> run
+    56:64:void run():0 -> run
       # {"id":"com.android.tools.r8.synthesized"}
-    57:69:void androidx.lifecycle.ProcessLifecycleOwner.dispatchPauseIfNeeded$lifecycle_process_release():0:0 -> run
-    57:69:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0 -> run
-    57:69:void run():0 -> run
-    70:85:void androidx.lifecycle.ProcessLifecycleOwner.dispatchStopIfNeeded$lifecycle_process_release():0:0 -> run
-    70:85:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0 -> run
-    70:85:void run():0 -> run
-    86:89:void run():0:0 -> run
-    90:109:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    90:109:void run():0 -> run
-    110:114:int androidx.core.provider.FontsContractCompat$FontInfo.getResultCode():0:0 -> run
-    110:114:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    65:77:void androidx.lifecycle.ProcessLifecycleOwner.dispatchPauseIfNeeded$lifecycle_process_release():0:0 -> run
+    65:77:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0 -> run
+    65:77:void run():0 -> run
+    78:93:void androidx.lifecycle.ProcessLifecycleOwner.dispatchStopIfNeeded$lifecycle_process_release():0:0 -> run
+    78:93:void androidx.lifecycle.ProcessLifecycleOwner.delayedPauseRunnable$lambda$0(androidx.lifecycle.ProcessLifecycleOwner):0 -> run
+    78:93:void run():0 -> run
+    94:97:void run():0:0 -> run
+    98:117:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    98:117:void run():0 -> run
+    118:122:int androidx.core.provider.FontsContractCompat$FontInfo.getResultCode():0:0 -> run
+    118:122:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
       # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
-    110:114:void run():0 -> run
-    115:131:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    115:131:void run():0 -> run
-    132:134:void androidx.core.os.TraceCompat.beginSection(java.lang.String):0:0 -> run
-    132:134:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    132:134:void run():0 -> run
-    135:141:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    135:141:void run():0 -> run
-    142:145:android.graphics.Typeface androidx.emoji2.text.FontRequestEmojiCompatConfig$FontProviderHelper.buildTypeface(android.content.Context,androidx.core.provider.FontsContractCompat$FontInfo):0:0 -> run
-    142:145:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    142:145:void run():0 -> run
-    146:151:android.graphics.Typeface androidx.core.graphics.TypefaceCompat.createFromFontInfo(android.content.Context,android.os.CancellationSignal,androidx.core.provider.FontsContractCompat$FontInfo[],int):0:0 -> run
-    146:151:android.graphics.Typeface androidx.core.provider.FontsContractCompat.buildTypeface(android.content.Context,android.os.CancellationSignal,androidx.core.provider.FontsContractCompat$FontInfo[]):0 -> run
-    146:151:android.graphics.Typeface androidx.emoji2.text.FontRequestEmojiCompatConfig$FontProviderHelper.buildTypeface(android.content.Context,androidx.core.provider.FontsContractCompat$FontInfo):0 -> run
-    146:151:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    146:151:void run():0 -> run
-    152:153:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    152:153:void run():0 -> run
-    154:155:android.net.Uri androidx.core.provider.FontsContractCompat$FontInfo.getUri():0:0 -> run
-    154:155:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    154:155:void run():0 -> run
-    156:163:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    156:163:void run():0 -> run
-    164:165:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
-    164:165:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    164:165:void run():0 -> run
-    166:168:void androidx.core.os.TraceCompat.beginSection(java.lang.String):0:0 -> run
-    166:168:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
-    166:168:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    166:168:void run():0 -> run
-    169:177:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
-    169:177:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    169:177:void run():0 -> run
-    178:180:void androidx.core.os.TraceCompat.endSection():0:0 -> run
-    178:180:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
-    178:180:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    178:180:void run():0 -> run
-    181:183:void androidx.core.os.TraceCompat.endSection():0:0 -> run
-    181:183:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    181:183:void run():0 -> run
-    184:204:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    184:204:void run():0 -> run
-    205:206:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
-    205:206:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    205:206:void run():0 -> run
-    207:209:void androidx.core.os.TraceCompat.endSection():0:0 -> run
-    207:209:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
-    207:209:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    207:209:void run():0 -> run
-    210:210:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
-    210:210:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    210:210:void run():0 -> run
-    211:221:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    211:221:void run():0 -> run
-    222:224:void androidx.core.os.TraceCompat.endSection():0:0 -> run
-    222:224:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
-    222:224:void run():0 -> run
-    225:270:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
-    225:270:void run():0 -> run
-    271:278:void run():0:0 -> run
-    279:293:void androidx.activity.ComponentActivity$ReportFullyDrawnExecutorApi16Impl.lambda$execute$0():0:0 -> run
-    279:293:void run():0 -> run
-    294:302:void run():0:0 -> run
+    118:122:void run():0 -> run
+    123:139:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    123:139:void run():0 -> run
+    140:142:void androidx.core.os.TraceCompat.beginSection(java.lang.String):0:0 -> run
+    140:142:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    140:142:void run():0 -> run
+    143:149:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    143:149:void run():0 -> run
+    150:153:android.graphics.Typeface androidx.emoji2.text.FontRequestEmojiCompatConfig$FontProviderHelper.buildTypeface(android.content.Context,androidx.core.provider.FontsContractCompat$FontInfo):0:0 -> run
+    150:153:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    150:153:void run():0 -> run
+    154:159:android.graphics.Typeface androidx.core.graphics.TypefaceCompat.createFromFontInfo(android.content.Context,android.os.CancellationSignal,androidx.core.provider.FontsContractCompat$FontInfo[],int):0:0 -> run
+    154:159:android.graphics.Typeface androidx.core.provider.FontsContractCompat.buildTypeface(android.content.Context,android.os.CancellationSignal,androidx.core.provider.FontsContractCompat$FontInfo[]):0 -> run
+    154:159:android.graphics.Typeface androidx.emoji2.text.FontRequestEmojiCompatConfig$FontProviderHelper.buildTypeface(android.content.Context,androidx.core.provider.FontsContractCompat$FontInfo):0 -> run
+    154:159:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    154:159:void run():0 -> run
+    160:161:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    160:161:void run():0 -> run
+    162:163:android.net.Uri androidx.core.provider.FontsContractCompat$FontInfo.getUri():0:0 -> run
+    162:163:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    162:163:void run():0 -> run
+    164:171:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    164:171:void run():0 -> run
+    172:173:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
+    172:173:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    172:173:void run():0 -> run
+    174:176:void androidx.core.os.TraceCompat.beginSection(java.lang.String):0:0 -> run
+    174:176:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
+    174:176:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    174:176:void run():0 -> run
+    177:185:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
+    177:185:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    177:185:void run():0 -> run
+    186:188:void androidx.core.os.TraceCompat.endSection():0:0 -> run
+    186:188:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
+    186:188:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    186:188:void run():0 -> run
+    189:191:void androidx.core.os.TraceCompat.endSection():0:0 -> run
+    189:191:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    189:191:void run():0 -> run
+    192:212:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    192:212:void run():0 -> run
+    213:214:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
+    213:214:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    213:214:void run():0 -> run
+    215:217:void androidx.core.os.TraceCompat.endSection():0:0 -> run
+    215:217:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0 -> run
+    215:217:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    215:217:void run():0 -> run
+    218:218:androidx.emoji2.text.MetadataRepo androidx.emoji2.text.MetadataRepo.create(android.graphics.Typeface,java.nio.ByteBuffer):0:0 -> run
+    218:218:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    218:218:void run():0 -> run
+    219:229:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    219:229:void run():0 -> run
+    230:232:void androidx.core.os.TraceCompat.endSection():0:0 -> run
+    230:232:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0 -> run
+    230:232:void run():0 -> run
+    233:278:void androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader.createMetadata():0:0 -> run
+    233:278:void run():0 -> run
+    279:286:void run():0:0 -> run
+    287:301:void androidx.activity.ComponentActivity$ReportFullyDrawnExecutorApi16Impl.lambda$execute$0():0:0 -> run
+    287:301:void run():0 -> run
+    302:310:void run():0:0 -> run
 androidx.activity.ComponentActivity$$ExternalSyntheticLambda1 -> androidx.activity.c:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
@@ -13947,7 +13947,9 @@ androidx.core.view.KeyEventDispatcher -> A.n:
     186:207:androidx.emoji2.text.flatbuffer.MetadataList androidx.emoji2.text.MetadataListReader.read(java.nio.ByteBuffer):0 -> D
     208:219:androidx.emoji2.text.MetadataListReader$OffsetInfo androidx.emoji2.text.MetadataListReader.findOffsetInfo(androidx.emoji2.text.MetadataListReader$OpenTypeReader):0:0 -> D
     208:219:androidx.emoji2.text.flatbuffer.MetadataList androidx.emoji2.text.MetadataListReader.read(java.nio.ByteBuffer):0 -> D
-    1:28:byte[] kotlin.io.ByteStreamsKt.readBytes(java.io.InputStream):0:0 -> E
+    16:18:long kotlin.io.ByteStreamsKt.copyTo$default(java.io.InputStream,java.io.OutputStream,int,int,java.lang.Object):0:0 -> E
+    16:18:byte[] kotlin.io.ByteStreamsKt.readBytes(java.io.InputStream):0 -> E
+    19:28:byte[] kotlin.io.ByteStreamsKt.readBytes(java.io.InputStream):0:0 -> E
     8:20:long kotlin.io.TextStreamsKt.copyTo(java.io.Reader,java.io.Writer,int):0:0 -> F
     8:20:long kotlin.io.TextStreamsKt.copyTo$default(java.io.Reader,java.io.Writer,int,int,java.lang.Object):0 -> F
     8:20:java.lang.String kotlin.io.TextStreamsKt.readText(java.io.Reader):0 -> F
@@ -14019,9 +14021,7 @@ androidx.core.view.KeyEventDispatcher -> A.n:
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;ZZ)I"}
     1:61:int androidx.recyclerview.widget.ScrollbarHelper.computeScrollRange(androidx.recyclerview.widget.RecyclerView$State,androidx.recyclerview.widget.OrientationHelper,android.view.View,android.view.View,androidx.recyclerview.widget.RecyclerView$LayoutManager,boolean):0:0 -> j
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroidx/recyclerview/widget/d0;Landroidx/emoji2/text/g;Landroid/view/View;Landroid/view/View;Landroidx/recyclerview/widget/Q;Z)I"}
-    3:16:long kotlin.io.ByteStreamsKt.copyTo(java.io.InputStream,java.io.OutputStream,int):0:0 -> k
-    3:16:long kotlin.io.ByteStreamsKt.copyTo$default(java.io.InputStream,java.io.OutputStream,int,int,java.lang.Object):0 -> k
-      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/InputStream;Ljava/io/ByteArrayOutputStream;)V"}
+    1:22:long kotlin.io.ByteStreamsKt.copyTo(java.io.InputStream,java.io.OutputStream,int):0:0 -> k
     1:10:androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigHelper androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory.getHelperForApi():0:0 -> l
     1:10:void androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigFactory.<init>(androidx.emoji2.text.DefaultEmojiCompatConfig$DefaultEmojiCompatConfigHelper):0 -> l
     1:10:androidx.emoji2.text.FontRequestEmojiCompatConfig androidx.emoji2.text.DefaultEmojiCompatConfig.create(android.content.Context):0 -> l
@@ -15625,6 +15625,8 @@ androidx.core.view.accessibility.AccessibilityNodeInfoCompat$AccessibilityAction
     1:1:java.lang.String B.AccessibilityNodeInfoCompat$AccessibilityActionCompat$$ExternalSyntheticApiModelOutline9.m(android.text.TextPaint):0:0 -> c
       # {"id":"com.android.tools.r8.synthesized"}
     1:1:void B.AccessibilityNodeInfoCompat$AccessibilityActionCompat$$ExternalSyntheticApiModelOutline9.m(android.content.res.Configuration,int):0:0 -> d
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void B.AccessibilityNodeInfoCompat$AccessibilityActionCompat$$ExternalSyntheticApiModelOutline9.m(android.media.AudioTrack$Builder):0:0 -> e
       # {"id":"com.android.tools.r8.synthesized"}
 androidx.core.view.accessibility.AccessibilityNodeInfoCompat$Api30Impl -> B.g:
 # {"id":"sourceFile","fileName":"AccessibilityNodeInfoCompat.java"}
@@ -28722,6 +28724,10 @@ com.jonaflow.tv.emu.RomRepository -> com.jonaflow.tv.emu.RomRepository:
     330:351:java.lang.String kotlin.text.StringsKt__StringsKt.removeSuffix(java.lang.String,java.lang.CharSequence):0:0 -> loadCatalog
     330:351:java.util.List loadCatalog(android.content.Context):0 -> loadCatalog
     352:596:java.util.List loadCatalog(android.content.Context):0:0 -> loadCatalog
+    123:128:boolean kotlin.text.StringsKt__StringsJVMKt.endsWith(java.lang.String,java.lang.String,boolean):0:0 -> prepareRomFile
+    123:128:boolean kotlin.text.StringsKt__StringsJVMKt.endsWith$default(java.lang.String,java.lang.String,boolean,int,java.lang.Object):0 -> prepareRomFile
+    123:128:java.io.File prepareRomFile(android.content.Context,com.jonaflow.tv.emu.RomEntry):0 -> prepareRomFile
+    129:324:java.io.File prepareRomFile(android.content.Context,com.jonaflow.tv.emu.RomEntry):0:0 -> prepareRomFile
     100:105:boolean kotlin.text.StringsKt__StringsJVMKt.endsWith(java.lang.String,java.lang.String,boolean):0:0 -> readRomBytes
     100:105:boolean kotlin.text.StringsKt__StringsJVMKt.endsWith$default(java.lang.String,java.lang.String,boolean,int,java.lang.Object):0 -> readRomBytes
     100:105:kotlin.Pair readRomBytes(android.content.Context,com.jonaflow.tv.emu.RomEntry):0 -> readRomBytes
@@ -29426,28 +29432,33 @@ com.jonaflow.tv.ui.GamePlayerActivity -> com.jonaflow.tv.ui.GamePlayerActivity:
       # {"id":"com.android.tools.r8.synthesized"}
     1:1:void $r8$lambda$E8lcfA9sH-6pXFeEG8xT4_5FImg(com.jonaflow.tv.ui.GamePlayerActivity,long):0:0 -> e
       # {"id":"com.android.tools.r8.synthesized"}
-    1:1:void $r8$lambda$Y2dotzfGVXE61HHImUmYfjwQ9SY(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> f
+    1:1:void $r8$lambda$IfmBHmcqzL4mjNlQXyKloNPe1PY(com.jonaflow.tv.ui.GamePlayerActivity):0:0 -> f
       # {"id":"com.android.tools.r8.synthesized"}
-    1:1:void $r8$lambda$bAU3m3wOctpQ15PSVr44qh_pTas(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> g
+    1:1:void $r8$lambda$Y2dotzfGVXE61HHImUmYfjwQ9SY(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> g
       # {"id":"com.android.tools.r8.synthesized"}
-    1:1:void $r8$lambda$s-1McAI3L6GZOYeyK5mOdONBdH4(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> h
+    1:1:void $r8$lambda$bAU3m3wOctpQ15PSVr44qh_pTas(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> h
       # {"id":"com.android.tools.r8.synthesized"}
-    1:1:void $r8$lambda$tiueJM6zc7LanSWOM4LVNEWqWkc(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> i
+    1:1:void $r8$lambda$s-1McAI3L6GZOYeyK5mOdONBdH4(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> i
       # {"id":"com.android.tools.r8.synthesized"}
-    13:85:void initAudioTrack(int):0:0 -> initAudioTrack
-    270:280:void kotlin.text.Regex.<init>(java.lang.String):0:0 -> onCreate
-    270:280:void onCreate(android.os.Bundle):0 -> onCreate
-    281:295:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):0:0 -> onCreate
-    281:295:void onCreate(android.os.Bundle):0 -> onCreate
-    296:343:void onCreate(android.os.Bundle):0:0 -> onCreate
-    344:351:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):0:0 -> onCreate
-    344:351:void onCreate(android.os.Bundle):0 -> onCreate
-    352:354:void onCreate(android.os.Bundle):0:0 -> onCreate
-    355:362:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):0:0 -> onCreate
-    355:362:void onCreate(android.os.Bundle):0 -> onCreate
-    363:511:void onCreate(android.os.Bundle):0:0 -> onCreate
+    13:98:void initAudioTrack(int):0:0 -> initAudioTrack
+    1:1:void $r8$lambda$tiueJM6zc7LanSWOM4LVNEWqWkc(com.jonaflow.tv.ui.GamePlayerActivity,android.view.View):0:0 -> j
+      # {"id":"com.android.tools.r8.synthesized"}
+    271:281:void kotlin.text.Regex.<init>(java.lang.String):0:0 -> onCreate
+    271:281:void onCreate(android.os.Bundle):0 -> onCreate
+    282:296:java.lang.String kotlin.text.Regex.replace(java.lang.CharSequence,java.lang.String):0:0 -> onCreate
+    282:296:void onCreate(android.os.Bundle):0 -> onCreate
+    297:323:void onCreate(android.os.Bundle):0:0 -> onCreate
+    324:329:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):0:0 -> onCreate
+    324:329:void onCreate(android.os.Bundle):0 -> onCreate
+    330:336:void onCreate(android.os.Bundle):0:0 -> onCreate
+    337:342:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):0:0 -> onCreate
+    337:342:void onCreate(android.os.Bundle):0 -> onCreate
+    343:347:void onCreate(android.os.Bundle):0:0 -> onCreate
+    348:351:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):0:0 -> onCreate
+    348:351:void onCreate(android.os.Bundle):0 -> onCreate
+    352:561:void onCreate(android.os.Bundle):0:0 -> onCreate
     47:69:void startEmulationLoop():0:0 -> startEmulationLoop
-com.jonaflow.tv.ui.GamePlayerActivity$$ExternalSyntheticLambda0 -> com.jonaflow.tv.ui.f:
+com.jonaflow.tv.ui.GamePlayerActivity$$ExternalSyntheticLambda1 -> com.jonaflow.tv.ui.f:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     int $r8$classId -> a
@@ -29458,7 +29469,7 @@ com.jonaflow.tv.ui.GamePlayerActivity$$ExternalSyntheticLambda0 -> com.jonaflow.
       # {"id":"com.android.tools.r8.synthesized"}
     1:1:void onClick(android.view.View):0:0 -> onClick
       # {"id":"com.android.tools.r8.synthesized"}
-com.jonaflow.tv.ui.GamePlayerActivity$$ExternalSyntheticLambda5 -> com.jonaflow.tv.ui.g:
+com.jonaflow.tv.ui.GamePlayerActivity$$ExternalSyntheticLambda7 -> com.jonaflow.tv.ui.g:
 # {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
 # {"id":"com.android.tools.r8.synthesized"}
     com.jonaflow.tv.ui.GamePlayerActivity com.jonaflow.tv.ui.GamePlayerActivity$$InternalSyntheticLambda$1$fcc71e920d28d708e8c31b5fe836d4df1abb46887c3424813f8e6eef26bccf40$0.f$0 -> a
@@ -30494,10 +30505,13 @@ kotlin.io.FilesKt -> d0.b:
     25:34:java.lang.String kotlin.io.FilesKt__UtilsKt.getNameWithoutExtension(java.io.File):0 -> S
     63:65:void kotlin.io.ExposingBufferByteArrayOutputStream.<init>(int):0:0 -> T
     63:65:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0 -> T
-    66:93:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0:0 -> T
-    94:97:byte[] kotlin.collections.ArraysKt___ArraysJvmKt.copyInto(byte[],byte[],int,int,int):0:0 -> T
-    94:97:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0 -> T
-    98:164:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0:0 -> T
+    66:70:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0:0 -> T
+    71:73:long kotlin.io.ByteStreamsKt.copyTo$default(java.io.InputStream,java.io.OutputStream,int,int,java.lang.Object):0:0 -> T
+    71:73:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0 -> T
+    74:95:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0:0 -> T
+    96:99:byte[] kotlin.collections.ArraysKt___ArraysJvmKt.copyInto(byte[],byte[],int,int,int):0:0 -> T
+    96:99:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0 -> T
+    100:166:byte[] kotlin.io.FilesKt__FileReadWriteKt.readBytes(java.io.File):0:0 -> T
     3:18:java.util.List kotlin.io.FilesKt__FileReadWriteKt.readLines(java.io.File,java.nio.charset.Charset):0:0 -> U
     3:18:java.util.List kotlin.io.FilesKt__FileReadWriteKt.readLines$default(java.io.File,java.nio.charset.Charset,int,java.lang.Object):0 -> U
       # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/io/File;)Ljava/util/ArrayList;"}
